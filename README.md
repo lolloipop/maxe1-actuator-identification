@@ -118,7 +118,7 @@ See the manuscript's Acknowledgment and [`PUBLICATION_AND_LICENSE.md`](PUBLICATI
 - ROBOTIS original task and motion files, and files derived from them, are **not** part of the public copy (`data/command_reference/`, `results/real/bravo_*` and `robot_source/` stay private).
 - The public copy is built with `scripts/make_public_release_2026_12_13.py`. The script anonymises local paths, excludes caches and ROBOTIS-derived files, and checks for secrets.
   Run it from outside the target folder: `python scripts/make_public_release_2026_12_13.py --private-terms <file outside the repo> [--dst <folder>] [--force]`. It writes `release_report.json` next to the copy and exits with an error if any check fails.
-- This repository has **not** been published on GitHub or Zenodo; publication requires the researcher's approval.
+- Public repository: <https://github.com/lolloipop/maxe1-actuator-identification>. The researcher approved making it public on 2026-12-13. Nothing has been deposited on Zenodo.
 
 ## Changelog
 

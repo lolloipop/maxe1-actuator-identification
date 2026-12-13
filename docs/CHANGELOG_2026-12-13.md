@@ -99,3 +99,22 @@ No experiment, model, raw file or frozen analysis was changed in this pass. `mak
 - Full suite inside the sanitised public copy, run with `py -m pytest -q -p no:cacheprovider`: **479 passed, 2 skipped**, 1 third-party deprecation warning (11 min 58 s).
   - The two skipped tests compare against the official `robot_source/` folder. That folder sits outside this repository and is not part of the copy.
   - The repository and the copy both collect 481 tests.
+
+### Private GitHub repository (2026-12-13, approved by the researcher)
+
+- The sanitised copy was pushed as one commit to the **private** repository `lolloipop/maxe1-actuator-identification` (branch `main`, 1,167 files). It has not been made public, and nothing was deposited on Zenodo.
+- **Added `.gitattributes` (`* -text`).** The 178 raw files use CRLF line endings, so Git's default `core.autocrlf=true` on this machine would have changed their bytes and broken the SHA-256 manifest. A fresh clone with `autocrlf=true` passed `make_raw_manifest_2026_12_13.py --check` and was byte-identical to the local copy.
+- **`.github/workflows/tests.yml` is excluded from the public copy.** Pushing workflow files needs an extra token scope, and the old CI file installs an incomplete set of dependencies.
+  - The exclusion is a new rule in `make_public_release_2026_12_13.py`, with a regression test added.
+  - The workflow file stays in this repository.
+- These CHANGELOG lines were written after the push, so the private repository does not contain them yet.
+
+### Public release on GitHub (2026-12-13, approved by the researcher)
+
+- The repository `lolloipop/maxe1-actuator-identification` was switched from private to **public**. Nothing was deposited on Zenodo.
+- These files now point to the public URL instead of saying "on request" or "in preparation":
+  - `README.md`
+  - `PUBLICATION_AND_LICENSE.md`
+  - `CITATION.cff` (`repository-code`)
+  - the data-availability sentence of the manuscript (`paper/v1.3/main.tex` and its PDF; still 8 pages)
+- No numbers were changed.
