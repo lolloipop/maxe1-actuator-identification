@@ -118,3 +118,13 @@ No experiment, model, raw file or frozen analysis was changed in this pass. `mak
   - `CITATION.cff` (`repository-code`)
   - the data-availability sentence of the manuscript (`paper/v1.3/main.tex` and its PDF; still 8 pages)
 - No numbers were changed.
+
+### Portfolio figures (2026-12-13, final portfolio revision)
+
+- **Added `scripts/make_portfolio_figures_2026_12_13.py`.** It redraws portfolio Figures 4–7 from the existing plot-data CSVs in `figures/final_2026-12-13/` and writes `figures/final_2026-12-13/portfolio/fig_p_*.pdf|png`.
+  - Before saving, it checks that the plotted C3 and C4 means match `final_quantification.json` within 1e-12, and that the counts are 12/12 (C3), 8/8 (C4) and 18/18 (R).
+  - It reads only existing derived CSVs. Raw CSVs, frozen analysis scripts and result JSONs were not changed. No model was refitted.
+- **Added `tests/test_portfolio_figures_2026_12_13.py`** (2 passed). It checks the means, the 74.4 % and 42.3 % reductions and R 18/18, and that the check rejects altered values.
+- Command ranges quoted in the portfolio (ID 1: 1205–1669 ticks over 72 valid runs; ID 3: 2519–2739 ticks over 4 valid runs) were computed read-only from the raw CSVs.
+- The manuscript was not changed: its experiment table already lists the hold test (1 run, 100 samples) and the totals 81 / 76 / 12 039.
+- Pushed to the public repository on 2026-12-13 with the researcher's approval (script, test and this CHANGELOG only; the generated portfolio figures are not part of the repository).
