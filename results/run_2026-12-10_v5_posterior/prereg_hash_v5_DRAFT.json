@@ -1,0 +1,24 @@
+{
+  "status": "DRAFT",
+  "note": "DRAFT hash record only. NOT a freeze; the runner refuses evaluation seeds with this file. Open decisions D1-D5 (outputs/research_2026-12-10_v5/06_...md) must be resolved first.",
+  "recorded_at": "2026-12-10T05:20:00",
+  "env": {
+    "python": "3.11.4",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3"
+  },
+  "files": {
+    "results/run_2026-12-10_v5_posterior/PREREGISTRATION_v5_DRAFT.md": "853b95e2647f26da26c8c716f4b53465194662c2eb19138617951dbecd4a0609",
+    "src/maxe1lab/posterior_v5.py": "c82ab0b265d74aa88c9a4eb291ec3121e1c3e125d87364da7286f6d0a5d5e6b0",
+    "scripts/benchmark_v5_posterior.py": "fe7518e4a83dc7517ca9f7097e81bdb87db56295ebb1e5ad24e1fe3e16a6489c",
+    "scripts/analyze_v5_posterior.py": "b23ddff4eaa53f4fefe424fba5453e1580010dc88b63e58ac5f041ef029ac654",
+    "scripts/analyze_v4_mismatch.py": "240f0f7f4422b7cd3b505713b68a8e795e5df528641c61ceb3956124497e2ffc",
+    "src/maxe1lab/oracles_v4.py": "a3867a40a72e1266cec03b9da91cdf2b366d58fb8b29a2ebe386163cdd0454e4",
+    "src/maxe1lab/selectors_v4.py": "aef1cb36961d63cf420e77e9fb110d43b5245c4afa9e78933695795afd199316",
+    "src/maxe1lab/acquisition_v3.py": "07c0ae4bb1175faae1e851dee7f82d68a5b72ae1af09df97d88d8460be3f81d6",
+    "src/maxe1lab/m2_identification.py": "1a50a471ee17f5db0ab7645534b2aad910b12d706ab69ef37c80f2c3893aa319",
+    "src/maxe1lab/acquisition_v2.py": "809319084f9d6fb51a560f978b3742813e2fc5f3cf6f9a79d1fbc5c71d666365",
+    "src/maxe1lab/synthetic.py": "994102702a7261d341ccea6e90ce0d6b66e0e150a438fcd406a9c723b60ffd1c"
+  }
+}

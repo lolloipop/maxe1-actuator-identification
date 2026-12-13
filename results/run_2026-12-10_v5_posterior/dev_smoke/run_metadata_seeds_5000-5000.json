@@ -1,0 +1,37 @@
+{
+  "label": "OFFLINE_SYNTHETIC; not MAX-E1 measurements",
+  "tag": "v5pi",
+  "seeds": [
+    5000,
+    5000
+  ],
+  "conditions": [
+    "S0_nominal"
+  ],
+  "arms": [
+    "eig_v4",
+    "eig_LL",
+    "eig_LW",
+    "eig_CL",
+    "eig_CW",
+    "eig_IS",
+    "uncertainty",
+    "max_step",
+    "max_amplitude",
+    "oracle_center",
+    "oracle_first"
+  ],
+  "budget": 8,
+  "workers": 1,
+  "elapsed_s_this_invocation": 96.4,
+  "cell_elapsed_s": {
+    "median": 94.29291868209839,
+    "max": 94.29291868209839
+  },
+  "fairness_assertions_passed": true,
+  "n_nonfinite_rmse": 0,
+  "snis_steps": 32,
+  "snis_low_ess_frac": 0.0,
+  "snis_ess_min": 219.29426979078443,
+  "freeze_record": null
+}

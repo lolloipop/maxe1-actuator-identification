@@ -1,0 +1,17 @@
+<mujoco model="ABSTRACT_1DOF_NOT_MAXE1">
+ <compiler angle="radian"/>
+ <option timestep="0.002" integrator="RK4" gravity="0 0 -9.81"/>
+ <worldbody>
+  <body name="fixed_base" pos="0 0 0.5">
+   <geom type="box" size="0.05 0.05 0.05" rgba="0.2 0.3 0.4 1"/>
+   <body name="arm" pos="0 0 0">
+    <joint name="hinge" type="hinge" axis="0 1 0" range="-0.8 0.8" limited="true" damping="0.04" frictionloss="0.01"/>
+    <geom name="link" type="capsule" fromto="0 0 0 0 0 -0.25" size="0.018" mass="0.12" rgba="0.1 0.55 0.7 1"/>
+   </body>
+  </body>
+ </worldbody>
+ <actuator>
+  <position name="servo" joint="hinge" kp="8" ctrlrange="-0.6 0.6" ctrllimited="true"/>
+ </actuator>
+ <sensor><jointpos name="q" joint="hinge"/><jointvel name="dq" joint="hinge"/></sensor>
+</mujoco>

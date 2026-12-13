@@ -1,0 +1,367 @@
+% MAX-E1 working manuscript v1.3 (13 December 2026). IEEE conference format (IEEEtran).
+% Compile: pdflatex main && bibtex main && pdflatex main && pdflatex main   (or: tectonic main.tex, or Overleaf)
+\documentclass[conference,a4paper]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,shapes.geometric,arrows.meta,calc}
+\usepackage{cite}
+\usepackage[hidelinks]{hyperref}
+\usepackage{url}
+
+\definecolor{navy}{HTML}{1F3A68}
+\definecolor{verm}{HTML}{C8501E}
+\definecolor{lightgrey}{HTML}{EDEDED}
+\definecolor{midgrey}{HTML}{8A8A8A}
+
+\newcommand{\degree}{^{\circ}}
+\newcommand{\tick}{\,\text{ticks}}
+
+\begin{document}
+
+\title{Direction-Dependent Actuator Response in a Low-Cost Humanoid:\\
+A Pre-Registered System Identification Study on Real MAX-E1 Joints}
+
+\author{\IEEEauthorblockN{Yubin Jeong}
+\IEEEauthorblockA{Department of Computer Engineering, Konkuk University\\
+Seoul, Republic of Korea\\
+annie.yubin@gmail.com}\\[2pt]
+\textit{\small Working manuscript, version 1.3, 13 December 2026. Not submitted or peer reviewed.}}
+
+\maketitle
+
+\begin{abstract}
+Low-cost humanoid servos expose only commanded and measured positions, so an actuator model for simulation or planning must be identified from a few physical experiments. We identify the position response of the shoulder servos of a ROBOTIS MAX-E1 humanoid (2XL430-W250, robot supine, fixed PWM and velocity limits) in 81 approval-gated torque-on runs on two days, under three analyses that were pre-registered and hash-frozen before their test data were recorded. A four-parameter discrete model with delay, dead band and rate limit (M2) predicted 12 held-out commands with an open-loop RMSE of $0.41\degree$ versus $1.04\degree$ for a first-order lag, and recovered the configured rate limit to within 0.1\,\%. Its residuals revealed a direction-dependent settling error: after moves that raise the arm the joint stopped 7--9 encoder ticks ($0.6$--$0.8\degree$) short of the target, after lowering moves within about one tick. Adding a constant command offset (M2b) reduced the mean RMSE from $0.362\degree$ to $0.267\degree$ on a new test set (12 of 12 commands) and, with all parameters fixed, from $0.473\degree$ to $0.273\degree$ on eight waveform shapes not used for fitting (8 of 8), reproduced in two sessions separated by a servo power cycle (18 of 18 recordings). The mirror-mounted left shoulder showed the same offset in body coordinates (exploratory). All results concern open-loop prediction accuracy; the model was not used for control. The physical cause of the offset was not tested, and a pre-registered replay found no benefit of information-based experiment selection on this small command pool.
+\end{abstract}
+
+\begin{IEEEkeywords}
+Actuator modelling, system identification, humanoid robots, servo dead band, hysteresis, pre-registration.
+\end{IEEEkeywords}
+
+%======================================================================
+\section{Introduction}
+Simulation-based control and learning for humanoid robots depend on an actuator model that reproduces how each joint follows its command. Recent humanoid and legged-robot work treats actuator identification as a central step for transferring behaviour from simulation to hardware \cite{shi2025toddlerbot,hwangbo2019,tan2018,he2025asap}. Low-cost educational platforms make this step both more necessary and harder: their smart servos run a closed internal position loop, report a handful of registers at low rates and give no torque-level access, and every experiment costs time, wear and risk.
+
+This paper reports what could be established on real hardware for one such platform, the ROBOTIS ENGINEER Kit~1 MAX-E1. We drove a shoulder servo with step, sine, triangle and pulse commands and, on a second day, with eight further waveform shapes, and asked one question: which low-order discrete model best predicts, open loop, the measured response to commands it has not been fitted to? The original motivation was active self-calibration---choosing calibration experiments by an uncertainty criterion so that fewer are needed. Synthetic experiments supported part of that idea; the hardware data did not, and we report both. What the hardware data did show was a structured, direction-dependent settling error that a standard delay--dead-band--rate-limit model misses. Such an error is not surprising in a geared position servo working against friction and load; what this paper adds is its measurement on this platform, a simple model term that captures it, and a confirmation of that term on data recorded after the analysis was fixed.
+
+\textbf{Contributions.} The evidence class of each item is given in brackets.
+\begin{enumerate}
+\item \textit{[Real, pre-registered]} On held-out commands, a model with delay, dead band and rate limit (M2) predicts the response of a real servo far better than a first-order lag and recovers the configured rate limit (Section~\ref{sec:v1}).
+\item \textit{[Real, exploratory $\rightarrow$ pre-registered]} A direction-dependent settling error---7--9 ticks short of the target after raising moves, about one tick after lowering moves---was found exploratorily, and a model that represents it (M2b) was then confirmed on a new test set recorded after a second freeze (Sections~\ref{sec:explore}--\ref{sec:v2}).
+\item \textit{[Real, pre-registered]} On a second day, with all parameters fixed, M2b predicted eight waveform shapes not used for fitting better than M2, the asymmetry replicated, and the improvement was reproduced in two sessions separated by a servo power cycle (Section~\ref{sec:c4r}).
+\item \textit{[Real, exploratory]} The mirror-mounted left shoulder showed the same error in body coordinates, and the right-shoulder model described it once the direction was mirrored (Section~\ref{sec:id3}); a phenomenological decomposition of the error is reported as a working hypothesis (Section~\ref{sec:mech}).
+\item \textit{[Real + offline synthetic]} A pre-registered comparison of experiment-selection rules: uncertainty-aware selection helped in simulation but not on the real command pool (Section~\ref{sec:sel}).
+\item \textit{[Method]} A staged, approval-gated hardware protocol with hash-frozen analyses and integrity checks suitable for small hardware data sets (Sections~\ref{sec:setup} and~\ref{sec:integrity}).
+\end{enumerate}
+All reported improvements are in open-loop prediction error; no controller using the models was run, so no claim about tracking or control performance is made. We also do not claim that uncertainty-aware selection reduces the number of real experiments, any adaptation or self-calibration result on hardware, a verified physical cause of the asymmetry, or generality beyond the joints, posture, limit setting and two days studied.
+
+%======================================================================
+\section{Related Work}
+\textbf{Actuator identification for sim-to-real transfer.} ToddlerBot uses system identification to build a digital twin of a low-cost humanoid for zero-shot transfer \cite{shi2025toddlerbot}. Learned actuator networks enabled the transfer of agile legged skills \cite{hwangbo2019}, analytic actuator models with latency narrowed the reality gap for quadruped locomotion \cite{tan2018}, and ASAP aligns simulated and real dynamics for humanoid whole-body skills \cite{he2025asap}. Our setting is narrower: a single position-controlled servo whose internal controller is a black box and whose only observable is the encoder position at about 20\,Hz. We therefore use small, interpretable discrete models in the tradition of grey-box system identification \cite{ljung1999}.
+
+\textbf{Active identification and experimental design.} SPI-Active uses active exploration for legged-robot system identification \cite{sobanbabu2025}, and Sling2Sim2Real performs one-shot, non-destructive identification of an elastic system \cite{kang2026sling}. The expected information gain (EIG) of an experiment goes back to Lindley \cite{lindley1956} and is reviewed in \cite{chaloner1995}; for a linear-Gaussian model it reduces to the log-determinant criterion we use, which coincides with maximum-entropy sampling \cite{shewry1987}. Uncertainty sampling is a standard active-learning baseline \cite{settles2009}. We do not propose a selection algorithm; we test whether these classical criteria help on a small real pool.
+
+\textbf{Pre-registration.} Fixing hypotheses and analysis code before the test data exist separates confirmatory from exploratory results \cite{nosek2018}. We use a self-recorded, hash-based form of it, without an external registry (Section~\ref{sec:stats}).
+
+%======================================================================
+\section{Problem Formulation}
+A trial $j$ consists of a commanded position sequence $u_{j,k}$ (encoder ticks; 4096 per revolution, so one tick is $0.088\degree$), the measured position $q_{j,k}$ and PC timestamps $t_{j,k}$, $k=0,\dots,N_j-1$, with irregular intervals $\Delta t_k = t_k - t_{k-1}$. A model maps the command sequence and the measured initial position $q_0$ to a predicted trajectory $\hat y_{j,k}$ \emph{open loop}: after $k=0$ no measurement is fed back. Given training trials, the task is to choose a model class and parameters that minimise the prediction error on test trials recorded later, quantified by the per-trial RMSE in degrees,
+\begin{equation}
+\mathrm{RMSE}_j = 0.088 \Big(\tfrac{1}{|W_j|}\textstyle\sum_{k\in W_j} (\hat y_{j,k}-q_{j,k})^2\Big)^{1/2},
+\label{eq:rmse}
+\end{equation}
+where $W_j$ is the evaluated window (all samples, or the waveform part of a trial; Section~\ref{sec:data}). For models $A$ and $B$ evaluated on the same $J$ test commands, the mean paired difference is $\bar\Delta_{A-B} = \frac1J\sum_j (\mathrm{RMSE}^A_j-\mathrm{RMSE}^B_j)$; negative values favour $A$.
+
+%======================================================================
+\section{Models and Identification}
+\subsection{Response models}
+All models are rolled out from $y_0=q_0$; each update below is the one implemented in the analysis code (Appendix).
+
+\textbf{M0} (ideal tracking): $y_k=u_k$. \textbf{M1} (first-order lag):
+\begin{equation}
+y_k = y_{k-1} + \big(1-e^{-\Delta t_k/\tau}\big)\,(u_{k-1}-y_{k-1}).
+\end{equation}
+
+\textbf{M2} (delay, dead band, rate limit). With an integer delay $d$ (samples), a symmetric dead band $\delta$ (ticks), a time constant $\tau$ and a rate limit $r$ (ticks/s),
+\begin{align}
+e_k &= u_{k-1-d} - y_{k-1},\quad \tilde e_k = \operatorname{sign}(e_k)\max(|e_k|-\delta,\,0),\label{eq:m2e}\\
+y_k &= y_{k-1} + \operatorname{clip}\!\big((1-e^{-\Delta t_k/\tau})\,\tilde e_k,\; \pm r\Delta t_k\big),\label{eq:m2u}
+\end{align}
+where command indices below zero are replaced by zero.
+
+\textbf{M2a and M2b} (direction-dependent variants) replace (\ref{eq:m2e}) by
+\begin{equation}
+e_k = u_{k-1-d} + b - y_{k-1},\;\;
+\tilde e_k = \begin{cases} \max(e_k-\delta_+,0), & e_k>0,\\ \min(e_k+\delta_-,0), & e_k\le 0,\end{cases}
+\label{eq:asym}
+\end{equation}
+and keep (\ref{eq:m2u}). M2a has separate dead bands $\delta_+,\delta_-$ and $b=0$; M2b has one dead band $\delta_+=\delta_-=\delta$ and a free constant offset $b$. For a constant command held long enough, the error in (\ref{eq:asym}) converges to the edge of the dead band, so the model settles at
+\begin{equation}
+y_\infty = \begin{cases} u + b - \delta_+ & \text{after a tick-increasing move},\\ u + b + \delta_- & \text{after a tick-decreasing move}.\end{cases}
+\label{eq:settle}
+\end{equation}
+Equation (\ref{eq:settle}) is how a direction-dependent settling offset enters the models: M2a represents it through $\delta_-\neq\delta_+$, M2b through a direction-independent shift $b$ plus a symmetric band $\pm\delta$. Neither form encodes a physical mechanism.
+
+\subsection{Parameter estimation}
+M1 is estimated by a closed-form, teacher-forced moment estimate of the one-step gain, so its $\tau$ is an effective response parameter. M2 is fitted by maximum a posteriori estimation over $\phi=(\log\tau,\delta,\log r)$ for each delay $d\in\{0,\dots,5\}$,
+\begin{equation}
+\hat\phi = \arg\min_\phi \frac{\mathrm{SSE}(\phi,d)}{2\sigma^2} + \tfrac12\big\|(\phi-\mu)/s\big\|^2,
+\end{equation}
+with a weak Gaussian prior ($\mu=(\log 0.3, 10, \log 1000)$, $s=(1.5,30,1.5)$), a coarse grid followed by deterministic coordinate scans, and $\sigma$ re-estimated from the residuals with a floor of 0.3 ticks. M2a and M2b are fitted by bounded least squares (Powell search from three fixed starts derived from the M2 fit, for every delay) with $\tau\in[0.02,3]$\,s, $\delta\in[0,60]$\,ticks, $r\in[30,8000]$\,ticks/s and $b\in[-40,40]$\,ticks. The residual scale is $\hat\sigma=(\mathrm{SSE}/(n-p))^{1/2}$ with $p$ the number of fitted parameters including the delay.
+
+\subsection{Experiment-selection rules (secondary analysis)}
+Starting from an initial trial, a selector adds one candidate command at a time from a pool and M2 is refitted after each addition. For a candidate $c$, $K=32$ parameter draws from a local Laplace approximation of the M2 posterior give open-loop rollouts $Y\in\mathbb R^{K\times N}$. With $\operatorname{Cov}(Y)$ the $N\times N$ sample covariance of the rollouts across draws, uncertainty sampling scores $U(c)=\operatorname{tr}\operatorname{Cov}(Y)$ and EIG scores $\tfrac12\log\det(I+\operatorname{Cov}(Y)/\sigma^2)$ \cite{lindley1956,chaloner1995,shewry1987}. Baselines are a fixed order, random order, uniform coverage, largest command step first (max-step) and largest amplitude first. Learning curves are summarised by the area under the learning curve (AULC), the mean test RMSE over budgets 1--8.
+
+%======================================================================
+\section{Experimental Setup}\label{sec:setup}
+\subsection{Hardware and safety protocol}
+The platform is a ROBOTIS ENGINEER Kit~1 MAX-E1 with a CM-550 controller and 2XL430-W250 servos, accessed from a Windows PC over USB (57\,600 baud, DYNAMIXEL Protocol~2.0) \cite{robotis}. The robot lay supine with the other servos torque-off. Servo ID~1 (right shoulder) was identified in a torque-off gate in which the researcher moved one joint by hand while positions were read. Before torque-on we wrote and read back Goal PWM 265 ($\approx$30\,\% of the maximum), Profile Velocity 30 ($\approx$469\,ticks/s, the rate limit against which identification was checked) and Profile Acceleration~0. Commands were confined to 1150--1800 ticks and $\le$160 ticks from the start position. The servos answered only when the CM-550 was in its managed mode, which required one approved controller-register write.
+
+Every run was approved individually by the researcher, preceded by a read-only preflight, supervised at the power switch, and ended with a verified torque-off. The control software stopped a run automatically on three consecutive communication failures, a hardware alert, a position outside 1130--1820 ticks, a temperature of 55\,\textdegree C (preflight refused above 45\,\textdegree C), a supply below 10.8\,V, or a tracking error above 150 ticks for 0.5\,s. No automatic stop occurred in any of the 81 runs; the servo temperature stayed within 25--37\,\textdegree C and the supply within 11.1--12.4\,V.
+
+\textit{Geometry and sign convention.} In the supine posture both arms point toward the feet and rest raised roughly 20--30\textdegree{} above the table without touching it or the torso (researcher's visual check from photographs taken after the recordings, without moving the robot). On ID~1, decreasing ticks raise the arm away from the table; on the mirror-mounted left shoulder (ID~3), increasing ticks do. We call moves \emph{raising} or \emph{lowering} in this body sense. Raising moves are therefore the ones opposed by gravity; we did not measure joint torque.
+
+\begin{figure*}[t]
+\centering
+\resizebox{\textwidth}{!}{\begin{tikzpicture}[font=\footnotesize,
+  data/.style={draw=midgrey,fill=lightgrey,rounded corners=1pt,minimum height=0.62cm,inner sep=2.5pt,align=center},
+  frz/.style={fill=navy,text=white,rounded corners=1pt,minimum height=0.62cm,inner sep=2.5pt,align=center,font=\scriptsize\bfseries},
+  evt/.style={draw=midgrey,dashed,rounded corners=1pt,minimum height=0.62cm,inner sep=2.5pt,align=center,font=\scriptsize},
+  arr/.style={-{Latex[length=1.6mm]},midgrey,thick}]
+\node[anchor=west,font=\footnotesize\bfseries] (d1) at (0,0) {11 Dec.};
+\node[data,right=0.15cm of d1] (a1) {torque-off\\joint finding};
+\node[data,right=0.18cm of a1] (a2) {hold, D0\\(30-tick steps)};
+\node[data,right=0.18cm of a2] (a3) {C1: 12 commands\\training / pool};
+\node[frz,right=0.18cm of a3] (f1) {freeze\\REAL-v1};
+\node[data,right=0.18cm of f1] (a4) {C2: 12\\test};
+\node[evt,right=0.18cm of a4] (a5) {exploration:\\offset found,\\M2a/M2b defined};
+\node[frz,right=0.18cm of a5] (f2) {freeze\\REAL-v2};
+\node[evt,right=0.18cm of f2] (a6) {servo\\power cycle};
+\node[data,right=0.18cm of a6] (a7) {C3: 12\\test};
+\foreach \x/\y in {a1/a2,a2/a3,a3/f1,f1/a4,a4/a5,a5/f2,f2/a6,a6/a7} \draw[arr] (\x)--(\y);
+\node[anchor=west,font=\footnotesize\bfseries] (d2) at (0,-1.15) {12 Dec.};
+\node[frz,right=0.15cm of d2] (f3) {freeze REAL-C4R\\(parameters fixed)};
+\node[data,right=0.18cm of f3] (b1) {S1: C4 (8 new shapes)\\+ R (3 commands $\times$ 3)};
+\node[evt,right=0.18cm of b1] (b2) {servo\\power cycle};
+\node[data,right=0.18cm of b2] (b3) {S2: C4 (8)\\+ R (3 $\times$ 3)};
+\node[data,right=0.18cm of b3] (b4) {torque-off scan:\\left shoulder = ID 3};
+\node[evt,right=0.18cm of b4] (b5) {ID 3: 5 runs\\(exploratory)};
+\foreach \x/\y in {f3/b1,b1/b2,b2/b3,b3/b4,b4/b5} \draw[arr] (\x)--(\y);
+\end{tikzpicture}}
+\caption{Order of recordings and freezes. Navy boxes: the pre-registration document, analysis code and training files were hashed (SHA-256) before the following test data were recorded. Grey boxes: recordings; dashed boxes: exploratory steps and events. All torque-on runs were individually approved and supervised.}
+\label{fig:timeline}
+\end{figure*}
+
+\subsection{Commands, logging and data sets}\label{sec:data}
+The command pool has 12 commands: step, sine, triangle and pulse waveforms with amplitudes of 60, 110 and 160 ticks relative to the start position (3.2\,s waveform and a 1\,s hold). On the second day each run first moved the joint to 1500 ticks, approaching from 1450 (4.3\,s), then played its waveform (3.2--13\,s, at most 110 ticks from 1500) and held 1\,s; errors were evaluated from 4.3\,s on, while the rollout started at the first sample. Goal and Present Position and ten further servo registers (velocity, PWM, load, voltage, temperature, moving flags, trajectory registers and the servo clock) were logged with the PC time and the commanded value, 23 columns per sample, at a nominal interval of 50\,ms. The servo clock gave a median interval of 50\,ms; the PC timestamps used in the analysis are quantised by the 15.6\,ms Windows timer (median 47\,ms, 5th--95th percentile 31--63\,ms, mean rate 20.0\,Hz). Table~\ref{tab:data} lists the data sets; Fig.~\ref{fig:timeline} shows their order.
+
+\begin{table}[t]
+\caption{Real-hardware data sets (torque on, valid recordings)}
+\label{tab:data}
+\centering\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{@{}l >{\raggedright\arraybackslash}p{3.05cm} c r r@{}}
+\toprule
+Set & Content and role & Rec. & Samples & Time (s)\\
+\midrule
+D0 & three 30-tick steps; initial data (REAL-v1) & 1 & 261 & 13.0\\
+C1 & 12 pool commands; training set and selection pool & 12 & 1008 & 49.8\\
+C2 & same 12 commands; REAL-v1 test set & 12 & 1011 & 49.9\\
+C3 & same 12 commands, after a power cycle; REAL-v2 test set & 12 & 1010 & 49.9\\
+C4 & 8 new waveform shapes, 2 sessions; REAL-C4R test set & 16 & 5059 & 252.1\\
+R & 3 C3 commands $\times$ 3 repeats $\times$ 2 sessions & 18 & 3077 & 153.0\\
+ID 3 & left shoulder, exploratory & 4 & 513 & 25.5\\
+-- & hold test (ID 1) & 1 & 100 & 4.9\\
+\midrule
+\multicolumn{2}{@{}l}{Total valid (81 runs attempted, 5 excluded)} & 76 & 12\,039 & 598.1\\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize REAL-v2 training set T = D0 + C1 + C2 (25 trials). Exclusions by the pre-registered timestamp rules (a repeated PC timestamp after a timer stall; in the two first-day cases also a sampling-interval CV above 0.25): one C1 and one C2 run (CV 0.35 and 0.54), two first-session C4 runs and the ID~3 hold run. Each excluded test run was re-recorded once; an amendment adding the C1 re-record path was filed before any model was fitted. No C3 run was excluded. S2 followed a servo power cycle on the same day; the controller stayed powered over USB.}
+\end{table}
+
+\subsection{Analyses and statistics}\label{sec:stats}
+\textbf{REAL-v1} (frozen before C2): R1 model comparison M0/M1/M2 on C2 with training D0\,+\,C1; R2 recovery of the configured rate limit (pass band $\pm$20\,\% around 469\,ticks/s); R3 replay of the selection rules on the C1 pool (start D0, budget 8, seeds 0--29, test C2).
+\textbf{Exploratory} (after REAL-v1): settling error by move direction; M2a and M2b on C2.
+\textbf{REAL-v2} (frozen before C3): H1 M2b vs.\ M2 (primary) and H2 M2a vs.\ M2 on C3, trained on T; H3 replication of the direction asymmetry (95\,\% CI of the difference of the mean settling errors above 3 ticks).
+\textbf{REAL-C4R} (frozen on 12 Dec.\ before any C4/R run; parameters of Table~\ref{tab:params}, no refit): H1 and H2 per C4 command; H3 on C4; R1 reproduction of the M2b improvement on R (mean difference negative in each session and in $\ge$80\,\% of recordings).
+
+Paired model differences are reported with a percentile bootstrap 95\,\% CI over commands \cite{efron1979} (10\,000 resamples, fixed seed) and a two-sided Wilcoxon signed-rank test \cite{wilcoxon1945} with Holm's correction \cite{holm1979} within each family. A hypothesis was supported if the mean difference and the upper CI limit were negative and the Holm-adjusted $p<0.05$, and was called practically relevant if the improvement exceeded 10\,\% of M2's mean test RMSE. For the selection replay, methods were compared by paired AULC differences over 30 seeds against a smallest effect size of interest of 5\,\% of the comparator's AULC.
+
+\textit{Settling error.} For every constant-command segment that follows a command change and lasts $\ge$0.6\,s, the settling error is $q-u$ at the end of the segment (ticks), labelled by the direction of the preceding change. For comparisons across joints we report it toward the lowering side ($e_{\mathrm{low}}=q-u$ on ID~1, $u-q$ on ID~3).
+
+\textit{Dependence.} The test commands of one set were recorded consecutively on one joint; they are not independent replications. With $n=12$ the smallest exact two-sided Wilcoxon $p$ is $2/4096$ (Holm over two hypotheses: 0.001), and with $n=8$ it is $2/256$ (Holm: 0.016). The tests describe consistency across commands within the recorded sessions, not population-level generalisation.
+
+%======================================================================
+\section{Results}
+Table~\ref{tab:confirm} summarises the three confirmatory analyses.
+
+\begin{table}[t]
+\caption{Parameters fitted on T (REAL-v2) and used unchanged in REAL-C4R}
+\label{tab:params}
+\centering\footnotesize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}l c c c c c c@{}}
+\toprule
+Model & $\tau$ (s) & $d$ & $\delta$ or $\delta_+/\delta_-$ & $r$ (ticks/s) & $b$ & $\hat\sigma$\\
+\midrule
+M1 & 0.172 & -- & -- & -- & -- & --\\
+M2 & 0.02$^*$ & 1 & 1.31 & 471.0 & -- & 4.61\\
+M2a & 0.02$^*$ & 1 & 0.00 / 5.62 & 467.7 & 0 & 3.35\\
+M2b & 0.02$^*$ & 1 & 2.03 & 467.6 & 3.54 & 3.14\\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize Dead bands, offsets and $\hat\sigma$ in ticks. $^*$At the lower bound; $\tau$ is not identifiable at this sampling rate. By (\ref{eq:settle}), M2b settles at $u+5.57$ ticks after tick-decreasing (raising) moves and $u+1.51$ after tick-increasing (lowering) moves (M2a: $+5.62$ and $0$), i.e.\ both represent only part of the measured asymmetry; their parameters minimise the whole-trajectory error.}
+\end{table}
+
+\begin{table*}[t]
+\caption{Confirmatory results (real hardware, servo ID 1)}
+\label{tab:confirm}
+\centering\footnotesize
+\setlength{\tabcolsep}{2.6pt}
+\begin{tabular}{@{}l l c c c@{}}
+\toprule
+Analysis & Quantity & Estimate [95\,\% CI] & Holm $p$ & Better\\
+\midrule
+\multirow{3}{*}{\shortstack[l]{REAL-v1\\C2, $n$=12}} & RMSE M0/M1/M2 & 2.138 / 1.036 / 0.414 & & \\
+ & M2 $-$ M1 & $-0.622$ [$-0.884$, $-0.367$] & 0.001 & 12/12\\
+ & rate limit $r$ & 468.8 (set: 469.0) ticks/s & & pass\\
+\midrule
+\multirow{4}{*}{\shortstack[l]{REAL-v2\\C3, $n$=12}} & RMSE M1/M2/M2a/M2b & 1.043 / 0.362 / 0.270 / 0.267 & & \\
+ & H1: M2b $-$ M2 & $-0.096$ [$-0.132$, $-0.060$] & 0.001 & 12/12\\
+ & H2: M2a $-$ M2 & $-0.093$ [$-0.125$, $-0.061$] & 0.001 & 11/12\\
+ & H3: asymmetry & 7.39 [6.61, 8.17] ticks & & repl.\\
+\midrule
+\multirow{5}{*}{\shortstack[l]{REAL-C4R\\C4, $n$=8;\\R, 18 rec.}} & RMSE M1/M2/M2a/M2b & 0.854 / 0.473 / 0.301 / 0.273 & & \\
+ & H1: M2b $-$ M2 & $-0.200$ [$-0.229$, $-0.168$] & 0.016 & 8/8\\
+ & H2: M2a $-$ M2 & $-0.173$ [$-0.210$, $-0.133$] & 0.016 & 8/8\\
+ & H3: asymmetry & 7.60 [6.89, 8.03] ticks & & repl.\\
+ & R1: S1 / S2 & $-0.186$ / $-0.182$ & & 18/18\\
+\bottomrule
+\end{tabular}
+
+\vspace{2pt}
+\parbox{0.62\textwidth}{\scriptsize RMSE and differences in degrees. Holm-adjusted $p$ values are the smallest attainable for $n$ commands. All supported effects exceed the practical threshold (0.036\textdegree{} on C3, 0.047\textdegree{} on C4). Each C4 command's RMSE is the mean of its two session recordings. M1 and M0 were not part of H1--H3.}
+\end{table*}
+
+\subsection{REAL-v1: structured model versus first-order lag}\label{sec:v1}
+Trained on D0\,+\,C1 and tested on C2, the mean open-loop RMSE was $2.138\degree$ for M0, $1.036\degree$ for M1 and $0.414\degree$ for M2 (M2 lower for all 12 commands). The identified rate limit was 468.8\,ticks/s against 469.0\,ticks/s implied by the configured Profile Velocity (Laplace 95\,\% interval [462.6, 475.0]). Because we set this limit ourselves, R2 validates the identification procedure rather than a physical constant. The fitted time constant sat at its lower bound and the delay was one sample.
+
+\subsection{Exploratory: a direction-dependent settling error}\label{sec:explore}
+The residual error of M2 was dominated by settling errors that depended on the direction of the preceding move. After raising moves the joint settled on average 6.7 (D0), 7.2 (C1) and 8.3 ticks (C2) short of the target; after lowering moves it settled within 0.1--0.4 ticks (Fig.~\ref{fig:settling}). M2a and M2b were defined after seeing this pattern and reached $0.289\degree$ and $0.272\degree$ on C2 versus $0.414\degree$ for M2. Because they were designed with knowledge of C2, this comparison is not confirmatory; it motivated REAL-v2.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_c3_trials.pdf}
+\caption{Two C3 test trials with open-loop predictions (parameters of Table~\ref{tab:params}, fitted on T). Negative positions raise the arm. (a) After the raising step the joint stops short of the command; M2b reproduces part of this offset. (b) M1 lags the sine, whereas M2 and M2b follow the rate-limited response.}
+\label{fig:trials}
+\end{figure}
+
+\subsection{REAL-v2: confirmation on a new test set}\label{sec:v2}
+All models were refitted on T (25 trials, Table~\ref{tab:params}) and evaluated once on C3. M2b reduced the mean RMSE from $0.362\degree$ to $0.267\degree$, a 26.4\,\% reduction relative to M2 and 74.4\,\% relative to M1, and was better than M2 for all 12 commands (H1 supported; Fig.~\ref{fig:percmd}a). M2a performed similarly (H2). The asymmetry replicated: $7.50$ ticks after raising moves (6 segments) and $0.11$ after lowering moves (9).
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig_per_command_rmse.pdf}
+\caption{Open-loop RMSE per test command. (a) C3, the 12 pool commands recorded again after a power cycle and a second freeze. (b) C4, eight waveform shapes not used for fitting, recorded on the next day with parameters fixed (mean of two sessions). Grey segments join M2 and M2b for the same command; M2b is lower for 12 of 12 and 8 of 8 commands. Points are commands from the same joint and sessions, not independent replications.}
+\label{fig:percmd}
+\end{figure*}
+
+\subsection{Robustness and run-to-run variability (post hoc)}
+The following analyses were defined after REAL-v2 and are descriptive. Resampling whole waveform families gave a 95\,\% CI of $[-0.130\degree, -0.051\degree]$ for M2b\,$-$\,M2, and resampling whole amplitude levels gave $[-0.139\degree, -0.047\degree]$; every family and amplitude mean was negative, with the smallest gain for pulses ($-0.026\degree$) and the 160-tick amplitude ($-0.047\degree$). Leave-one-out means ranged from $-0.103\degree$ to $-0.087\degree$.
+
+Repeated recordings of the same command differed by a mean RMSE of 0.224--0.243\textdegree{} over the whole trajectory (C1, C2, C3 pairwise, relative to the start positions) but by only 0.071--0.089\textdegree{} on samples at least 0.3\,s after a command change. On synthetic recordings of an identical deterministic response, sampling at different instants alone produced a 0.26\textdegree{} full-trajectory difference, so the full-trajectory value mixes sampling phase with genuine variation. C3 also started 63--111 ticks (5.5--9.8\textdegree) lower than C2, within the range of the C1 training starts; session and operating point cannot be separated for C3.
+
+\subsection{REAL-C4R: unseen waveforms and reproducibility}\label{sec:c4r}
+All C4/R recordings were made after the freeze; the analysis verified the hashes, used Table~\ref{tab:params} without refitting and was run once. M2b had a lower error than M2 for all eight new waveform shapes (Fig.~\ref{fig:percmd}b): $0.273\degree$ versus $0.473\degree$ (42.3\,\% lower), close to its C3 error, whereas the error of M2 rose from $0.362\degree$ to $0.473\degree$. The asymmetry replicated: 8.53 ticks after raising moves (34 segments) and 0.93 after lowering moves (42). On a staircase that reached 1450, 1500 and 1550 ticks from both sides, the error after raising moves was 9.5, 7.9 and 7.0 ticks and after lowering moves 0.0, 1.4 and 1.0 ticks, i.e.\ it followed the approach direction rather than the position (exploratory; two segments per direction at the outer levels). On the repeated R recordings the M2b\,$-$\,M2 difference was $-0.186\degree$ in S1 and $-0.182\degree$ in S2 and negative in all 18 recordings (Fig.~\ref{fig:repro}a).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_settling.pdf}
+\caption{Settling error toward the lowering side at the end of constant-command segments ($\ge$0.6\,s), after raising and lowering moves. C1 and C2: exploratory; C3: REAL-v2 H3; C4: REAL-C4R H3 by session; ID~3: exploratory, left shoulder (sign mirrored into body coordinates). Bars are means; points are jittered.}
+\label{fig:settling}
+\end{figure}
+
+\subsection{Exploratory: the left shoulder (ID 3)}\label{sec:id3}
+A torque-off scan of servos 2--12, read while the researcher moved one joint by hand, identified ID~3 as the left shoulder's corresponding joint (hand-moved range 2162--3519 ticks). Five runs were made with the same limits and a band of 2300--2950 ticks (a hold, three 30-tick steps and mirrored versions of the three R commands); the hold run was excluded by the timestamp rule. In body coordinates the left shoulder behaved like the right one: it stopped 9.2 ticks short after raising moves (5 segments) and overshot by 1.0 tick after lowering moves (5), against 8.5 and 0.9 ticks on ID~1 (C4). With the right-shoulder parameters and the direction mirrored ($u,q\rightarrow -u,-q$, fixed from the mounting before evaluation), the mean RMSE over the four moving runs was $0.459\degree$ for M2, $0.281\degree$ for M2a and $0.270\degree$ for M2b; without mirroring, M2b was worse than M2 ($0.708\degree$; Fig.~\ref{fig:repro}b). Four recordings from one session cannot establish transfer between joints.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_repro_crossjoint.pdf}
+\caption{(a) REAL-C4R R1: M2 and M2b RMSE of the nine repeated recordings in each session (waveform window); lines join the same recording. (b) Exploratory left-shoulder runs: mean RMSE of M2 and of the right-shoulder M2b, as fitted and with the direction mirrored.}
+\label{fig:repro}
+\end{figure}
+
+\subsection{Exploratory: a working hypothesis for the mechanism}\label{sec:mech}
+Writing the settling error as $e_{\mathrm{low}} = c + h\,s$, with $s=+1$ after raising and $-1$ after lowering moves, separates a direction-independent shift $c$ toward the lowering side from a direction-dependent half-width $h$. Over all 71 moving recordings of ID~1 (67 raising and 84 lowering segments; post hoc, recording-cluster bootstrap) $c=4.48$ [4.29, 4.69] and $h=3.85$ [3.65, 4.03] ticks; the four ID~3 recordings gave $c=5.1$ and $h=4.1$. M2b has the same structure, $b$ and $\delta$ in (\ref{eq:settle}), with smaller fitted values (3.54 and 2.03) because it minimises the whole-trajectory error.
+
+If the servo's position loop acts proportionally at standstill (we did not read its controller gains), a static load toward the lowering side would produce a shift $c$ and Coulomb-type friction a band $\pm h$. The sign of $c$ matches gravity in this posture. In an abstract MuJoCo \cite{todorov2012} hinge driven by the same command sequences (not a model of MAX-E1), a constant load alone gave equal settling errors after both directions (5.0 and 5.0 ticks), friction alone gave errors of opposite sign (2.9 and $-2.6$), and both together gave the measured shape (7.8 and 2.4); the friction result depended strongly on the solver's friction-constraint setting. The error changed little with position over 1205--1600 ticks (slope 0.23 ticks per 100 ticks in both directions, $r=0.16$). With torque off, the unloaded arm held its position, so the gearbox resists back-driving by more than the load; a single friction term is only a local description. These observations are consistent with a load-plus-friction hypothesis but do not test it: posture, load, PWM limit and controller gains were never varied, and an internal controller effect is not excluded.
+
+\subsection{Experiment selection on the real pool}\label{sec:sel}
+In the pre-registered replay (Fig.~\ref{fig:sel}) the AULC was 0.429\textdegree{} for uniform coverage, 0.445 fixed, 0.452 max-step, 0.474 max-amplitude, 0.511 for both EIG and uncertainty sampling, and 0.536 random, against a floor of 0.414\textdegree{} with all 12 trials. EIG was practically worse than max-step ($\Delta$AULC $=+0.059\degree$ against a smallest effect of interest of 0.023\textdegree), practically equivalent to uncertainty sampling, and inconclusive against random selection ($-0.024\degree$, seed range $[-0.241, 0.083]$). In all 30 seeds EIG first chose the largest triangle wave, leaving a budget-one error of 1.077\textdegree. All methods approached the floor within 3--5 picks because the pool was small, the test commands repeated the pool and the rate limit and delay were easy to identify; the result therefore neither supports nor rules out a benefit of uncertainty-aware selection in a harder setting. In an earlier offline synthetic benchmark with a known M2 ground truth (30 paired seeds), EIG reduced AULC by 45--52\,\% relative to fixed, random and uniform schedules but was beaten by max-step in 24 of 30 seeds; these synthetic numbers motivated the hardware test and are not evidence about the servo.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{figures/fig_selection.pdf}
+\caption{Pre-registered selection replay on the real C1 pool (M2 learner, 30 seeds): mean C2 test RMSE versus the number of selected trials. Uncertainty sampling overlaps EIG; fixed and max-amplitude orders are omitted for legibility.}
+\label{fig:sel}
+\end{figure}
+
+\subsection{Data integrity and leakage checks}\label{sec:integrity}
+A read-only audit of the first-day runs found every provenance record and approval present; commands recomputed from the frozen plan functions matched the logged commands within $\pm$1 tick; the servo clock tracked the PC clock (slope 0.998--1.001); the velocity register correlated with the numerical derivative of position ($r=0.66$--0.96); and every run went from torque-on to verified torque-off. All C3 files were recorded after the REAL-v2 freeze and none entered T; a deterministic refit on T reproduced Table~\ref{tab:params} exactly. REAL-C4R checked the hashes of its pre-registration, eight code files and the parameter file before loading data. For this manuscript, the headline numbers (C3 and C4 mean RMSE of all models, 74.4\,\%, 26.4\,\%, 12/12, 8/8, 18/18 and the settling means) were recomputed from the raw CSV files with the frozen parameters and agreed with the frozen reports to within $10^{-15}$ degrees. These checks establish internal consistency, not external verification.
+
+%======================================================================
+\section{Discussion and Limitations}
+\textbf{What the data show.} On this joint, a one-sample delay and the configured rate limit explain most of the error of ideal tracking and of a first-order lag. The remaining structured error is a direction-dependent settling error, and representing it lowered the test error by about a quarter on C3 and by about 40\,\% on the unseen C4 waveforms.
+
+\textbf{Prediction, not control.} The models were evaluated only as predictors of the measured trajectory. A lower open-loop RMSE means that a simulator or planner using M2b would better anticipate where this joint ends up; it does not show that a controller built on M2b tracks targets better. Using the offset for feed-forward compensation is a separate claim that needs its own hardware test (see Future work).
+
+\textbf{Statistical dependence.} The confirmatory units are commands from one joint and few sessions. The sign consistency (12/12, 8/8, 18/18) and the cluster-bootstrap intervals show that the improvement is not driven by one command or waveform family, but the reported $p$ values are the smallest attainable for 12 and 8 paired observations and are not population-level estimates for MAX-E1 servos.
+
+\textbf{Run-to-run variability.} Repeated recordings differ by about 0.22--0.24\textdegree{} over whole trajectories but by 0.06--0.09\textdegree{} on settled samples. The M2b improvement exceeds the settled-sample differences but not the full-trajectory ones, so part of the remaining error may reflect variation that a deterministic single-trajectory model does not represent.
+
+\textbf{Limitations.} (i) Scope: confirmatory results concern one joint, one posture, one PWM and velocity limit setting and two consecutive days; the left-shoulder data are four exploratory recordings, and ``new session'' means a servo power cycle with the controller powered. (ii) C2 and C3 repeat the training commands; C4 adds new shapes within the same amplitude range and after a fixed pre-positioning. (iii) $\tau$ is not identifiable at a 47\,ms median interval, and the rate limit was set by us. (iv) M2a and M2b were conceived after inspecting C2; only C3 and C4 are confirmatory. (v) The pre-registrations were self-recorded with hashes, without an external timestamp; one amendment is documented. (vi) The physical cause of the asymmetry was not tested (Section~\ref{sec:mech}). (vii) Uncertainty-aware selection was not better than simple rules on hardware, the real selection test had a ceiling effect, and recalibration after a deliberate dynamics change was never tested; active self-calibration remains open.
+
+\textbf{Future work.} Three steps follow directly; none of them was carried out. First, the mechanism can be tested by manipulations that the working hypothesis predicts differently---reduced PWM limits, an added mass and a changed posture---under a separate safety review; draft pre-registrations exist but no data have been recorded. Second, the model can be used for compensation: if the response is shift-invariant, commanding each hold target offset by the direction-specific error would reduce the mean hold error on the C4/R recordings from 4.46 to 1.02 ticks, an offline prediction that requires a hardware test with errors measured against the original targets. Third, the actuator model can be embedded in a simulator such as MuJoCo and evaluated by whether it narrows the gap between simulated and real motions of more joints.
+
+%======================================================================
+\section{Conclusion}
+On real joint servos of a low-cost humanoid, a low-order discrete model with delay, dead band and rate limit predicted held-out commands far better than a first-order lag and recovered the configured rate limit. A direction-dependent settling error---7--9 ticks short after raising moves and about one tick after lowering moves---was found exploratorily and confirmed under a second pre-registration, where a model with a constant command offset reduced the test RMSE from $0.362\degree$ to $0.267\degree$ for all 12 commands. With all parameters fixed, the same model predicted eight waveform shapes not used for fitting ($0.473\degree\rightarrow0.273\degree$), the improvement was reproduced in two sessions, and the mirror-mounted shoulder showed the same error. These results are confirmed on hardware but narrow, and the physical cause remains a hypothesis to be tested.
+
+\section*{Acknowledgment}
+The author used Claude Code (Anthropic), an AI coding assistant based on a large language model, throughout this work. It generated the analysis code (model fitting, statistical tests, pre-registration freezing and audit scripts; Sections IV--VI and the Appendix), the hardware control scripts with their software safety checks (Section V-A), the figure scripts and drafts of the text of all sections. The author set up and positioned the robot, approved each analysis plan before it was frozen and each hardware run before it started, supervised every run at the power switch, checked the motion directions visually, and reviewed the manuscript. All numbers were computed by the scripts from the raw recordings. The author takes full responsibility for the content.
+
+\section*{Appendix: Equations, Code and Data}
+\footnotesize
+\noindent Paths are relative to the project repository. The confirmatory analyses were run once on the hash-frozen code; nothing listed here was modified for this manuscript.\\[2pt]
+\begin{tabular}{@{}p{2.0cm}>{\raggedright\arraybackslash}p{6.4cm}@{}}
+\toprule
+Item & File and function\\
+\midrule
+(\ref{eq:rmse}) RMSE & \texttt{scripts/analyze\_real\_v2.py: rmse\_deg}; \texttt{scripts/analyze\_c4r.py: window\_metrics}\\
+M1 & \texttt{src/maxe1lab/models.py: rollout, fit\_m1}\\
+(\ref{eq:m2e})--(\ref{eq:m2u}) M2 & \texttt{src/maxe1lab/m2\_identification.py: rollout\_batch, fit\_m2\_v3}\\
+(\ref{eq:asym})--(\ref{eq:settle}) M2a/b & \texttt{src/maxe1lab/m2\_asym.py: rollout\_asym, fit\_asym}\\
+Selection scores & \texttt{src/maxe1lab/acquisition\_v3.py: candidate\_scores}\\
+Tests, H1--H3, R1 & \texttt{scripts/analyze\_real\_v1.py}, \texttt{analyze\_real\_v2.py}, \texttt{analyze\_c4r.py}\\
+Settling error & \texttt{scripts/explore\_real\_v1.py: steady\_state}\\
+Sec.~\ref{sec:mech} & \texttt{scripts/explore\_physical\_p9.py}; \texttt{p8\_hinge\_c4\_mechanisms.py} in \texttt{simulation\_mujoco\_optional/}\\
+Recount, figures & \texttt{scripts/final\_quantify\_2026\_12\_13.py}, \texttt{make\_final\_figures\_2026\_12\_13.py}\\
+\bottomrule
+\end{tabular}\\[3pt]
+\noindent\textit{Data and code availability.} The raw CSV logs and sidecar summaries of every run (including excluded runs), the pre-registration documents with their SHA-256 hashes, the analysis, audit and figure scripts and their result files are archived in the project repository and are available from the author on request; a public release is in preparation. The numbers in this paper can be regenerated from the raw files with the scripts listed above.
+\normalsize
+
+\bibliographystyle{IEEEtran}
+\bibliography{references}
+
+\end{document}

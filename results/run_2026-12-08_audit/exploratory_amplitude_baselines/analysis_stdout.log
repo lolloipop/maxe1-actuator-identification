@@ -1,0 +1,17 @@
+﻿{"budget0_identical_to_saved_benchmark": true, "every_run_8_distinct_candidates": true}
+  regime                comparison  heuristic_mean_AULC_deg  ref_mean_AULC_deg  mean_diff_deg  n_ref_better  n_tied  n_ref_worse                                     boot95_deg  wilcoxon_zsplit_p_raw_unadjusted
+A_scarce         eig - largest_ptp                 0.110299           0.070509      -0.039790            30       0            0 [-0.045245598996746544, -0.034338815616302074]                      1.862645e-09
+A_scarce uncertainty - largest_ptp                 0.110299           0.073498      -0.036801            30       0            0   [-0.04093564593133279, -0.03209981278860142]                      1.862645e-09
+A_scarce            eig - max_slew                 0.065357           0.070509       0.005152             6       0           24   [0.003025372818495213, 0.007494577327844532]                      3.453158e-05
+A_scarce    uncertainty - max_slew                 0.065357           0.073498       0.008141             0       0           30   [0.006034610362467984, 0.010344877067896038]                      1.862645e-09
+  B_v2D0         eig - largest_ptp                 0.113512           0.070394      -0.043118            29       0            1   [-0.0484429188342075, -0.037507046632735894]                      3.725290e-09
+  B_v2D0 uncertainty - largest_ptp                 0.113512           0.076411      -0.037101            30       0            0    [-0.04101036104796474, -0.0329395783979777]                      1.862645e-09
+  B_v2D0            eig - max_slew                 0.065549           0.070394       0.004844            10       0           20   [0.002664597078419052, 0.007245276518644431]                      4.031794e-03
+  B_v2D0    uncertainty - max_slew                 0.065549           0.076411       0.010862             1       0           29    [0.008783085877366476, 0.01280948974701031]                      1.862645e-08
+ C_adapt         eig - largest_ptp                 0.073077           0.067894      -0.005183            30       0            0   [-0.00587006223885556, -0.00451299438288141]                      1.862645e-09
+ C_adapt uncertainty - largest_ptp                 0.073077           0.069254      -0.003823            30       0            0 [-0.004326444349707824, -0.003311522998462892]                      1.862645e-09
+ C_adapt            eig - max_slew                 0.067332           0.067894       0.000562            14       0           16 [0.0001391869324739142, 0.0010284472373766676]                      1.771927e-01
+ C_adapt    uncertainty - max_slew                 0.067332           0.069254       0.001922             1       0           29  [0.0015625755687684703, 0.002300044550450318]                      5.587935e-09
+A_scarce budget1: {'eig': 0.1076, 'fixed': 0.6551, 'largest_ptp': 0.1316, 'max_slew': 0.0659, 'random': 0.3034, 'uncertainty': 0.1316, 'uniform': 0.6551, 'v2_heuristic': 0.1316}
+B_v2D0 budget1: {'eig': 0.1072, 'fixed': 0.5199, 'largest_ptp': 0.1553, 'max_slew': 0.0685, 'random': 0.2727, 'uncertainty': 0.1553, 'uniform': 0.5199, 'v2_heuristic': 0.1553}
+C_adapt budget1: {'eig': 0.0749, 'fixed': 0.2435, 'largest_ptp': 0.0833, 'max_slew': 0.0685, 'random': 0.1737, 'uncertainty': 0.0833, 'uniform': 0.2435, 'v2_heuristic': 0.0833}

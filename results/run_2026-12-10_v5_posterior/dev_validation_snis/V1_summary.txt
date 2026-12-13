@@ -1,0 +1,34 @@
+low-ESS fraction (ESS<200 after retry), SNIS arms, budgets 1-8
+method                 adaptive1  adaptive2  defensive
+condition                                             
+N1_high_noise              0.047        0.0      0.094
+S0_nominal                 0.000        0.0      0.000
+S1_rate_inactive           0.000        0.0      0.000
+S2_rate_low                0.000        0.0      0.047
+S3_slow_tau                0.000        0.0      0.000
+S4_long_delay              0.000        0.0      0.000
+S5_large_deadzone          0.000        0.0      0.062
+X1_quantized_lownoise      0.000        0.0      0.000
+X2_backlash                0.000        0.0      0.000
+X3_second_order            0.000        0.0      0.719
+X4_asymmetric_load         0.000        0.0      0.000
+X5_accel_limit             0.000        0.0      0.000
+
+min ESS
+method                 adaptive1  adaptive2  defensive
+condition                                             
+N1_high_noise               78.0      803.0       17.0
+S0_nominal                 702.0     1246.0      219.0
+S1_rate_inactive           613.0      922.0      201.0
+S2_rate_low                263.0      695.0        3.0
+S3_slow_tau                448.0      675.0      202.0
+S4_long_delay              768.0     1355.0      202.0
+S5_large_deadzone          406.0      901.0      140.0
+X1_quantized_lownoise      298.0      428.0      204.0
+X2_backlash               1092.0     2119.0      201.0
+X3_second_order            221.0      346.0       74.0
+X4_asymmetric_load         753.0     1210.0      205.0
+X5_accel_limit            1854.0     4093.0      202.0
+
+V1 pass (<=10% every condition): {'defensive': False, 'adaptive1': True, 'adaptive2': True}
+budget-0 min ESS: {'adaptive1': 252.0, 'adaptive2': 836.0, 'defensive': 140.0}

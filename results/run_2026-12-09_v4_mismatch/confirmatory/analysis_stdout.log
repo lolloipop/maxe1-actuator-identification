@@ -1,0 +1,25 @@
+family             condition  mean_diff   ci95_lo   ci95_hi  rel_diff_pct  wins_target_lower  ties  losses  p_perm_raw   p_holm                     verdict                         practical
+    F1            S0_nominal   0.003616  0.001761  0.005708      5.331821                 10     0      20    0.000415 0.002905         target higher error              practically relevant
+    F1      S1_rate_inactive   0.004327  0.001827  0.007274      6.279428                 10     0      20    0.000875 0.005250         target higher error              practically relevant
+    F1           S2_rate_low  -0.039927 -0.052734 -0.027079    -36.662915                 28     0       2    0.000005 0.000060          target lower error              practically relevant
+    F1           S3_slow_tau  -0.000107 -0.000194 -0.000027     -0.156947                 19     1      10    0.016615 0.083075 no evidence of a difference            practically equivalent
+    F1         S4_long_delay   0.004017  0.002095  0.006106      5.853376                 10     0      20    0.000060 0.000480         target higher error              practically relevant
+    F1     S5_large_deadzone   0.000583 -0.000246  0.001776      0.856659                 22     0       8    0.490158 0.512237 no evidence of a difference            practically equivalent
+    F1         N1_high_noise   0.002180 -0.000373  0.004840      1.111405                 18     0      12    0.108939 0.326818 no evidence of a difference            practically equivalent
+    F1 X1_quantized_lownoise   0.006144  0.004014  0.008424     16.491682                  3     0      27    0.000005 0.000060         target higher error              practically relevant
+    F1           X2_backlash   0.020324  0.006219  0.037052     12.668919                 18     0      12    0.030560 0.122239 no evidence of a difference              practically relevant
+    F1       X3_second_order  -0.111925 -0.119996 -0.104574    -17.245479                 30     0       0    0.000005 0.000060          target lower error              practically relevant
+    F1    X4_asymmetric_load   0.005615 -0.004416  0.017904      1.162656                 24     0       6    0.256119 0.512237 no evidence of a difference            practically equivalent
+    F1        X5_accel_limit  -0.031755 -0.040016 -0.023726     -6.393302                 28     0       2    0.000005 0.000060          target lower error              practically relevant
+    F2            S0_nominal  -0.003269 -0.005507 -0.001335     -4.377015                 15    13       2    0.000280 0.002240          target lower error inconclusive about practical size
+    F2      S1_rate_inactive  -0.003914 -0.006876 -0.001305     -5.072737                 21     2       7    0.013140 0.052560 no evidence of a difference              practically relevant
+    F2           S2_rate_low   0.001489  0.000059  0.004307      2.206107                  6     4      20    0.000205 0.001845         target higher error inconclusive about practical size
+    F2           S3_slow_tau  -0.000009 -0.000035  0.000017     -0.012644                 14     6      10    0.530472 0.530472 no evidence of a difference            practically equivalent
+    F2         S4_long_delay  -0.003770 -0.006194 -0.001518     -4.933262                 18     8       4    0.003900 0.026880          target lower error inconclusive about practical size
+    F2     S5_large_deadzone  -0.006536 -0.007917 -0.005118     -8.699257                 28     2       0    0.000005 0.000060          target lower error              practically relevant
+    F2         N1_high_noise  -0.003271 -0.004939 -0.001780     -1.622107                 19     5       6    0.000095 0.000950          target lower error            practically equivalent
+    F2 X1_quantized_lownoise  -0.000503 -0.001051 -0.000022     -1.146469                  8    19       3    0.085938 0.187844 no evidence of a difference            practically equivalent
+    F2           X2_backlash   0.016527  0.002612  0.030857     10.063480                 22     2       6    0.062615 0.187844 no evidence of a difference              practically relevant
+    F2       X3_second_order   0.014796  0.006636  0.023388      2.832920                 16     5       9    0.003840 0.026880         target higher error            practically equivalent
+    F2    X4_asymmetric_load   0.007511  0.000302  0.017908      1.561317                  5    15      10    0.010254 0.051270 no evidence of a difference            practically equivalent
+    F2        X5_accel_limit   0.007987  0.004517  0.011906      1.747921                  2    12      16    0.000075 0.000825         target higher error            practically equivalent

@@ -1,0 +1,13 @@
+{
+  "engine": "scipy.integrate.solve_ivp",
+  "executed": true,
+  "actual_hardware": false,
+  "mujoco": false,
+  "MAXE1_DIGITAL_TWIN": false,
+  "conditions": [
+    "nominal",
+    "higher_inertia",
+    "higher_friction"
+  ],
+  "config": "toy illustrative physical coefficients in physics_v2.py"
+}

@@ -1,0 +1,17 @@
+{
+  "attempts": 400,
+  "ok": 400,
+  "failed": 0,
+  "failure_fraction": 0.0,
+  "stop_reason": "duration_reached",
+  "torque_enable_start": 0,
+  "torque_enable_end": 0,
+  "torque_end_read_error": "",
+  "port": "COM3",
+  "baud": 57600,
+  "axis_id": 1,
+  "interval_s": 0.05,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "csv": "gate1a_axis1_20261211_111821_REAL_HARDWARE_UNREVIEWED.csv",
+  "instructions_sent": "READ only"
+}

@@ -1,0 +1,22 @@
+{
+  "frozen_at_local": "2026-12-12T00:04:01",
+  "files": {
+    "prereg": {
+      "PREREGISTRATION_C4R.md": "f87d0b4ec64bc214e37553555d15601be0e1551c58ce5c9d4e95449c124f2ba0"
+    },
+    "code": {
+      "scripts/analyze_c4r.py": "08fb1c0ff09fb2c497ad4ba595b9baf148ad8f9acc524569eb2fa2db0227ccc0",
+      "src/maxe1lab/c4_commands.py": "225c6f1c886845b74ff67c99c6f6fcd94698fa17f4b0320cfc325ada14aa99eb",
+      "src/maxe1lab/gate2_control.py": "09701d56211577e0e9fbfdf97ea01d2b95c0fa75530521c9bda450a9d8767f94",
+      "hardware_write_approved/maxe1_c4r_single_joint.py": "e174f9541dfcaaff10c7f1da242fd9e325aef208ceead3d5c0dd1194020afde0",
+      "src/maxe1lab/models.py": "c860841189c9ab0dadb0d08dfaf28b0c49fcaf4b7ee6f24751e3684fd646da81",
+      "src/maxe1lab/m2_identification.py": "1a50a471ee17f5db0ab7645534b2aad910b12d706ab69ef37c80f2c3893aa319",
+      "src/maxe1lab/m2_asym.py": "e457aed8bb520461b538c7a0422c906efed57c0c4588dc7c117ec3ea1b07175e",
+      "src/maxe1lab/real_trials.py": "30018249ceeb0c5e9c1f5888be4db26ce2a3deb72485933be599a389cb50d222"
+    },
+    "params": {
+      "results/run_real_v2/real_v2_report.json": "7608a1fdf586e1fb45d65db2e03968af58e8380ca1c4d39f5a0d0e7b2b549b85"
+    }
+  },
+  "note": "self-registered (no external timestamp); C4/R = files in data/real/c4r_incoming/S1,S2 recorded after frozen_at_local."
+}

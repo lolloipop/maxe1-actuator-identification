@@ -1,0 +1,46 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+build/
+dist/
+
+# Secrets and local settings (never commit)
+.env
+.env.*
+*.pem
+*.key
+credentials*.json
+.vscode/
+.idea/
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp
+*.swp
+
+# LaTeX build artifacts (sources and final PDFs are kept)
+paper/**/*.aux
+paper/**/*.bbl
+paper/**/*.blg
+paper/**/*.out
+paper/**/*.synctex.gz
+paper/**/*.fdb_latexmk
+paper/**/*.fls
+paper/**/main.log
+
+# Large or non-public media
+*.mp4
+results/v2_mujoco_optional/
+private_robot_trials/
+
+# Derived from ROBOTIS original motion files: not redistributed (manufacturer's terms)
+data/command_reference/
+results/real/bravo_*

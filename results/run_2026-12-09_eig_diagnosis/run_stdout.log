@@ -1,0 +1,1 @@
+{"label": "EXPLORATORY_POST_HOC OFFLINE_SYNTHETIC", "seeds": [0, 29], "regimes": ["A_scarce", "B_v2D0"], "eig_argmax_matches_saved_benchmark": true, "elapsed_s": 620.1}

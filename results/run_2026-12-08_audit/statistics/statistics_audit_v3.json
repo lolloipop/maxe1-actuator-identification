@@ -1,0 +1,880 @@
+{
+ "label": "OFFLINE_SYNTHETIC statistics audit (2026-12-08); verdicts follow the pre-registered rule",
+ "source_csv": "results\\run_2026-12-06\\v3_synthetic\\curves_PER_SEED_SYNTHETIC.csv",
+ "n_seeds": 30,
+ "unit_of_analysis": "one number per seed (mean held-out RMSE over budgets); methods paired within seed",
+ "PRIMARY_A_scarce_AULC_b1-8": {
+  "fixed": {
+   "n_pairs": 30,
+   "n_eig_better": 30,
+   "n_tied": 0,
+   "n_eig_worse": 0,
+   "mean_diff_deg": -0.07522461169781415,
+   "median_diff_deg": -0.08110901403471951,
+   "sd_diff_deg": 0.02664523433848795,
+   "cohens_dz": -2.8231919728007524,
+   "rank_biserial_nonzero_pairs": -1.0,
+   "relative_change_of_mean_pct": -51.61788962948917,
+   "mean_diff_in_noise_units": -1.2226984504533602,
+   "bootstrap95_seed20261206": [
+    -0.08408364472353222,
+    -0.06517464572992827
+   ],
+   "bootstrap95_seed1": [
+    -0.08410029708285767,
+    -0.06577603964760326
+   ],
+   "bootstrap95_seed2": [
+    -0.08415963413191409,
+    -0.065744435009
+   ],
+   "p_variants_raw_SENSITIVITY_ONLY": {
+    "wilcoxon_zsplit": 1.862645149230957e-09,
+    "wilcoxon_wilcox": 1.862645149230957e-09,
+    "wilcoxon_pratt": 1.862645149230957e-09,
+    "wilcoxon_wilcox_exact": 1.862645149230957e-09,
+    "sign_test_binomial": 1.862645149230957e-09,
+    "paired_t": 1.5287890221821805e-15,
+    "signflip_permutation_mean": 4.9999750001249995e-06,
+    "signflip_permutation_method": "Monte Carlo 200000"
+   },
+   "preregistered_test": {
+    "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+    "raw": 1.862645149230957e-09,
+    "rank": 1,
+    "multiplier": 4,
+    "adjusted": 7.450580596923828e-09
+   },
+   "preregistered_verdict": "eig better"
+  },
+  "random": {
+   "n_pairs": 30,
+   "n_eig_better": 26,
+   "n_tied": 0,
+   "n_eig_worse": 4,
+   "mean_diff_deg": -0.058910117084573145,
+   "median_diff_deg": -0.026091140092294553,
+   "sd_diff_deg": 0.08148737341036104,
+   "cohens_dz": -0.7229355250893728,
+   "rank_biserial_nonzero_pairs": -0.9182795698924732,
+   "relative_change_of_mean_pct": -45.51887014986035,
+   "mean_diff_in_noise_units": -0.9575231729302048,
+   "bootstrap95_seed20261206": [
+    -0.08954994683963183,
+    -0.033827669718857735
+   ],
+   "bootstrap95_seed1": [
+    -0.09038929625032005,
+    -0.033337683482672624
+   ],
+   "bootstrap95_seed2": [
+    -0.09105571476472311,
+    -0.033922078637164635
+   ],
+   "p_variants_raw_SENSITIVITY_ONLY": {
+    "wilcoxon_zsplit": 5.718320608139038e-07,
+    "wilcoxon_wilcox": 5.718320608139038e-07,
+    "wilcoxon_pratt": 5.718320608139038e-07,
+    "wilcoxon_wilcox_exact": 5.718320608139038e-07,
+    "sign_test_binomial": 5.9476122260093696e-05,
+    "paired_t": 0.00044630441714744437,
+    "signflip_permutation_mean": 4.9999750001249995e-06,
+    "signflip_permutation_method": "Monte Carlo 200000"
+   },
+   "preregistered_test": {
+    "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+    "raw": 5.718320608139038e-07,
+    "rank": 3,
+    "multiplier": 2,
+    "adjusted": 1.1436641216278076e-06
+   },
+   "preregistered_verdict": "eig better"
+  },
+  "uniform": {
+   "n_pairs": 30,
+   "n_eig_better": 30,
+   "n_tied": 0,
+   "n_eig_worse": 0,
+   "mean_diff_deg": -0.06867855742899756,
+   "median_diff_deg": -0.07616701474028695,
+   "sd_diff_deg": 0.026205353133285626,
+   "cohens_dz": -2.6207835124252967,
+   "rank_biserial_nonzero_pairs": -1.0,
+   "relative_change_of_mean_pct": -49.342456826273725,
+   "mean_diff_in_noise_units": -1.1162990921792622,
+   "bootstrap95_seed20261206": [
+    -0.07735372855179591,
+    -0.05890229216216622
+   ],
+   "bootstrap95_seed1": [
+    -0.07743031351086792,
+    -0.05933461243470401
+   ],
+   "bootstrap95_seed2": [
+    -0.07746016603358029,
+    -0.05925552747524743
+   ],
+   "p_variants_raw_SENSITIVITY_ONLY": {
+    "wilcoxon_zsplit": 1.862645149230957e-09,
+    "wilcoxon_wilcox": 1.862645149230957e-09,
+    "wilcoxon_pratt": 1.862645149230957e-09,
+    "wilcoxon_wilcox_exact": 1.862645149230957e-09,
+    "sign_test_binomial": 1.862645149230957e-09,
+    "paired_t": 1.0385992710690735e-14,
+    "signflip_permutation_mean": 4.9999750001249995e-06,
+    "signflip_permutation_method": "Monte Carlo 200000"
+   },
+   "preregistered_test": {
+    "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+    "raw": 1.862645149230957e-09,
+    "rank": 2,
+    "multiplier": 3,
+    "adjusted": 7.450580596923828e-09
+   },
+   "preregistered_verdict": "eig better"
+  },
+  "uncertainty": {
+   "n_pairs": 30,
+   "n_eig_better": 11,
+   "n_tied": 14,
+   "n_eig_worse": 5,
+   "mean_diff_deg": -0.0029885966938792943,
+   "median_diff_deg": 0.0,
+   "sd_diff_deg": 0.0056517411829547105,
+   "cohens_dz": -0.5287922070622608,
+   "rank_biserial_nonzero_pairs": -0.7205882352941176,
+   "relative_change_of_mean_pct": -4.066251246005216,
+   "mean_diff_in_noise_units": -0.048576555786228534,
+   "bootstrap95_seed20261206": [
+    -0.005100627782835649,
+    -0.0011678229524389916
+   ],
+   "bootstrap95_seed1": [
+    -0.005112586855420766,
+    -0.0011870486939064044
+   ],
+   "bootstrap95_seed2": [
+    -0.0051106156875142085,
+    -0.0011790539137644814
+   ],
+   "p_variants_raw_SENSITIVITY_ONLY": {
+    "wilcoxon_zsplit": 0.058138573793516876,
+    "wilcoxon_wilcox": 0.011285575373529621,
+    "wilcoxon_pratt": 0.04758324845698235,
+    "wilcoxon_wilcox_exact": 0.009185791015625,
+    "sign_test_binomial": 0.210113525390625,
+    "paired_t": 0.007110577086795862,
+    "signflip_permutation_mean": 0.00189208984375,
+    "signflip_permutation_method": "exact (2^16)"
+   },
+   "preregistered_test": {
+    "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+    "raw": 0.058138573793516876,
+    "rank": 4,
+    "multiplier": 1,
+    "adjusted": 0.058138573793516876
+   },
+   "preregistered_verdict": "no evidence of a difference"
+  }
+ },
+ "secondary_not_multiplicity_controlled_across_endpoints": {
+  "A_scarce_budget2": {
+   "fixed": {
+    "n_pairs": 30,
+    "n_eig_better": 30,
+    "n_tied": 0,
+    "n_eig_worse": 0,
+    "mean_diff_deg": -0.054110076174614476,
+    "median_diff_deg": -0.03686318108840745,
+    "sd_diff_deg": 0.02890840382892524,
+    "cohens_dz": -1.8717766810934364,
+    "rank_biserial_nonzero_pairs": -1.0,
+    "relative_change_of_mean_pct": -45.3078069229431,
+    "mean_diff_in_noise_units": -0.8795034603619878,
+    "bootstrap95_seed20261206": [
+     -0.06472362744224239,
+     -0.04428615367472113
+    ],
+    "bootstrap95_seed1": [
+     -0.06453980643166898,
+     -0.04456159843850266
+    ],
+    "bootstrap95_seed2": [
+     -0.06506385745148661,
+     -0.04470832826775101
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 1.862645149230957e-09,
+     "wilcoxon_wilcox": 1.862645149230957e-09,
+     "wilcoxon_pratt": 1.862645149230957e-09,
+     "wilcoxon_wilcox_exact": 1.862645149230957e-09,
+     "sign_test_binomial": 1.862645149230957e-09,
+     "paired_t": 3.7399936911857796e-11,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.862645149230957e-09,
+     "rank": 1,
+     "multiplier": 4,
+     "adjusted": 7.450580596923828e-09
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "random": {
+    "n_pairs": 30,
+    "n_eig_better": 29,
+    "n_tied": 0,
+    "n_eig_worse": 1,
+    "mean_diff_deg": -0.15448201153970284,
+    "median_diff_deg": -0.034772558807736345,
+    "sd_diff_deg": 0.25002283544349246,
+    "cohens_dz": -0.6178716086699898,
+    "rank_biserial_nonzero_pairs": -0.9827956989247312,
+    "relative_change_of_mean_pct": -70.28310323907158,
+    "mean_diff_in_noise_units": -2.510945711375488,
+    "bootstrap95_seed20261206": [
+     -0.24837318933874772,
+     -0.07362778130891269
+    ],
+    "bootstrap95_seed1": [
+     -0.24995686105714687,
+     -0.07414627780181555
+    ],
+    "bootstrap95_seed2": [
+     -0.2494294272134039,
+     -0.07470680897718154
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 1.30385160446167e-08,
+     "wilcoxon_wilcox": 1.30385160446167e-08,
+     "wilcoxon_pratt": 1.30385160446167e-08,
+     "wilcoxon_wilcox_exact": 1.30385160446167e-08,
+     "sign_test_binomial": 5.774199962615967e-08,
+     "paired_t": 0.0020635641123338635,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.30385160446167e-08,
+     "rank": 2,
+     "multiplier": 3,
+     "adjusted": 3.91155481338501e-08
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uniform": {
+    "n_pairs": 30,
+    "n_eig_better": 17,
+    "n_tied": 1,
+    "n_eig_worse": 12,
+    "mean_diff_deg": -0.0005243540546601936,
+    "median_diff_deg": -0.00025497406729979924,
+    "sd_diff_deg": 0.0010005011316412368,
+    "cohens_dz": -0.5240914158688011,
+    "rank_biserial_nonzero_pairs": -0.5080459770114942,
+    "relative_change_of_mean_pct": -0.7963824802858105,
+    "mean_diff_in_noise_units": -0.008522834158286322,
+    "bootstrap95_seed20261206": [
+     -0.0009081186718950499,
+     -0.00018109262681255907
+    ],
+    "bootstrap95_seed1": [
+     -0.000882400932312991,
+     -0.00019345578107780832
+    ],
+    "bootstrap95_seed2": [
+     -0.0008980501286259162,
+     -0.00018053206793027955
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.020113580186398246,
+     "wilcoxon_wilcox": 0.016877583744026235,
+     "wilcoxon_pratt": 0.02010699652999897,
+     "wilcoxon_wilcox_exact": 0.01574459671974182,
+     "sign_test_binomial": 0.45825831964612007,
+     "paired_t": 0.007574921686040281,
+     "signflip_permutation_mean": 0.005604971975140124,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.020113580186398246,
+     "rank": 3,
+     "multiplier": 2,
+     "adjusted": 0.04022716037279649
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uncertainty": {
+    "n_pairs": 30,
+    "n_eig_better": 0,
+    "n_tied": 30,
+    "n_eig_worse": 0,
+    "mean_diff_deg": 0.0,
+    "median_diff_deg": 0.0,
+    "sd_diff_deg": 0.0,
+    "cohens_dz": null,
+    "rank_biserial_nonzero_pairs": null,
+    "relative_change_of_mean_pct": 0.0,
+    "mean_diff_in_noise_units": 0.0,
+    "bootstrap95_seed20261206": [
+     0.0,
+     0.0
+    ],
+    "bootstrap95_seed1": [
+     0.0,
+     0.0
+    ],
+    "bootstrap95_seed2": [
+     0.0,
+     0.0
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "sign_test_binomial": 1.0,
+     "paired_t": 1.0,
+     "signflip_permutation_mean": 1.0,
+     "signflip_permutation_method": "no non-zero pairs"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.0,
+     "rank": 4,
+     "multiplier": 1,
+     "adjusted": 1.0
+    },
+    "preregistered_verdict": "no evidence of a difference"
+   }
+  },
+  "A_scarce_budget8": {
+   "fixed": {
+    "n_pairs": 30,
+    "n_eig_better": 10,
+    "n_tied": 6,
+    "n_eig_worse": 14,
+    "mean_diff_deg": 5.7296252865973496e-05,
+    "median_diff_deg": 0.0,
+    "sd_diff_deg": 0.000275734120789848,
+    "cohens_dz": 0.20779529461876825,
+    "rank_biserial_nonzero_pairs": 0.2733333333333333,
+    "relative_change_of_mean_pct": 0.08802903616553052,
+    "mean_diff_in_noise_units": 0.0009312914751548709,
+    "bootstrap95_seed20261206": [
+     -4.1543312399786146e-05,
+     0.00015847903290824392
+    ],
+    "bootstrap95_seed1": [
+     -3.696240309287628e-05,
+     0.0001537902951248526
+    ],
+    "bootstrap95_seed2": [
+     -4.322446644098737e-05,
+     0.00015094830199816934
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.27521470414890437,
+     "wilcoxon_wilcox": 0.24142655338204444,
+     "wilcoxon_pratt": 0.2733387543786222,
+     "wilcoxon_wilcox_exact": 0.2522493600845337,
+     "sign_test_binomial": 0.5412561893463135,
+     "paired_t": 0.26437704216570207,
+     "signflip_permutation_mean": 0.26429367853160735,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.27521470414890437,
+     "rank": 2,
+     "multiplier": 3,
+     "adjusted": 0.8979883217140285
+    },
+    "preregistered_verdict": "no evidence of a difference"
+   },
+   "random": {
+    "n_pairs": 30,
+    "n_eig_better": 12,
+    "n_tied": 6,
+    "n_eig_worse": 12,
+    "mean_diff_deg": -0.005107478687577965,
+    "median_diff_deg": 0.0,
+    "sd_diff_deg": 0.019629733402996036,
+    "cohens_dz": -0.26019093498225626,
+    "rank_biserial_nonzero_pairs": -0.3933333333333333,
+    "relative_change_of_mean_pct": -7.270155250757172,
+    "mean_diff_in_noise_units": -0.08301679644571171,
+    "bootstrap95_seed20261206": [
+     -0.013126514708636045,
+     -5.339818590046484e-05
+    ],
+    "bootstrap95_seed1": [
+     -0.013122058041873573,
+     -6.383319375783441e-05
+    ],
+    "bootstrap95_seed2": [
+     -0.013201734586171328,
+     -5.348970924930613e-05
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.22449708042850713,
+     "wilcoxon_wilcox": 0.09185084396186832,
+     "wilcoxon_pratt": 0.22268696257463483,
+     "wilcoxon_wilcox_exact": 0.09509599208831787,
+     "sign_test_binomial": 1.0,
+     "paired_t": 0.1647957863274276,
+     "signflip_permutation_mean": 0.04165479172604137,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.22449708042850713,
+     "rank": 1,
+     "multiplier": 4,
+     "adjusted": 0.8979883217140285
+    },
+    "preregistered_verdict": "no evidence of a difference"
+   },
+   "uniform": {
+    "n_pairs": 30,
+    "n_eig_better": 6,
+    "n_tied": 16,
+    "n_eig_worse": 8,
+    "mean_diff_deg": -1.953505809989588e-05,
+    "median_diff_deg": 0.0,
+    "sd_diff_deg": 0.00025125105610036055,
+    "cohens_dz": -0.07775114820648847,
+    "rank_biserial_nonzero_pairs": -0.08571428571428572,
+    "relative_change_of_mean_pct": -0.029977960595849933,
+    "mean_diff_in_noise_units": -0.0003175222141951331,
+    "bootstrap95_seed20261206": [
+     -0.00011434025893728376,
+     6.074175959291368e-05
+    ],
+    "bootstrap95_seed1": [
+     -0.0001147864221332168,
+     5.990806812213985e-05
+    ],
+    "bootstrap95_seed2": [
+     -0.00011523470218323574,
+     6.017448020971027e-05
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.8096271622434685,
+     "wilcoxon_wilcox": 0.7775646168566407,
+     "wilcoxon_pratt": 0.7965540848725488,
+     "wilcoxon_wilcox_exact": 0.8077392578125,
+     "sign_test_binomial": 0.79052734375,
+     "paired_t": 0.6733535638006004,
+     "signflip_permutation_mean": 0.7156982421875,
+     "signflip_permutation_method": "exact (2^14)"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.8096271622434685,
+     "rank": 3,
+     "multiplier": 2,
+     "adjusted": 1.0
+    },
+    "preregistered_verdict": "no evidence of a difference"
+   },
+   "uncertainty": {
+    "n_pairs": 30,
+    "n_eig_better": 0,
+    "n_tied": 30,
+    "n_eig_worse": 0,
+    "mean_diff_deg": 0.0,
+    "median_diff_deg": 0.0,
+    "sd_diff_deg": 0.0,
+    "cohens_dz": null,
+    "rank_biserial_nonzero_pairs": null,
+    "relative_change_of_mean_pct": 0.0,
+    "mean_diff_in_noise_units": 0.0,
+    "bootstrap95_seed20261206": [
+     0.0,
+     0.0
+    ],
+    "bootstrap95_seed1": [
+     0.0,
+     0.0
+    ],
+    "bootstrap95_seed2": [
+     0.0,
+     0.0
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "sign_test_binomial": 1.0,
+     "paired_t": 1.0,
+     "signflip_permutation_mean": 1.0,
+     "signflip_permutation_method": "no non-zero pairs"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.0,
+     "rank": 4,
+     "multiplier": 1,
+     "adjusted": 1.0
+    },
+    "preregistered_verdict": "no evidence of a difference"
+   }
+  },
+  "B_v2D0_AULC_b1-8": {
+   "fixed": {
+    "n_pairs": 30,
+    "n_eig_better": 30,
+    "n_tied": 0,
+    "n_eig_worse": 0,
+    "mean_diff_deg": -0.056830983711465645,
+    "median_diff_deg": -0.062468189091875556,
+    "sd_diff_deg": 0.03170340841546785,
+    "cohens_dz": -1.7925827711236955,
+    "rank_biserial_nonzero_pairs": -1.0,
+    "relative_change_of_mean_pct": -44.66974089964625,
+    "mean_diff_in_noise_units": -0.9237290050879496,
+    "bootstrap95_seed20261206": [
+     -0.06769134837979364,
+     -0.04557799812408798
+    ],
+    "bootstrap95_seed1": [
+     -0.06741224734136043,
+     -0.04566328444688765
+    ],
+    "bootstrap95_seed2": [
+     -0.06778394286689453,
+     -0.045592039809957956
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 1.862645149230957e-09,
+     "wilcoxon_wilcox": 1.862645149230957e-09,
+     "wilcoxon_pratt": 1.862645149230957e-09,
+     "wilcoxon_wilcox_exact": 1.862645149230957e-09,
+     "sign_test_binomial": 1.862645149230957e-09,
+     "paired_t": 9.986458671274758e-11,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.862645149230957e-09,
+     "rank": 1,
+     "multiplier": 4,
+     "adjusted": 7.450580596923828e-09
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "random": {
+    "n_pairs": 30,
+    "n_eig_better": 26,
+    "n_tied": 0,
+    "n_eig_worse": 4,
+    "mean_diff_deg": -0.057579489350933696,
+    "median_diff_deg": -0.03291908889179263,
+    "sd_diff_deg": 0.08116320704695622,
+    "cohens_dz": -0.7094284645211422,
+    "rank_biserial_nonzero_pairs": -0.9311827956989247,
+    "relative_change_of_mean_pct": -44.99336319139405,
+    "mean_diff_in_noise_units": -0.9358951919897796,
+    "bootstrap95_seed20261206": [
+     -0.0890118744007097,
+     -0.033508004898258434
+    ],
+    "bootstrap95_seed1": [
+     -0.08857533126531479,
+     -0.033585335878725406
+    ],
+    "bootstrap95_seed2": [
+     -0.09052398879466379,
+     -0.0335569207147637
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 3.1478703022003174e-07,
+     "wilcoxon_wilcox": 3.1478703022003174e-07,
+     "wilcoxon_pratt": 3.1478703022003174e-07,
+     "wilcoxon_wilcox_exact": 3.1478703022003174e-07,
+     "sign_test_binomial": 5.9476122260093696e-05,
+     "paired_t": 0.000545171901751557,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 3.1478703022003174e-07,
+     "rank": 3,
+     "multiplier": 2,
+     "adjusted": 6.295740604400635e-07
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uniform": {
+    "n_pairs": 30,
+    "n_eig_better": 30,
+    "n_tied": 0,
+    "n_eig_worse": 0,
+    "mean_diff_deg": -0.05197706929079259,
+    "median_diff_deg": -0.05827199140268604,
+    "sd_diff_deg": 0.03153878963155741,
+    "cohens_dz": -1.6480362720953894,
+    "rank_biserial_nonzero_pairs": -1.0,
+    "relative_change_of_mean_pct": -42.475032861855915,
+    "mean_diff_in_noise_units": -0.8448336341868511,
+    "bootstrap95_seed20261206": [
+     -0.06289595931305209,
+     -0.04099063327713307
+    ],
+    "bootstrap95_seed1": [
+     -0.06255946366039007,
+     -0.04065952970582717
+    ],
+    "bootstrap95_seed2": [
+     -0.06282379606775397,
+     -0.040981389812497465
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 1.862645149230957e-09,
+     "wilcoxon_wilcox": 1.862645149230957e-09,
+     "wilcoxon_pratt": 1.862645149230957e-09,
+     "wilcoxon_wilcox_exact": 1.862645149230957e-09,
+     "sign_test_binomial": 1.862645149230957e-09,
+     "paired_t": 6.388099192199148e-10,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.862645149230957e-09,
+     "rank": 2,
+     "multiplier": 3,
+     "adjusted": 7.450580596923828e-09
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uncertainty": {
+    "n_pairs": 30,
+    "n_eig_better": 18,
+    "n_tied": 10,
+    "n_eig_worse": 2,
+    "mean_diff_deg": -0.006017421332042719,
+    "median_diff_deg": -0.001000816789824343,
+    "sd_diff_deg": 0.0070708786708351835,
+    "cohens_dz": -0.8510146492630972,
+    "rank_biserial_nonzero_pairs": -0.9333333333333333,
+    "relative_change_of_mean_pct": -7.87504870639459,
+    "mean_diff_in_noise_units": -0.09780697530177374,
+    "bootstrap95_seed20261206": [
+     -0.008528502423212344,
+     -0.0035631344303546386
+    ],
+    "bootstrap95_seed1": [
+     -0.008544374007616599,
+     -0.003595569529654787
+    ],
+    "bootstrap95_seed2": [
+     -0.008521309219244249,
+     -0.003608712132338467
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.0002357688615471061,
+     "wilcoxon_wilcox": 0.00025359518031722964,
+     "wilcoxon_pratt": 0.00018544514734995926,
+     "wilcoxon_wilcox_exact": 3.62396240234375e-05,
+     "sign_test_binomial": 0.0004024505615234375,
+     "paired_t": 6.498870694371125e-05,
+     "signflip_permutation_mean": 4.4999775001124996e-05,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.0002357688615471061,
+     "rank": 4,
+     "multiplier": 1,
+     "adjusted": 0.0002357688615471061
+    },
+    "preregistered_verdict": "eig better"
+   }
+  },
+  "C_adapt_AULC_b1-8": {
+   "fixed": {
+    "n_pairs": 30,
+    "n_eig_better": 27,
+    "n_tied": 0,
+    "n_eig_worse": 3,
+    "mean_diff_deg": -0.024501152363486194,
+    "median_diff_deg": -0.002459502346769317,
+    "sd_diff_deg": 0.05052615405244156,
+    "cohens_dz": -0.4849201927788967,
+    "rank_biserial_nonzero_pairs": -0.9440860215053763,
+    "relative_change_of_mean_pct": -26.517718708456847,
+    "mean_diff_in_noise_units": -0.3982409527017439,
+    "bootstrap95_seed20261206": [
+     -0.04412671528352838,
+     -0.008509900613516707
+    ],
+    "bootstrap95_seed1": [
+     -0.04358201767692984,
+     -0.008644884720616254
+    ],
+    "bootstrap95_seed2": [
+     -0.04338259538162333,
+     -0.009050102522536907
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 1.6391277313232422e-07,
+     "wilcoxon_wilcox": 1.6391277313232422e-07,
+     "wilcoxon_pratt": 1.6391277313232422e-07,
+     "wilcoxon_wilcox_exact": 1.6391277313232422e-07,
+     "sign_test_binomial": 8.430331945419312e-06,
+     "paired_t": 0.012714968897829887,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 1.6391277313232422e-07,
+     "rank": 2,
+     "multiplier": 3,
+     "adjusted": 4.917383193969727e-07
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "random": {
+    "n_pairs": 30,
+    "n_eig_better": 28,
+    "n_tied": 0,
+    "n_eig_worse": 2,
+    "mean_diff_deg": -0.03514986451666819,
+    "median_diff_deg": -0.006881541105266238,
+    "sd_diff_deg": 0.05807660465891333,
+    "cohens_dz": -0.6052327735601112,
+    "rank_biserial_nonzero_pairs": -0.9612903225806452,
+    "relative_change_of_mean_pct": -34.11147290604684,
+    "mean_diff_in_noise_units": -0.57132478198521,
+    "bootstrap95_seed20261206": [
+     -0.057315988238199125,
+     -0.01668614525071585
+    ],
+    "bootstrap95_seed1": [
+     -0.056599345585524534,
+     -0.016574006404030072
+    ],
+    "bootstrap95_seed2": [
+     -0.05644741579695373,
+     -0.016655168304180144
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 6.146728992462158e-08,
+     "wilcoxon_wilcox": 6.146728992462158e-08,
+     "wilcoxon_pratt": 6.146728992462158e-08,
+     "wilcoxon_wilcox_exact": 6.146728992462158e-08,
+     "sign_test_binomial": 8.67992639541626e-07,
+     "paired_t": 0.0024693856806114168,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 6.146728992462158e-08,
+     "rank": 1,
+     "multiplier": 4,
+     "adjusted": 2.4586915969848633e-07
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uniform": {
+    "n_pairs": 30,
+    "n_eig_better": 25,
+    "n_tied": 0,
+    "n_eig_worse": 5,
+    "mean_diff_deg": -0.02129108658817687,
+    "median_diff_deg": -0.0015174642802589164,
+    "sd_diff_deg": 0.048232807783510655,
+    "cohens_dz": -0.4414233291941103,
+    "rank_biserial_nonzero_pairs": -0.7591397849462366,
+    "relative_change_of_mean_pct": -23.872856104091547,
+    "mean_diff_in_noise_units": -0.3460646454967161,
+    "bootstrap95_seed20261206": [
+     -0.0397757417851163,
+     -0.006493624505039624
+    ],
+    "bootstrap95_seed1": [
+     -0.03930809480084096,
+     -0.00665413085115748
+    ],
+    "bootstrap95_seed2": [
+     -0.0389577030332304,
+     -0.0066905505343044
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 0.00011058151721954346,
+     "wilcoxon_wilcox": 0.00011058151721954346,
+     "wilcoxon_pratt": 0.00011058151721954346,
+     "wilcoxon_wilcox_exact": 0.00011058151721954346,
+     "sign_test_binomial": 0.0003249142318964005,
+     "paired_t": 0.02212761037535218,
+     "signflip_permutation_mean": 3.9999800000999996e-05,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 0.00011058151721954346,
+     "rank": 4,
+     "multiplier": 1,
+     "adjusted": 0.00011058151721954346
+    },
+    "preregistered_verdict": "eig better"
+   },
+   "uncertainty": {
+    "n_pairs": 30,
+    "n_eig_better": 19,
+    "n_tied": 11,
+    "n_eig_worse": 0,
+    "mean_diff_deg": -0.001359828787102174,
+    "median_diff_deg": -0.0010738967744939806,
+    "sd_diff_deg": 0.001433462139534238,
+    "cohens_dz": -0.948632509780838,
+    "rank_biserial_nonzero_pairs": -1.0,
+    "relative_change_of_mean_pct": -1.9635360841101368,
+    "mean_diff_in_noise_units": -0.022102613936390895,
+    "bootstrap95_seed20261206": [
+     -0.0018920308620585919,
+     -0.0008605561898560296
+    ],
+    "bootstrap95_seed1": [
+     -0.0018769039941338274,
+     -0.000852304239118047
+    ],
+    "bootstrap95_seed2": [
+     -0.0018604157620795024,
+     -0.0008688892999172514
+    ],
+    "p_variants_raw_SENSITIVITY_ONLY": {
+     "wilcoxon_zsplit": 3.667866056246051e-05,
+     "wilcoxon_wilcox": 0.0001318338889828333,
+     "wilcoxon_pratt": 2.4670110173817192e-05,
+     "wilcoxon_wilcox_exact": 3.814697265625e-06,
+     "sign_test_binomial": 3.814697265625e-06,
+     "paired_t": 1.4716377881141794e-05,
+     "signflip_permutation_mean": 4.9999750001249995e-06,
+     "signflip_permutation_method": "Monte Carlo 200000"
+    },
+    "preregistered_test": {
+     "test": "scipy.stats.wilcoxon, two-sided, zero_method=zsplit (zero handling NOT specified in the pre-registration)",
+     "raw": 3.667866056246051e-05,
+     "rank": 3,
+     "multiplier": 2,
+     "adjusted": 7.335732112492102e-05
+    },
+    "preregistered_verdict": "eig better"
+   }
+  }
+ },
+ "eig_vs_uncertainty_identical_selection_sequences": {
+  "A_scarce": 10,
+  "B_v2D0": 7,
+  "C_adapt": 10
+ },
+ "eig_vs_uncertainty_identical_first_pick": {
+  "A_scarce": 20,
+  "B_v2D0": 11,
+  "C_adapt": 13
+ }
+}

@@ -1,0 +1,13 @@
+{
+  "frozen_at_local": "2026-12-11T14:38:20",
+  "code_before": {
+    "scripts/analyze_real_v1.py": "a972a9a6542490f735406d17c936c6c7cc54e8919be6ab92591ed5a1ca88e38d"
+  },
+  "code_after": {
+    "scripts/analyze_real_v1.py": "e8838832308c66e2631f5ca92e26527353dd1b606e6cadbfd7a47f23712274eb"
+  },
+  "amendment_doc": {
+    "AMENDMENT_REAL_v1_01.md": "ea1e8159c4a8765d3ee5ca932e4c9a0471341e789b76ac8723f6f7381c584980"
+  },
+  "note": "Written before any model was fitted to real data. Implements re-record-once for C1."
+}

@@ -1,0 +1,76 @@
+{
+  "all_reproduced": true,
+  "tolerance": 1e-08,
+  "files": [
+    {
+      "file": "v2_synthetic/learning_curves_PER_SEED_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 2.220446049250313e-15,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/adaptation_curves_PER_SEED_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 4.218847493575595e-15,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/selected_candidates_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 0.0,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/acquisition_scores_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 7.09405867382884e-10,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/model_comparison_PER_TRIAL_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 2.9976021664879227e-15,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/fit_parameters_PER_SEED_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 0.0,
+      "reproduced": true
+    },
+    {
+      "file": "v2_synthetic/acquisition_ablation_PER_SEED_SYNTHETIC.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 1.7763568394002505e-15,
+      "reproduced": true
+    },
+    {
+      "file": "v2_numerical_physics/physics_nominal.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 0.0,
+      "reproduced": true
+    },
+    {
+      "file": "v2_numerical_physics/physics_higher_inertia.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 0.0,
+      "reproduced": true
+    },
+    {
+      "file": "v2_numerical_physics/physics_higher_friction.csv",
+      "same_shape_and_columns": true,
+      "text_columns_equal": true,
+      "max_abs_numeric_diff": 0.0,
+      "reproduced": true
+    }
+  ]
+}

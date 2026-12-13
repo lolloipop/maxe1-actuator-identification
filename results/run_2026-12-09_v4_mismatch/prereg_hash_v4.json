@@ -1,0 +1,15 @@
+{
+  "frozen_at_local": "2026-12-09T23:58:09+09:00",
+  "note": "Self-registered freeze (no external timestamp). Evaluation seeds 2000-2029 not run before this moment; dev seeds 3000-3001 inspected only for crashes/NaN/run time.",
+  "files": {
+    "results/run_2026-12-09_v4_mismatch/PREREGISTRATION_v4.md": "063e37f76321c2fd3a4267549003c35573a61f65cb8adb18290c3daab6031910",
+    "src/maxe1lab/oracles_v4.py": "a3867a40a72e1266cec03b9da91cdf2b366d58fb8b29a2ebe386163cdd0454e4",
+    "src/maxe1lab/selectors_v4.py": "aef1cb36961d63cf420e77e9fb110d43b5245c4afa9e78933695795afd199316",
+    "src/maxe1lab/acquisition_v3.py": "07c0ae4bb1175faae1e851dee7f82d68a5b72ae1af09df97d88d8460be3f81d6",
+    "src/maxe1lab/m2_identification.py": "1a50a471ee17f5db0ab7645534b2aad910b12d706ab69ef37c80f2c3893aa319",
+    "src/maxe1lab/acquisition_v2.py": "809319084f9d6fb51a560f978b3742813e2fc5f3cf6f9a79d1fbc5c71d666365",
+    "src/maxe1lab/synthetic.py": "994102702a7261d341ccea6e90ce0d6b66e0e150a438fcd406a9c723b60ffd1c",
+    "scripts/benchmark_v4_mismatch.py": "2edd7053b452aa2a4f68bb72bcbbe025dc9a1720704d483ac8d4842e6c6d91c5",
+    "scripts/analyze_v4_mismatch.py": "240f0f7f4422b7cd3b505713b68a8e795e5df528641c61ceb3956124497e2ffc"
+  }
+}

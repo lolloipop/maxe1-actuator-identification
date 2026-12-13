@@ -1,0 +1,17 @@
+{
+  "source": "REAL_HARDWARE_LOG",
+  "file": "maxe1_axis1_20261119_001030.csv",
+  "n_samples": 150,
+  "n_ok": 150,
+  "n_non_ok": 0,
+  "duration_s": 14.907,
+  "mean_sample_interval_ms": 100.0469798657718,
+  "median_sample_interval_ms": 94.0000000000012,
+  "min_sample_interval_ms": 77.9999999999994,
+  "max_sample_interval_ms": 125.0,
+  "approx_sample_hz": 9.995304219494198,
+  "goal_span_ticks": 0.0,
+  "present_span_ticks": 0.0,
+  "dynamic_model_ready": false,
+  "caution": "Status ok means all recorded read transactions succeeded; no packet-loss-rate estimate without attempts log."
+}

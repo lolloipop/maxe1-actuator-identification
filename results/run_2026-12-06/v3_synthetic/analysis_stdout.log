@@ -1,0 +1,233 @@
+{
+ "label": "OFFLINE_SYNTHETIC; pre-registered analysis",
+ "n_seeds": 30,
+ "direction": "difference = eig minus baseline; negative = eig lower error",
+ "PRIMARY_A_scarce_AULC_b1-8": {
+  "fixed": {
+   "mean_diff_deg": -0.07522461169781415,
+   "median_diff_deg": -0.08110901403471951,
+   "ci95_deg": [
+    -0.08408364472353222,
+    -0.06517464572992827
+   ],
+   "n_seeds": 30,
+   "seeds_target_better": 30,
+   "seeds_tied": 0,
+   "wilcoxon_p_raw": 1.862645149230957e-09,
+   "wilcoxon_p_holm": 7.450580596923828e-09,
+   "verdict": "eig better"
+  },
+  "random": {
+   "mean_diff_deg": -0.058910117084573145,
+   "median_diff_deg": -0.026091140092294553,
+   "ci95_deg": [
+    -0.09011524039357467,
+    -0.03368974732559902
+   ],
+   "n_seeds": 30,
+   "seeds_target_better": 26,
+   "seeds_tied": 0,
+   "wilcoxon_p_raw": 5.718320608139038e-07,
+   "wilcoxon_p_holm": 1.1436641216278076e-06,
+   "verdict": "eig better"
+  },
+  "uniform": {
+   "mean_diff_deg": -0.06867855742899756,
+   "median_diff_deg": -0.07616701474028695,
+   "ci95_deg": [
+    -0.07743469142782688,
+    -0.05879558920760936
+   ],
+   "n_seeds": 30,
+   "seeds_target_better": 30,
+   "seeds_tied": 0,
+   "wilcoxon_p_raw": 1.862645149230957e-09,
+   "wilcoxon_p_holm": 7.450580596923828e-09,
+   "verdict": "eig better"
+  },
+  "uncertainty": {
+   "mean_diff_deg": -0.0029885966938792943,
+   "median_diff_deg": 0.0,
+   "ci95_deg": [
+    -0.005064564369575977,
+    -0.0011724895951986502
+   ],
+   "n_seeds": 30,
+   "seeds_target_better": 11,
+   "seeds_tied": 14,
+   "wilcoxon_p_raw": 0.058138573793516876,
+   "wilcoxon_p_holm": 0.058138573793516876,
+   "verdict": "no evidence of a difference"
+  }
+ },
+ "secondary": {
+  "A_scarce_budget2": {
+   "fixed": {
+    "mean_diff_deg": -0.054110076174614476,
+    "median_diff_deg": -0.03686318108840745,
+    "ci95_deg": [
+     -0.06472362744224239,
+     -0.04428615367472113
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 30,
+    "seeds_tied": 0,
+    "wilcoxon_p_raw": 1.862645149230957e-09,
+    "wilcoxon_p_holm": 7.450580596923828e-09,
+    "verdict": "eig better"
+   },
+   "random": {
+    "mean_diff_deg": -0.15448201153970284,
+    "median_diff_deg": -0.034772558807736345,
+    "ci95_deg": [
+     -0.24860660245321095,
+     -0.07385229617605475
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 29,
+    "seeds_tied": 0,
+    "wilcoxon_p_raw": 1.30385160446167e-08,
+    "wilcoxon_p_holm": 3.91155481338501e-08,
+    "verdict": "eig better"
+   },
+   "uniform": {
+    "mean_diff_deg": -0.0005243540546601936,
+    "median_diff_deg": -0.00025497406729979924,
+    "ci95_deg": [
+     -0.0008870884969382034,
+     -0.00017845145576226242
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 17,
+    "seeds_tied": 1,
+    "wilcoxon_p_raw": 0.020113580186398246,
+    "wilcoxon_p_holm": 0.04022716037279649,
+    "verdict": "eig better"
+   },
+   "uncertainty": {
+    "mean_diff_deg": 0.0,
+    "median_diff_deg": 0.0,
+    "ci95_deg": [
+     0.0,
+     0.0
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 0,
+    "seeds_tied": 30,
+    "wilcoxon_p_raw": 1.0,
+    "wilcoxon_p_holm": 1.0,
+    "verdict": "no evidence of a difference"
+   }
+  },
+  "A_scarce_budget8": {
+   "fixed": {
+    "mean_diff_deg": 5.7296252865973496e-05,
+    "median_diff_deg": 0.0,
+    "ci95_deg": [
+     -4.1543312399786146e-05,
+     0.00015847903290824392
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 10,
+    "seeds_tied": 6,
+    "wilcoxon_p_raw": 0.27521470414890437,
+    "wilcoxon_p_holm": 0.8979883217140285,
+    "verdict": "no evidence of a difference"
+   },
+   "random": {
+    "mean_diff_deg": -0.005107478687577965,
+    "median_diff_deg": 0.0,
+    "ci95_deg": [
+     -0.013129325111013253,
+     -5.522618954212745e-05
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 12,
+    "seeds_tied": 6,
+    "wilcoxon_p_raw": 0.22449708042850713,
+    "wilcoxon_p_holm": 0.8979883217140285,
+    "verdict": "no evidence of a difference"
+   },
+   "uniform": {
+    "mean_diff_deg": -1.953505809989588e-05,
+    "median_diff_deg": 0.0,
+    "ci95_deg": [
+     -0.00011726625081955368,
+     6.025969196080138e-05
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 6,
+    "seeds_tied": 16,
+    "wilcoxon_p_raw": 0.8096271622434685,
+    "wilcoxon_p_holm": 1.0,
+    "verdict": "no evidence of a difference"
+   },
+   "uncertainty": {
+    "mean_diff_deg": 0.0,
+    "median_diff_deg": 0.0,
+    "ci95_deg": [
+     0.0,
+     0.0
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 0,
+    "seeds_tied": 30,
+    "wilcoxon_p_raw": 1.0,
+    "wilcoxon_p_holm": 1.0,
+    "verdict": "no evidence of a difference"
+   }
+  },
+  "B_v2D0_AULC_b1-8": {
+   "fixed": {
+    "mean_diff_deg": -0.056830983711465645,
+    "median_diff_deg": -0.062468189091875556,
+    "ci95_deg": [
+     -0.06769134837979364,
+     -0.04557799812408798
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 30,
+    "seeds_tied": 0,
+    "wilcoxon_p_raw": 1.862645149230957e-09,
+    "wilcoxon_p_holm": 7.450580596923828e-09,
+    "verdict": "eig better"
+   },
+   "random": {
+    "mean_diff_deg": -0.057579489350933696,
+    "median_diff_deg": -0.03291908889179263,
+    "ci95_deg": [
+     -0.0897977008548922,
+     -0.03424610487198882
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 26,
+    "seeds_tied": 0,
+    "wilcoxon_p_raw": 3.1478703022003174e-07,
+    "wilcoxon_p_holm": 6.295740604400635e-07,
+    "verdict": "eig better"
+   },
+   "uniform": {
+    "mean_diff_deg": -0.05197706929079259,
+    "median_diff_deg": -0.05827199140268604,
+    "ci95_deg": [
+     -0.06355918735109033,
+     -0.040533115941051114
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 30,
+    "seeds_tied": 0,
+    "wilcoxon_p_raw": 1.862645149230957e-09,
+    "wilcoxon_p_holm": 7.450580596923828e-09,
+    "verdict": "eig better"
+   },
+   "uncertainty": {
+    "mean_diff_deg": -0.006017421332042719,
+    "median_diff_deg": -0.001000816789824343,
+    "ci95_deg": [
+     -0.008561732525404375,
+     -0.003507250245579143
+    ],
+    "n_seeds": 30,
+    "seeds_target_better": 18,
+    "seeds_tied": 10,
+    "wilcox

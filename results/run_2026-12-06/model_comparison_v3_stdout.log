@@ -1,0 +1,35 @@
+ n_train_trials         model eval_mode  mean_rmse_deg  sd_rmse_deg  n_test_trials
+              1            M0  one_step         4.7668       1.7083             24
+              1            M0 open_loop         4.7668       1.7083             24
+              1            M1  one_step         0.2753       0.0814             24
+              1            M1 open_loop         0.8947       0.3864             24
+              1 M2_trueparams  one_step         0.0804       0.0055             24
+              1 M2_trueparams open_loop         0.0655       0.0093             24
+              1      M2_v2fit  one_step         0.2753       0.0814             24
+              1      M2_v2fit open_loop         0.8948       0.3864             24
+              1      M2_v3fit  one_step         0.1417       0.0812             24
+              1      M2_v3fit open_loop         0.5159       0.5995             24
+              3            M0  one_step         4.7668       1.7083             24
+              3            M0 open_loop         4.7668       1.7083             24
+              3            M1  one_step         0.2672       0.0815             24
+              3            M1 open_loop         0.7814       0.3401             24
+              3 M2_trueparams  one_step         0.0804       0.0055             24
+              3 M2_trueparams open_loop         0.0655       0.0093             24
+              3      M2_v2fit  one_step         0.2265       0.0667             24
+              3      M2_v2fit open_loop         0.7344       0.3198             24
+              3      M2_v3fit  one_step         0.1257       0.0568             24
+              3      M2_v3fit open_loop         0.3924       0.4161             24
+              9            M0  one_step         4.7668       1.7083             24
+              9            M0 open_loop         4.7668       1.7083             24
+              9            M1  one_step         0.2658       0.0826             24
+              9            M1 open_loop         0.7469       0.3212             24
+              9 M2_trueparams  one_step         0.0804       0.0055             24
+              9 M2_trueparams open_loop         0.0655       0.0093             24
+              9      M2_v2fit  one_step         0.2160       0.0660             24
+              9      M2_v2fit open_loop         0.6305       0.2806             24
+              9      M2_v3fit  one_step         0.0806       0.0056             24
+              9      M2_v3fit open_loop         0.0661       0.0099             24
+
+real	1m48.259s
+user	0m0.000s
+sys	0m0.141s

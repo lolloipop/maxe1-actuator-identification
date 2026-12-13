@@ -1,0 +1,30 @@
+{
+  "attempts": 1800,
+  "ok": 1800,
+  "failed": 0,
+  "failure_fraction": 0.0,
+  "stop_reason": "duration_reached",
+  "torque_enable_start": 0,
+  "torque_enable_end": 0,
+  "torque_end_read_error": "",
+  "port": "COM3",
+  "baud": 57600,
+  "axis_id": 2,
+  "interval_s": 0.05,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "purpose": "joint_finding",
+  "csv": "gate1a_jointfind_axis2_20261212_020633_REAL_HARDWARE_UNREVIEWED.csv",
+  "instructions_sent": "READ only",
+  "mid_run_torque_checks": 90,
+  "mid_run_torque_check_failures": 0,
+  "auto_motion_detection": {
+    "motion_detected": false,
+    "n_motion_episodes": 0,
+    "first_motion_elapsed_s": null,
+    "first_motion_direction": null,
+    "present_range_ticks": 0,
+    "threshold_ticks": 20,
+    "events": []
+  },
+  "operator_joint_label": ""
+}

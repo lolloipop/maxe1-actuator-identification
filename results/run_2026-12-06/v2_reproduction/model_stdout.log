@@ -1,0 +1,11 @@
+model eval_mode  mean_rmse_deg  sd_rmse_deg  mean_mae_deg  n_trials
+   M0  one_step       4.766822     1.708316      3.651144        24
+   M0 open_loop       4.766822     1.708316      3.651144        24
+   M1  one_step       0.265797     0.082594      0.176044        24
+   M1 open_loop       0.746861     0.321222      0.541602        24
+   M2  one_step       0.215976     0.066043      0.147344        24
+   M2 open_loop       0.630456     0.280648      0.483425        24
+
+real	0m23.244s
+user	0m0.030s
+sys	0m0.031s

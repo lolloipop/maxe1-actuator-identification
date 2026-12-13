@@ -1,0 +1,184 @@
+{
+  "label": "OFFLINE_SYNTHETIC (hand-chosen plant parameters; not robot data)",
+  "reps": 20,
+  "run_at": "2026-12-12T16:49:34",
+  "results": {
+    "A1|default_plant": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.3,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_A1a_offset_unchanged_far_above_threshold": 1.0,
+        "H_A1b_raise_stalls_lower_unaffected": 1.0,
+        "H_A1c_threshold_in_40_50": 1.0
+      },
+      "incomplete": 0
+    },
+    "A2|G_slope_0.25_per_100": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.25,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_A2a_F_same_in_both_ranges": 0.95,
+        "H_A2b_G_larger_in_high_range": 0.75
+      },
+      "incomplete": 0
+    },
+    "A2|G_slope_0.40_per_100": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.4,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_A2a_F_same_in_both_ranges": 1.0,
+        "H_A2b_G_larger_in_high_range": 1.0
+      },
+      "incomplete": 0
+    },
+    "A2|null_G_constant": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.0,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_A2a_F_same_in_both_ranges": 1.0,
+        "H_A2b_G_larger_in_high_range": 0.0
+      },
+      "incomplete": 0
+    },
+    "A2|F_slope_0.5_per_100": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.25,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.5,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_A2a_F_same_in_both_ranges": 0.0,
+        "H_A2b_G_larger_in_high_range": 0.85
+      },
+      "incomplete": 0
+    },
+    "M|G_plus_1tick_at_40g": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.3,
+        "G_per_gram": 0.025,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_M1_G_increases_with_mass": 0.95,
+        "H_M2_F_unchanged": 0.45
+      },
+      "incomplete": 0
+    },
+    "M|G_plus_2.4ticks_at_40g": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.3,
+        "G_per_gram": 0.06,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_M1_G_increases_with_mass": 1.0,
+        "H_M2_F_unchanged": 0.7
+      },
+      "incomplete": 0
+    },
+    "M|null_no_mass_effect": {
+      "plant": {
+        "G0": 4.5,
+        "G_per_100_ticks": 0.3,
+        "G_per_gram": 0.0,
+        "F": 3.9,
+        "F_per_100_ticks": 0.0,
+        "F_run_sd": 0.2,
+        "F_move_sd": 0.8,
+        "tau_s": 0.03,
+        "noise_ticks": 0.3,
+        "comm_s": [
+          0.003,
+          0.008
+        ]
+      },
+      "support_rate": {
+        "H_M1_G_increases_with_mass": 0.1,
+        "H_M2_F_unchanged": 0.55
+      },
+      "incomplete": 0
+    }
+  }
+}

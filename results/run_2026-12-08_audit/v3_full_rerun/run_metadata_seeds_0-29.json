@@ -1,0 +1,50 @@
+{
+  "label": "OFFLINE_SYNTHETIC; not MAX-E1 measurements",
+  "tag": "v3eval",
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "budget": 8,
+  "methods_primary": [
+    "fixed",
+    "random",
+    "uniform",
+    "uncertainty",
+    "eig"
+  ],
+  "methods_secondary": [
+    "v2_heuristic"
+  ],
+  "elapsed_s": 8624.6,
+  "workers": 7,
+  "fairness_assertions_passed": true
+}

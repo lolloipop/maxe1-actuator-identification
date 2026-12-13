@@ -1,0 +1,202 @@
+{
+  "scope": "OFFLINE_SYNTHETIC benchmarks only",
+  "v2_original": {
+    "v2.1_budget0_identical_across_methods": {
+      "pass": true,
+      "seeds_checked": 20
+    },
+    "v2.2_equal_budget_distinct_candidates": {
+      "pass": true,
+      "per_seed_method_counts": [
+        8
+      ]
+    },
+    "v2.3_one_row_per_seed_method_budget": {
+      "pass": true,
+      "budgets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "v2.4_common_prechange_history_and_model": {
+      "pass": true,
+      "seeds_rederived": [
+        {
+          "seed": 0,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.624761003137356,
+          "saved_budget0_rmse": 1.624761003137356,
+          "match": true
+        },
+        {
+          "seed": 1,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.624965689399974,
+          "saved_budget0_rmse": 1.624965689399974,
+          "match": true
+        },
+        {
+          "seed": 2,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.6257579953992858,
+          "saved_budget0_rmse": 1.6257579953992858,
+          "match": true
+        },
+        {
+          "seed": 3,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.630138527104638,
+          "saved_budget0_rmse": 1.630138527104638,
+          "match": true
+        },
+        {
+          "seed": 4,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.6213852428118563,
+          "saved_budget0_rmse": 1.6213852428118565,
+          "match": true
+        }
+      ]
+    },
+    "v2.5_same_candidate_pool": {
+      "pass": true,
+      "pool_ids": [
+        "step_60",
+        "step_110",
+        "step_160",
+        "sine_60",
+        "sine_110",
+        "sine_160",
+        "triangle_60",
+        "triangle_110",
+        "triangle_160",
+        "pulse_60",
+        "pulse_110",
+        "pulse_160"
+      ]
+    }
+  },
+  "v2_reproduction": {
+    "v2.1_budget0_identical_across_methods": {
+      "pass": true,
+      "seeds_checked": 20
+    },
+    "v2.2_equal_budget_distinct_candidates": {
+      "pass": true,
+      "per_seed_method_counts": [
+        8
+      ]
+    },
+    "v2.3_one_row_per_seed_method_budget": {
+      "pass": true,
+      "budgets": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    "v2.4_common_prechange_history_and_model": {
+      "pass": true,
+      "seeds_rederived": [
+        {
+          "seed": 0,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.624761003137356,
+          "saved_budget0_rmse": 1.624761003137356,
+          "match": true
+        },
+        {
+          "seed": 1,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.624965689399974,
+          "saved_budget0_rmse": 1.624965689399974,
+          "match": true
+        },
+        {
+          "seed": 2,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.6257579953992858,
+          "saved_budget0_rmse": 1.6257579953992858,
+          "match": true
+        },
+        {
+          "seed": 3,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.630138527104638,
+          "saved_budget0_rmse": 1.630138527104638,
+          "match": true
+        },
+        {
+          "seed": 4,
+          "history_hashes": 1,
+          "tau_values": 1,
+          "recomputed_budget0_rmse": 1.6213852428118563,
+          "saved_budget0_rmse": 1.6213852428118565,
+          "match": true
+        }
+      ]
+    },
+    "v2.5_same_candidate_pool": {
+      "pass": true,
+      "pool_ids": [
+        "step_60",
+        "step_110",
+        "step_160",
+        "sine_60",
+        "sine_110",
+        "sine_160",
+        "triangle_60",
+        "triangle_110",
+        "triangle_160",
+        "pulse_60",
+        "pulse_110",
+        "pulse_160"
+      ]
+    }
+  },
+  "v3": {
+    "v3.A_scarce": {
+      "budget0_identical_model": true,
+      "equal_budget_distinct": true,
+      "equal_training_trials_at_each_budget": true,
+      "pass": true
+    },
+    "v3.B_v2D0": {
+      "budget0_identical_model": true,
+      "equal_budget_distinct": true,
+      "equal_training_trials_at_each_budget": true,
+      "pass": true
+    },
+    "v3.C_adapt": {
+      "budget0_identical_model": true,
+      "equal_budget_distinct": true,
+      "equal_training_trials_at_each_budget": true,
+      "single_prechange_model_hash_per_seed": true,
+      "pass": true
+    }
+  },
+  "all_pass": true,
+  "n_checks": 13
+}

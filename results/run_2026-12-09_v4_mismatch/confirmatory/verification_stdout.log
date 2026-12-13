@@ -1,0 +1,280 @@
+{
+ "freeze": {
+  "frozen_at": "2026-12-09T23:58:09+09:00",
+  "all_files_match_freeze_now": true,
+  "run_metadata_freeze_record_matches": true,
+  "mismatches": [],
+  "n_frozen_files": 9
+ },
+ "completeness": {
+  "n_part_files": 390,
+  "expected_cells": 390,
+  "missing_cells": [],
+  "rows_per_cell_all_63": true,
+  "n_rows": 24570,
+  "nonfinite_rmse": 0,
+  "every_run_8_distinct_picks": true,
+  "budget0_identical_across_methods": true,
+  "floor_identical_across_methods": true,
+  "methods": [
+   "eig",
+   "fixed",
+   "max_amplitude",
+   "max_step",
+   "random",
+   "uncertainty",
+   "uniform"
+  ]
+ }
+}
+family             condition  n_nonzero  n_zero  p_saved  p_independent  p_agree  ci_agree_1e-4deg  p_holm_saved  p_holm_independent  holm_verdict_same_side_of_0.05  skewness_d
+    F1            S0_nominal         30       0 0.000415   4.199996e-04     True              True      0.002905            0.002940                            True    1.232192
+    F1      S1_rate_inactive         30       0 0.000875   8.369992e-04     True              True      0.005250            0.005022                            True    1.663756
+    F1           S2_rate_low         30       0 0.000005   9.999990e-07     True              True      0.000060            0.000012                            True   -0.128103
+    F1           S3_slow_tau         29       1 0.016615   1.690598e-02     True              True      0.083075            0.084530                            True   -0.555489
+    F1         S4_long_delay         30       0 0.000060   7.199993e-05     True              True      0.000480            0.000576                            True    1.076788
+    F1     S5_large_deadzone         30       0 0.490158   4.931215e-01     True              True      0.512237            0.510305                            True    3.375137
+    F1         N1_high_noise         30       0 0.108939   1.084799e-01     True              True      0.326818            0.325440                            True    0.107915
+    F1 X1_quantized_lownoise         30       0 0.000005   9.999990e-07     True              True      0.000060            0.000012                            True    0.984023
+    F1           X2_backlash         30       0 0.030560   3.010697e-02     True             False      0.122239            0.120428                            True    1.501171
+    F1       X3_second_order         30       0 0.000005   9.999990e-07     True              True      0.000060            0.000012                            True   -1.136907
+    F1    X4_asymmetric_load         30       0 0.256119   2.551527e-01     True             False      0.512237            0.510305                            True    2.611512
+    F1        X5_accel_limit         30       0 0.000005   9.999990e-07     True              True      0.000060            0.000012                            True   -0.235352
+    F2            S0_nominal         17      13 0.000280   3.219997e-04     True              True      0.002240            0.002576                            True   -0.696178
+    F2      S1_rate_inactive         28       2 0.013140   1.297299e-02     True              True      0.052560            0.051892                            True   -1.482951
+    F2           S2_rate_low         26       4 0.000205   2.369998e-04     True              True      0.001845            0.002133                            True    4.797754
+    F2           S3_slow_tau         24       6 0.530472   5.312585e-01     True              True      0.530472            0.531258                            True   -0.348485
+    F2         S4_long_delay         22       8 0.003900   3.785996e-03     True              True      0.026880            0.026502                            True   -0.497104
+    F2     S5_large_deadzone         28       2 0.000005   9.999990e-07     True              True      0.000060            0.000012                            True    0.793125
+    F2         N1_high_noise         25       5 0.000095   8.699991e-05     True              True      0.000950            0.000870                            True   -0.730426
+    F2 X1_quantized_lownoise         11      19 0.085938   8.593750e-02     True              True      0.187844            0.188607                            True   -1.005657
+    F2           X2_backlash         28       2 0.062615   6.286894e-02     True              True      0.187844            0.188607                            True    1.680671
+    F2       X3_second_order         25       5 0.003840   3.878996e-03     True              True      0.026880            0.026502                            True    0.597353
+    F2    X4_asymmetric_load         15      15 0.010254   1.025391e-02     True              True      0.051270            0.051270                            True    2.131397
+    F2        X5_accel_limit         18      12 0.000075   5.899994e-05     True              True      0.000825            0.000649                            True    1.397542
+{
+ "label": "EXPLORATORY post-hoc on confirmatory seeds; association only",
+ "per_condition": {
+  "N1_high_noise": {
+   "true_in_95_frac": 0.5,
+   "eig_first_counts": {
+    "sine_160": 15,
+    "step_160": 14,
+    "triangle_160": 1
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 14,
+     "true": 1
+    },
+    "step_160": {
+     "false": 0,
+     "true": 14
+    },
+    "triangle_160": {
+     "false": 1,
+     "true": 0
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 15,
+     "mean_eig_minus_maxstep_deg": 0.003237366076771157
+    },
+    "True": {
+     "n": 15,
+     "mean_eig_minus_maxstep_deg": 0.0011231755538527197
+    }
+   }
+  },
+  "S0_nominal": {
+   "true_in_95_frac": 0.3,
+   "eig_first_counts": {
+    "sine_160": 21,
+    "step_160": 9
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 21,
+     "true": 0
+    },
+    "step_160": {
+     "false": 0,
+     "true": 9
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 21,
+     "mean_eig_minus_maxstep_deg": 0.0052477358781829065
+    },
+    "True": {
+     "n": 9,
+     "mean_eig_minus_maxstep_deg": -0.00019275537095279904
+    }
+   }
+  },
+  "S1_rate_inactive": {
+   "true_in_95_frac": 0.23333333333333334,
+   "eig_first_counts": {
+    "sine_160": 21,
+    "step_160": 9
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 21,
+     "true": 0
+    },
+    "step_160": {
+     "false": 2,
+     "true": 7
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 23,
+     "mean_eig_minus_maxstep_deg": 0.005629983962825938
+    },
+    "True": {
+     "n": 7,
+     "mean_eig_minus_maxstep_deg": 4.575281372654854e-05
+    }
+   }
+  },
+  "S2_rate_low": {
+   "true_in_95_frac": 0.5,
+   "eig_first_counts": {
+    "sine_160": 21,
+    "step_160": 9
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 15,
+     "true": 6
+    },
+    "step_160": {
+     "false": 0,
+     "true": 9
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 15,
+     "mean_eig_minus_maxstep_deg": -0.046017270567328586
+    },
+    "True": {
+     "n": 15,
+     "mean_eig_minus_maxstep_deg": -0.033836812763930704
+    }
+   }
+  },
+  "S3_slow_tau": {
+   "true_in_95_frac": 0.8333333333333334,
+   "eig_first_counts": {
+    "step_160": 26,
+    "sine_160": 4
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 0,
+     "true": 4
+    },
+    "step_160": {
+     "false": 5,
+     "true": 21
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 5,
+     "mean_eig_minus_maxstep_deg": -1.776670696996552e-05
+    },
+    "True": {
+     "n": 25,
+     "mean_eig_minus_maxstep_deg": -0.00012508900229647125
+    }
+   }
+  },
+  "S4_long_delay": {
+   "true_in_95_frac": 0.4666666666666667,
+   "eig_first_counts": {
+    "sine_160": 16,
+    "step_160": 14
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 16,
+     "true": 0
+    },
+    "step_160": {
+     "false": 0,
+     "true": 14
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 16,
+     "mean_eig_minus_maxstep_deg": 0.007747320544737251
+    },
+    "True": {
+     "n": 14,
+     "mean_eig_minus_maxstep_deg": -0.0002456977845481626
+    }
+   }
+  },
+  "S5_large_deadzone": {
+   "true_in_95_frac": 0.9666666666666667,
+   "eig_first_counts": {
+    "step_160": 28,
+    "sine_160": 2
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 1,
+     "true": 1
+    },
+    "step_160": {
+     "false": 0,
+     "true": 28
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 1,
+     "mean_eig_minus_maxstep_deg": 0.01205361624430086
+    },
+    "True": {
+     "n": 29,
+     "mean_eig_minus_maxstep_deg": 0.0001871311328191478
+    }
+   }
+  },
+  "X1_quantized_lownoise": {
+   "true_in_95_frac": 0.13333333333333333,
+   "eig_first_counts": {
+    "sine_160": 26,
+    "step_160": 4
+   },
+   "eig_first_by_truth_in_95": {
+    "sine_160": {
+     "false": 26,
+     "true": 0
+    },
+    "step_160": {
+     "false": 0,
+     "true": 4
+    }
+   },
+   "gap_by_truth_in_95": {
+    "False": {
+     "n": 26,
+     "mean_eig_minus_maxstep_deg": 0.007099639815707729
+    },
+    "True": {
+     "n": 4,
+     "mean_eig_minus_maxstep_deg": -7.085583770626708e-05
+    }
+   }
+  }
+ }
+}

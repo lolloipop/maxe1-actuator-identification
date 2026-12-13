@@ -1,0 +1,4 @@
+dev_smoke_adaptive1 parts 24 missing [] unexpected [] dup [] rows 2304
+dev_smoke_adaptive2 parts 24 missing [] unexpected [] dup [] rows 2304
+('S3_slow_tau', 5001) rows 99 99 identical True one_step identical True
+('X5_accel_limit', 5001) rows 90 90 identical True one_step identical True

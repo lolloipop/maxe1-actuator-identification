@@ -1,0 +1,34 @@
+{
+  "file": "gate1a_axis1_20261211_110909_REAL_HARDWARE_UNREVIEWED.csv",
+  "schema": "route_a_snapshot",
+  "expect": "passive",
+  "provenance_in_file": [
+    "REAL_HARDWARE_UNREVIEWED (from filename)"
+  ],
+  "rows": 400,
+  "valid_samples": 400,
+  "error_rows": 0,
+  "error_fraction": 0.0,
+  "error_status_counts": {},
+  "duration_s": 19.953,
+  "goal_span_ticks": 937.0,
+  "present_span_ticks": 937.0,
+  "goal_span_deg_encoder_scale": 82.353515625,
+  "present_span_deg_encoder_scale": 82.353515625,
+  "interval_ms": {
+    "mean": 50.007518796992485,
+    "median": 47.0000000000006,
+    "min": 30.999999999998806,
+    "max": 77.9999999999994,
+    "p95": 63.00000000000061
+  },
+  "checks": {
+    "enough_valid_samples": true,
+    "time_strictly_increasing": true,
+    "present_changes": true,
+    "goal_constant_while_passive": false
+  },
+  "warnings": [],
+  "gate1_pass": false,
+  "note": "raw ticks x 360/4096 is encoder scale only; joint sign/offset/limits unknown. host timestamps are not command timestamps."
+}

@@ -1,0 +1,51 @@
+﻿{
+ "label": "v3 full re-run (final code, 2026-12-08) vs saved results (2026-12-06)",
+ "rows_old_new_matched": [
+  4860,
+  4860,
+  4860
+ ],
+ "max_abs_diff": {
+  "heldout_rmse_deg": 0.0,
+  "abs_log_tau_err": 0.0,
+  "delay_correct": 0.0,
+  "abs_deadzone_err": 0.0,
+  "abs_log_rate_err": 0.0,
+  "n_train_trials": 0.0
+ },
+ "theta_max_abs_diff": 0.0,
+ "pre_model_hash_equal": true,
+ "selections_matched": [
+  4320,
+  4320,
+  4320
+ ],
+ "selections_identical": 4320,
+ "reproduced_within_1e-9": true,
+ "primary_verdicts": {
+  "fixed": {
+   "saved": "eig better",
+   "rerun": "eig better",
+   "p_holm_saved": 7.450580596923828e-09,
+   "p_holm_rerun": 7.450580596923828e-09
+  },
+  "random": {
+   "saved": "eig better",
+   "rerun": "eig better",
+   "p_holm_saved": 1.1436641216278076e-06,
+   "p_holm_rerun": 1.1436641216278076e-06
+  },
+  "uniform": {
+   "saved": "eig better",
+   "rerun": "eig better",
+   "p_holm_saved": 7.450580596923828e-09,
+   "p_holm_rerun": 7.450580596923828e-09
+  },
+  "uncertainty": {
+   "saved": "no evidence of a difference",
+   "rerun": "no evidence of a difference",
+   "p_holm_saved": 0.058138573793516876,
+   "p_holm_rerun": 0.058138573793516876
+  }
+ }
+}

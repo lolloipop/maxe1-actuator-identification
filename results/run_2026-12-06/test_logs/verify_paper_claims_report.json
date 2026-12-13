@@ -1,0 +1,967 @@
+{
+ "label": "recomputation of RESEARCH_RESULTS_FOR_PAPER.md numbers from saved files",
+ "n_checks": 103,
+ "n_fail": 0,
+ "checks": [
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "file sha256 prefix",
+   "expected": "5d76ca05",
+   "recomputed": "5d76ca05",
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "rows",
+   "expected": 150,
+   "recomputed": 150,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "status ok rows",
+   "expected": 150,
+   "recomputed": 150,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "duration s",
+   "expected": 14.907,
+   "recomputed": 14.907,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "mean interval ms",
+   "expected": 100.05,
+   "recomputed": 100.05,
+   "tolerance": 0.005,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "min/max interval ms",
+   "expected": [
+    78,
+    125
+   ],
+   "recomputed": [
+    78,
+    125
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "goal==present==1503 every row",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "velocity/pwm/load all zero",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "1 REAL_STATIC",
+   "claim": "voltage raw 112",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=9 M0",
+   "expected": 4.767,
+   "recomputed": 4.767,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=9 M1",
+   "expected": 0.747,
+   "recomputed": 0.747,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=9 M2_v2fit",
+   "expected": 0.63,
+   "recomputed": 0.63,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=9 M2_v3fit",
+   "expected": 0.0661,
+   "recomputed": 0.0661,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=9 M2_trueparams",
+   "expected": 0.0655,
+   "recomputed": 0.0655,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=3 M1",
+   "expected": 0.781,
+   "recomputed": 0.781,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=3 M2_v2fit",
+   "expected": 0.734,
+   "recomputed": 0.734,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=3 M2_v3fit",
+   "expected": 0.392,
+   "recomputed": 0.392,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=1 M1",
+   "expected": 0.895,
+   "recomputed": 0.895,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=1 M2_v2fit",
+   "expected": 0.895,
+   "recomputed": 0.895,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "open-loop RMSE n=1 M2_v3fit",
+   "expected": 0.516,
+   "recomputed": 0.516,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "test trials per cell",
+   "expected": 24,
+   "recomputed": 24,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2 E1",
+   "claim": "v2 fit: delay/deadzone/rate identical in all 6 seeds",
+   "expected": [
+    [
+     1.0,
+     0.0132,
+     2710.7243
+    ]
+   ],
+   "recomputed": [
+    [
+     1.0,
+     0.0132,
+     2710.7243
+    ]
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2 E1",
+   "claim": "v2 fit: tau range over 6 seeds",
+   "expected": [
+    0.3406,
+    0.3413
+   ],
+   "recomputed": [
+    0.3406,
+    0.3413
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2 E1",
+   "claim": "training MSE (tick^2) v2 fit, seed 0 (saved 4-dp theta)",
+   "expected": 54.2,
+   "recomputed": 54.2,
+   "tolerance": 0.15,
+   "pass": true
+  },
+  {
+   "section": "2 E1",
+   "claim": "training MSE (tick^2) true params, seed 0",
+   "expected": 0.52,
+   "recomputed": 0.52,
+   "tolerance": 0.005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "M2_v3fit sd n=9",
+   "expected": 0.01,
+   "recomputed": 0.01,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "M2_v3fit sd n=3",
+   "expected": 0.42,
+   "recomputed": 0.42,
+   "tolerance": 0.005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "M2_v3fit sd n=1",
+   "expected": 0.6,
+   "recomputed": 0.6,
+   "tolerance": 0.005,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "one-step RMSE n=9 M1",
+   "expected": 0.2658,
+   "recomputed": 0.2658,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "one-step RMSE n=9 M2_v2fit",
+   "expected": 0.216,
+   "recomputed": 0.216,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "one-step RMSE n=9 M2_v3fit",
+   "expected": 0.0806,
+   "recomputed": 0.0806,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "4 M0/M1/M2",
+   "claim": "one-step RMSE n=9 M2_trueparams",
+   "expected": 0.0804,
+   "recomputed": 0.0804,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "3 v2 reproduction",
+   "claim": "files reproduced within 1e-8",
+   "expected": 10,
+   "recomputed": 10,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2/3 v2 nominal",
+   "claim": "fixed budget 0",
+   "expected": 0.744,
+   "recomputed": 0.744,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "2/3 v2 nominal",
+   "claim": "fixed budget 8",
+   "expected": 0.7491,
+   "recomputed": 0.7491,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "2/3 v2 nominal",
+   "claim": "proposed budget 8",
+   "expected": 0.7513,
+   "recomputed": 0.7513,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "2/3 v2 nominal",
+   "claim": "random budget 8",
+   "expected": 0.7614,
+   "recomputed": 0.7614,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "2 E2",
+   "claim": "Spearman(U,I) tables",
+   "expected": 320,
+   "recomputed": 320,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2 E2",
+   "claim": "Spearman(U,I) median",
+   "expected": 1.0,
+   "recomputed": 1.0,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "2 E2",
+   "claim": "distinct proposed sequences over 20 nominal seeds",
+   "expected": [
+    20,
+    1
+   ],
+   "recomputed": [
+    20,
+    1
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.1 design",
+   "claim": "evaluation seeds",
+   "expected": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "recomputed": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.1 design",
+   "claim": "provenance",
+   "expected": [
+    "OFFLINE_SYNTHETIC"
+   ],
+   "recomputed": [
+    "OFFLINE_SYNTHETIC"
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce fixed",
+   "expected": 0.146,
+   "recomputed": 0.146,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce random",
+   "expected": 0.129,
+   "recomputed": 0.129,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce uniform",
+   "expected": 0.139,
+   "recomputed": 0.139,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce uncertainty",
+   "expected": 0.0735,
+   "recomputed": 0.0735,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce eig",
+   "expected": 0.0705,
+   "recomputed": 0.0705,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "A_scarce v2_heuristic",
+   "expected": 0.086,
+   "recomputed": 0.086,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 fixed",
+   "expected": 0.127,
+   "recomputed": 0.127,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 random",
+   "expected": 0.128,
+   "recomputed": 0.128,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 uniform",
+   "expected": 0.122,
+   "recomputed": 0.122,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 uncertainty",
+   "expected": 0.0764,
+   "recomputed": 0.0764,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 eig",
+   "expected": 0.0704,
+   "recomputed": 0.0704,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "B_v2D0 v2_heuristic",
+   "expected": 0.089,
+   "recomputed": 0.089,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt fixed",
+   "expected": 0.092,
+   "recomputed": 0.092,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt random",
+   "expected": 0.103,
+   "recomputed": 0.103,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt uniform",
+   "expected": 0.089,
+   "recomputed": 0.089,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt uncertainty",
+   "expected": 0.0693,
+   "recomputed": 0.0693,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt eig",
+   "expected": 0.0679,
+   "recomputed": 0.0679,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.2 AULC",
+   "claim": "C_adapt v2_heuristic",
+   "expected": 0.071,
+   "recomputed": 0.071,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-fixed mean diff",
+   "expected": -0.075,
+   "recomputed": -0.075,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-fixed seeds better/tied",
+   "expected": [
+    30,
+    0
+   ],
+   "recomputed": [
+    30,
+    0
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-fixed Holm p < 1e-08",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-random mean diff",
+   "expected": -0.059,
+   "recomputed": -0.059,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-random seeds better/tied",
+   "expected": [
+    26,
+    0
+   ],
+   "recomputed": [
+    26,
+    0
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-random Holm p < 1e-05",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uniform mean diff",
+   "expected": -0.069,
+   "recomputed": -0.069,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uniform seeds better/tied",
+   "expected": [
+    30,
+    0
+   ],
+   "recomputed": [
+    30,
+    0
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uniform Holm p < 1e-08",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uncertainty mean diff",
+   "expected": -0.003,
+   "recomputed": -0.003,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uncertainty seeds better/tied",
+   "expected": [
+    11,
+    14
+   ],
+   "recomputed": [
+    11,
+    14
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "eig-uncertainty Holm p",
+   "expected": 0.058,
+   "recomputed": 0.058,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.3 primary",
+   "claim": "verdict vs uncertainty = no evidence (Holm p >= .05)",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "B_v2D0 eig-uncertainty mean diff",
+   "expected": -0.006,
+   "recomputed": -0.006,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "B_v2D0 eig-uncertainty Holm p (1 sig. fig.)",
+   "expected": 0.0002,
+   "recomputed": 0.0002,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "B_v2D0 eig better than fixed/random/uniform (Holm p<.05, mean<0)",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "C_adapt eig-uncertainty mean diff",
+   "expected": -0.0014,
+   "recomputed": -0.0014,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "C_adapt eig-uncertainty Holm p (1 sig. fig.)",
+   "expected": 7e-05,
+   "recomputed": 7e-05,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "C_adapt eig better than fixed/random/uniform (Holm p<.05, mean<0)",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "A b2 eig vs uncertainty tied in all seeds",
+   "expected": 30,
+   "recomputed": 30,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "A b2 eig-uniform mean diff",
+   "expected": -0.0005,
+   "recomputed": -0.0005,
+   "tolerance": 5e-05,
+   "pass": true
+  },
+  {
+   "section": "5.3 secondary",
+   "claim": "A b8 no Holm p<.05 vs any baseline",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget1 mean RMSE eig",
+   "expected": 0.108,
+   "recomputed": 0.108,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget1 mean RMSE uncertainty",
+   "expected": 0.132,
+   "recomputed": 0.132,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget1 mean RMSE random",
+   "expected": 0.303,
+   "recomputed": 0.303,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget1 mean RMSE fixed",
+   "expected": 0.655,
+   "recomputed": 0.655,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget1 mean RMSE uniform",
+   "expected": 0.655,
+   "recomputed": 0.655,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A budget>=3: every non-random method mean in [0.0650, 0.0660]",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A random mean RMSE b4 / b8",
+   "expected": [
+    0.0985,
+    0.07
+   ],
+   "recomputed": [
+    0.0985,
+    0.07
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A abs log-rate error eig b0",
+   "expected": 0.669,
+   "recomputed": 0.669,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A abs log-rate error eig b1",
+   "expected": 0.292,
+   "recomputed": 0.292,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A abs log-rate error eig b2",
+   "expected": 0.008,
+   "recomputed": 0.008,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A abs log-rate error fixed b1",
+   "expected": 0.67,
+   "recomputed": 0.67,
+   "tolerance": 0.0005,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "A eig first pick counts",
+   "expected": {
+    "sine_160": 20,
+    "step_160": 10
+   },
+   "recomputed": {
+    "sine_160": 20,
+    "step_160": 10
+   },
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.4 interpretation",
+   "claim": "fixed/uniform first pick is step_60",
+   "expected": [
+    "step_60"
+   ],
+   "recomputed": [
+    "step_60"
+   ],
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "budget-0 RMSE identical across methods (every regime/seed)",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "budget-0 theta string identical across methods",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "same n_train_trials per regime/budget",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "C: one pre-change model hash per seed",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "every run used 8 distinct candidates",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "6 fairness",
+   "claim": "saved fairness report: no failing check",
+   "expected": true,
+   "recomputed": true,
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.1 prereg",
+   "claim": "PREREGISTRATION_v3.md sha256 matches frozen hash",
+   "expected": "5eeddcacf98f4edef918e040581c0053f1c9603b83b2570e591b707fce848ba0",
+   "recomputed": "5eeddcacf98f4edef918e040581c0053f1c9603b83b2570e591b707fce848ba0",
+   "tolerance": 0.0,
+   "pass": true
+  },
+  {
+   "section": "5.1 prereg",
+   "claim": "benchmark_v3.py unchanged since freeze",
+   "expected": "4c3899d3fbcfb9f0cc0e07949ed7b449ed040e6117df5409e10e3b7bfa3e3b49",
+   "recomputed": "4c3899d3fbcfb9f0cc0e07949ed7b449ed040e6117df5409e10e3b7bfa3e3b49",
+   "tolerance": 0.0,
+   "pass": true
+  }
+ ]
+}

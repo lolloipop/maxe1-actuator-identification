@@ -1,0 +1,187 @@
+{
+  "label": "REAL_HARDWARE data (ID 3); EXPLORATORY analysis, not pre-registered",
+  "params_source": "results\\run_real_v2\\real_v2_report.json",
+  "recordings": {
+    "A3_R_pulse60": {
+      "n_valid": 84,
+      "raw": {
+        "M1": 0.38571756022752396,
+        "M2": 0.3604718550134207,
+        "M2a": 0.5958884441781985,
+        "M2b": 0.6276495337231593
+      },
+      "mirrored": {
+        "M1": 0.38571756022752396,
+        "M2": 0.3604718550134207,
+        "M2a": 0.20509804451798383,
+        "M2b": 0.20220333950006858
+      }
+    },
+    "A3_R_sine110": {
+      "n_valid": 84,
+      "raw": {
+        "M1": 1.625306133103791,
+        "M2": 0.5757495494390947,
+        "M2a": 0.799771585780301,
+        "M2b": 0.8566243907374839
+      },
+      "mirrored": {
+        "M1": 1.625306133103791,
+        "M2": 0.5757495494390947,
+        "M2a": 0.39729253675212944,
+        "M2b": 0.3396562054133614
+      }
+    },
+    "A3_R_step110": {
+      "n_valid": 84,
+      "raw": {
+        "M1": 0.6867437631881643,
+        "M2": 0.4591993642305946,
+        "M2a": 0.5839743818405309,
+        "M2b": 0.6504961916241293
+      },
+      "mirrored": {
+        "M1": 0.6867437631881643,
+        "M2": 0.4591993642305946,
+        "M2a": 0.3064690344861598,
+        "M2b": 0.3143788802620612
+      }
+    },
+    "A3_step30": {
+      "n_valid": 261,
+      "raw": {
+        "M1": 0.4560484614435592,
+        "M2": 0.4395421429738054,
+        "M2a": 0.639817765127628,
+        "M2b": 0.6985205052302267
+      },
+      "mirrored": {
+        "M1": 0.4560484614435592,
+        "M2": 0.4395421429738054,
+        "M2a": 0.21448999167894625,
+        "M2b": 0.22246532445511655
+      }
+    }
+  },
+  "holds": [
+    {
+      "recording": "A3_R_pulse60",
+      "direction": "forward",
+      "jump": -60.0,
+      "err_ticks": -1.0,
+      "shortfall_ticks": -1.0
+    },
+    {
+      "recording": "A3_R_sine110",
+      "direction": "backward",
+      "jump": 47.0,
+      "err_ticks": -9.0,
+      "shortfall_ticks": 9.0
+    },
+    {
+      "recording": "A3_R_step110",
+      "direction": "backward",
+      "jump": 110.0,
+      "err_ticks": -10.0,
+      "shortfall_ticks": 10.0
+    },
+    {
+      "recording": "A3_R_step110",
+      "direction": "forward",
+      "jump": -110.0,
+      "err_ticks": -1.0,
+      "shortfall_ticks": -1.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "backward",
+      "jump": 30.0,
+      "err_ticks": -9.0,
+      "shortfall_ticks": 9.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "forward",
+      "jump": -30.0,
+      "err_ticks": -1.0,
+      "shortfall_ticks": -1.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "backward",
+      "jump": 30.0,
+      "err_ticks": -9.0,
+      "shortfall_ticks": 9.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "forward",
+      "jump": -30.0,
+      "err_ticks": -1.0,
+      "shortfall_ticks": -1.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "backward",
+      "jump": 30.0,
+      "err_ticks": -9.0,
+      "shortfall_ticks": 9.0
+    },
+    {
+      "recording": "A3_step30",
+      "direction": "forward",
+      "jump": -30.0,
+      "err_ticks": -1.0,
+      "shortfall_ticks": -1.0
+    }
+  ],
+  "excluded": [
+    {
+      "file": "axis3_A3_hold5_axis3_20261212_031519_REAL_HARDWARE_UNREVIEWED.csv",
+      "reason": "time not strictly increasing among valid samples"
+    }
+  ],
+  "mean_rmse_deg_moving_runs": {
+    "raw": {
+      "M1": 0.7884539794907596,
+      "M2": 0.4587407279142289,
+      "M2a": 0.6548630442316645,
+      "M2b": 0.7083226553287498
+    },
+    "mirrored": {
+      "M1": 0.7884539794907596,
+      "M2": 0.4587407279142289,
+      "M2a": 0.28083740185880485,
+      "M2b": 0.26967593740765194
+    }
+  },
+  "shortfall_by_body_direction": {
+    "backward": {
+      "n": 5,
+      "mean_ticks": 9.2,
+      "values": [
+        9.0,
+        10.0,
+        9.0,
+        9.0,
+        9.0
+      ]
+    },
+    "forward": {
+      "n": 5,
+      "mean_ticks": -1.0,
+      "values": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ]
+    }
+  },
+  "id1_reference": {
+    "C4_mean_down_err_ticks(backward on ID 1)": 8.53,
+    "C4_mean_up_err_ticks(forward)": 0.93,
+    "note": "ID 1 err = q - u; down = backward on ID 1, so +8.5 = stopped 8.5 ticks short"
+  }
+}

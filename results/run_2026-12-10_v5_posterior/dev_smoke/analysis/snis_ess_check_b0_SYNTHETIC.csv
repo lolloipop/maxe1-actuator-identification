@@ -1,0 +1,13 @@
+condition,n,ess_b0_min,low_frac_b0,b0_interpretable
+N1_high_noise,2,356.88482028041284,0.0,True
+S0_nominal,2,280.1272847315408,0.0,True
+S1_rate_inactive,2,280.1272847315408,0.0,True
+S2_rate_low,2,280.1272847315408,0.0,True
+S3_slow_tau,2,310.7092355870609,0.0,True
+S4_long_delay,2,563.0766252798022,0.0,True
+S5_large_deadzone,2,139.93475426581912,0.5,False
+X1_quantized_lownoise,2,528.9138141449918,0.0,True
+X2_backlash,2,340.3149094621496,0.0,True
+X3_second_order,2,140.81376885279246,1.0,False
+X4_asymmetric_load,2,238.97287075732532,0.0,True
+X5_accel_limit,2,265.7076821098015,0.0,True

@@ -1,0 +1,43 @@
+{
+  "attempts": 1200,
+  "ok": 1200,
+  "failed": 0,
+  "failure_fraction": 0.0,
+  "stop_reason": "duration_reached",
+  "torque_enable_start": 0,
+  "torque_enable_end": 0,
+  "torque_end_read_error": "",
+  "port": "COM3",
+  "baud": 57600,
+  "axis_id": 1,
+  "interval_s": 0.05,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "purpose": "joint_finding",
+  "csv": "gate1a_jointfind_axis1_20261211_110048_REAL_HARDWARE_UNREVIEWED.csv",
+  "instructions_sent": "READ only",
+  "mid_run_torque_checks": 60,
+  "mid_run_torque_check_failures": 0,
+  "auto_motion_detection": {
+    "motion_detected": true,
+    "n_motion_episodes": 2,
+    "first_motion_elapsed_s": 8.0,
+    "first_motion_direction": "decrease",
+    "present_range_ticks": 406,
+    "threshold_ticks": 20,
+    "events": [
+      {
+        "elapsed_s": 8.0,
+        "delta_ticks": -22,
+        "direction": "decrease",
+        "present_raw": 1914
+      },
+      {
+        "elapsed_s": 14.203,
+        "delta_ticks": -20,
+        "direction": "decrease",
+        "present_raw": 1531
+      }
+    ]
+  },
+  "operator_joint_label": "오른쪽 팔"
+}

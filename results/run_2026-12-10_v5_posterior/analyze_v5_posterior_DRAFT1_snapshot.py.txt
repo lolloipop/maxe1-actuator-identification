@@ -1,0 +1,293 @@
+"""Analysis of the v5 posterior-intervention benchmark (protocol: PREREGISTRATION_v5).  OFFLINE_SYNTHETIC.
+
+Confirmatory families (each Holm-corrected within itself; alpha 0.05 two-sided):
+  F1 (H1, posterior too narrow)  8 M2-class conditions.  Budget-0 coverage of the TRUE log-rate by the
+      Laplace vs the SNIS 95% interval, exact McNemar on discordant seeds.
+  F2 (H2, centre bias)            8 M2-class conditions.  d = |SNIS mean - true| - |MAP - true| in
+      log-rate at budget 0, sign-flip permutation test of the mean.
+  F3 (H3, first pick)             12 conditions.  'good first pick' = one-step TEST RMSE of the picked
+      candidate <= 1.05 x the best of the 12 candidates; exact McNemar eig_CW vs eig_LL.
+  F4 (H4 / H5, RMSE)              12 conditions.  eig_CW - eig_LL, budget-1 held-out RMSE (primary
+      endpoint); H4 is read on the 8 M2-class conditions, H5 on X2-X5.
+  F5 (H6, practical size)         12 conditions.  eig_CW - max_step, AULC (budget 1-8), SESOI 5 %.
+Everything else is SECONDARY (descriptive, unadjusted) and labelled so.
+Dev mode (--stage dev_smoke) runs the code path and prints ONLY structure / NaN / ESS counts.
+"""
+from __future__ import annotations
+
+import argparse
+import importlib.util
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+from scipy import stats
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / 'results/run_2026-12-10_v5_posterior'
+_spec = importlib.util.spec_from_file_location('a4', ROOT / 'scripts/analyze_v4_mismatch.py')
+A4 = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(A4)          # frozen v4 helpers reused unchanged (perm test, bootstrap, Holm)
+
+M2_CLASS = ('S0_nominal', 'S1_rate_inactive', 'S2_rate_low', 'S3_slow_tau', 'S4_long_delay',
+            'S5_large_deadzone', 'N1_high_noise', 'X1_quantized_lownoise')
+MISMATCH = ('X2_backlash', 'X3_second_order', 'X4_asymmetric_load', 'X5_accel_limit')
+GOOD_FRAC = 1.05
+GOOD_FRAC_SENS = (1.02, 1.10)
+SESOI = 0.05
+SESOI_SENS = (0.025, 0.05, 0.10)
+ESS_MIN = 200.0
+LOW_ESS_MAX_FRAC = 0.10
+TICK_DEG = 360.0 / 4096.0
+NOISE_TICK = 0.7
+SECONDARY_PAIRS = (('eig_LW', 'eig_LL'), ('eig_CL', 'eig_LL'), ('eig_IS', 'eig_CW'), ('eig_LL', 'eig_v4'),
+                   ('oracle_center', 'eig_LL'), ('oracle_first', 'eig_v4'), ('eig_CW', 'uncertainty'),
+                   ('eig_CW', 'max_amplitude'), ('eig_v4', 'max_step'), ('eig_CW', 'eig_v4'))
+
+
+def mcnemar(a: np.ndarray, b: np.ndarray) -> dict:
+    """Exact McNemar: a, b are 0/1 per seed. Positive direction = b better (b=1, a=0)."""
+    a, b = np.asarray(a, int), np.asarray(b, int)
+    n01, n10 = int(((a == 0) & (b == 1)).sum()), int(((a == 1) & (b == 0)).sum())
+    p = float(stats.binomtest(n01, n01 + n10).pvalue) if n01 + n10 else 1.0
+    return {'b_only': n01, 'a_only': n10, 'both': int(((a == 1) & (b == 1)).sum()),
+            'neither': int(((a == 0) & (b == 0)).sum()), 'p_raw': p}
+
+
+def cp(k: int, n: int) -> tuple[float, float]:
+    ci = stats.binomtest(k, n).proportion_ci(method='exact')
+    return float(ci.low), float(ci.high)
+
+
+def _holm_verdict(rows: dict, pkey: str = 'p_raw') -> None:
+    adj = A4.holm({c: r[pkey] for c, r in rows.items()})
+    for c, r in rows.items():
+        r['p_holm'] = adj[c]
+
+
+def endpoints(df: pd.DataFrame) -> pd.DataFrame:
+    z = df[df.budget > 0]
+    g = z.groupby(['condition', 'seed', 'arm'])
+    out = g.heldout_rmse_deg.mean().rename('aulc').to_frame()
+    for b in (1, 2, 8):
+        out[f'rmse_b{b}'] = z[z.budget.eq(b)].set_index(['condition', 'seed', 'arm']).heldout_rmse_deg
+    floor = df.groupby(['condition', 'seed']).floor_rmse_deg.first()
+
+    def n_reach(sub: pd.DataFrame) -> int:
+        c, s, _ = sub.name
+        ok = sub.sort_values('budget').heldout_rmse_deg.to_numpy() <= A4.THRESH * floor.loc[(c, s)]
+        return next((b for b in range(1, len(ok) + 1) if ok[b - 1:].all()), A4.CENSORED)
+    out['n_reach'] = g[['budget', 'heldout_rmse_deg']].apply(n_reach)
+    return out.reset_index()
+
+
+def f1_calibration(diag: pd.DataFrame) -> list[dict]:
+    rows = {}
+    for c in M2_CLASS:
+        d = diag[diag.condition == c]
+        if d.empty:
+            continue
+        r = {'family': 'F1', 'hypothesis': 'H1', 'condition': c, 'n': len(d),
+             'lap_cover': int(d.lap_cover_lograte.sum()), 'snis_cover': int(d.snis_cover_lograte.sum()),
+             'lap_cover_cp95': cp(int(d.lap_cover_lograte.sum()), len(d)),
+             'snis_cover_cp95': cp(int(d.snis_cover_lograte.sum()), len(d)),
+             'lap_sd_lograte_median': float(d.lap_sd_lograte.median()),
+             'snis_sd_lograte_median': float(d.snis_sd_lograte.median()),
+             **mcnemar(d.lap_cover_lograte, d.snis_cover_lograte)}
+        rows[c] = r
+    _holm_verdict(rows)
+    for r in rows.values():
+        r['verdict'] = ('SNIS covers truth more often (H1 supported here)'
+                        if r['p_holm'] < .05 and r['b_only'] > r['a_only'] else
+                        'Laplace covers more often (H1 contradicted here)'
+                        if r['p_holm'] < .05 else 'no evidence of a coverage difference')
+    return list(rows.values())
+
+
+def f2_center(diag: pd.DataFrame) -> list[dict]:
+    rows = {}
+    for c in M2_CLASS:
+        d = diag[diag.condition == c]
+        if d.empty:
+            continue
+        e_map = (d.map_lograte - d.true_lograte).to_numpy()
+        e_snis = (d.snis_mean_lograte - d.true_lograte).to_numpy()
+        x = np.abs(e_snis) - np.abs(e_map)
+        lo, hi = A4.boot_ci(x, ('v5F2', c))
+        rows[c] = {'family': 'F2', 'hypothesis': 'H2', 'condition': c, 'n': len(x),
+                   'map_signed_bias_lograte': float(e_map.mean()), 'snis_signed_bias_lograte': float(e_snis.mean()),
+                   'map_bias_ratio': float(np.exp(e_map.mean())), 'snis_bias_ratio': float(np.exp(e_snis.mean())),
+                   'mean_diff_abs_err': float(x.mean()), 'ci95_lo': lo, 'ci95_hi': hi,
+                   'snis_closer': int((x < 0).sum()), 'ties': int((x == 0).sum()), 'map_closer': int((x > 0).sum()),
+                   'p_raw': A4.perm_test_mean(x, ('v5F2', c))}
+    _holm_verdict(rows)
+    for r in rows.values():
+        r['verdict'] = ('SNIS centre closer to truth (H2 supported here)' if r['p_holm'] < .05 and r['ci95_hi'] < 0
+                        else 'MAP closer (H2 contradicted here)' if r['p_holm'] < .05 and r['ci95_lo'] > 0
+                        else 'no evidence of a difference')
+    return list(rows.values())
+
+
+def good_first(df: pd.DataFrame, one: pd.DataFrame, frac: float) -> pd.DataFrame:
+    best = one.groupby(['condition', 'seed']).test_rmse_deg.min().rename('best')
+    t = one.merge(best.reset_index(), on=['condition', 'seed'])
+    t['good'] = (t.test_rmse_deg <= frac * t.best).astype(int)
+    p = df[df.budget.eq(1)][['condition', 'seed', 'arm', 'candidate_id']]
+    return p.merge(t[['condition', 'seed', 'candidate_id', 'good', 'test_rmse_deg', 'best']],
+                   on=['condition', 'seed', 'candidate_id'])
+
+
+def f3_first_pick(df: pd.DataFrame, one: pd.DataFrame) -> list[dict]:
+    rows = {}
+    g = {f: good_first(df, one, f) for f in (GOOD_FRAC, *GOOD_FRAC_SENS)}
+    for c in sorted(df.condition.unique()):
+        piv = g[GOOD_FRAC][g[GOOD_FRAC].condition == c].pivot(index='seed', columns='arm', values='good')
+        ids = df[df.budget.eq(1) & df.condition.eq(c)].pivot(index='seed', columns='arm', values='candidate_id')
+        changed = int((ids.eig_CW != ids.eig_LL).sum())
+        r = {'family': 'F3', 'hypothesis': 'H3', 'condition': c, 'n': len(piv),
+             'good_LL': int(piv.eig_LL.sum()), 'good_CW': int(piv.eig_CW.sum()),
+             'first_pick_changed': changed, 'changed_cp95': cp(changed, len(ids)),
+             **mcnemar(piv.eig_LL, piv.eig_CW)}
+        for f in GOOD_FRAC_SENS:
+            pv = g[f][g[f].condition == c].pivot(index='seed', columns='arm', values='good')
+            r[f'sens_good{f}_p_raw'] = mcnemar(pv.eig_LL, pv.eig_CW)['p_raw']
+        rows[c] = r
+    _holm_verdict(rows)
+    for r in rows.values():
+        r['verdict'] = ('CW picks a good first experiment more often (H3 supported here)'
+                        if r['p_holm'] < .05 and r['b_only'] > r['a_only'] else
+                        'CW picks a good first experiment LESS often' if r['p_holm'] < .05
+                        else 'no evidence of a difference')
+    return list(rows.values())
+
+
+def paired_family(ep: pd.DataFrame, fam: str, hyp: str, a: str, b: str, endpoint: str) -> list[dict]:
+    rows = {}
+    for c in sorted(ep.condition.unique()):
+        piv = ep[ep.condition == c].pivot(index='seed', columns='arm', values=endpoint)
+        r = A4.pair_stats(piv, a, b, ('v5', fam, c, endpoint))
+        r.update({'family': fam, 'hypothesis': hyp, 'condition': c, 'endpoint': endpoint,
+                  'subset': 'M2_class' if c in M2_CLASS else 'mismatch',
+                  'sensitivity_p_raw': A4.sensitivity_tests((piv[a] - piv[b]).to_numpy()), 'p_raw': r['p_perm_raw']})
+        rows[c] = r
+    _holm_verdict(rows)
+    for r in rows.values():
+        r['verdict'] = ('target lower error' if r['p_holm'] < .05 and r['ci95_hi'] < 0 else
+                        'target higher error' if r['p_holm'] < .05 and r['ci95_lo'] > 0 else
+                        'no evidence of a difference')
+        r['practical'] = A4.practical_label(r, SESOI)
+        r['practically_superior'] = bool(r['verdict'] == 'target lower error'
+                                         and r['ci95_hi'] < -SESOI * r['comparator_mean'])
+        r['practical_sensitivity'] = {f'{f:.3f}': A4.practical_label(r, f) for f in SESOI_SENS}
+        d = r['mean_diff']
+        r['units'] = {'deg': d, 'ticks': d / TICK_DEG, 'noise_sd_units': d / (NOISE_TICK * TICK_DEG)}
+    return list(rows.values())
+
+
+def esscheck(df: pd.DataFrame) -> pd.DataFrame:
+    s = df[(df.budget > 0) & df.arm.isin(['eig_LW', 'eig_CL', 'eig_CW', 'eig_IS'])]
+    r = s.groupby('condition').agg(steps=('snis_ess', 'size'), ess_min=('snis_ess', 'min'),
+                                   ess_median=('snis_ess', 'median'),
+                                   low_frac=('snis_low_ess', 'mean'), retried_frac=('snis_retried', 'mean'))
+    r['snis_interpretable'] = r.low_frac <= LOW_ESS_MAX_FRAC
+    return r.reset_index()
+
+
+def secondary(ep: pd.DataFrame) -> pd.DataFrame:
+    out = []
+    for c, sub in ep.groupby('condition'):
+        for endpoint in ('rmse_b1', 'aulc', 'rmse_b8', 'n_reach'):
+            piv = sub.pivot(index='seed', columns='arm', values=endpoint)
+            for a, b in SECONDARY_PAIRS:
+                if a in piv and b in piv:
+                    out.append({'condition': c, 'endpoint': endpoint,
+                                **A4.pair_stats(piv, a, b, ('v5sec', c, a, b, endpoint)),
+                                'status': 'SECONDARY_DESCRIPTIVE_UNADJUSTED'})
+        piv = sub.pivot(index='seed', columns='arm', values='rmse_b1')
+        inter = (piv.eig_CW - piv.eig_LW - piv.eig_CL + piv.eig_LL).to_numpy()
+        lo, hi = A4.boot_ci(inter, ('v5int', c))
+        out.append({'condition': c, 'endpoint': 'rmse_b1', 'target': '2x2 interaction CW-LW-CL+LL',
+                    'comparator': '', 'mean_diff': float(inter.mean()), 'ci95_lo': lo, 'ci95_hi': hi,
+                    'status': 'SECONDARY_DESCRIPTIVE_UNADJUSTED'})
+    return pd.DataFrame(out)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--stage', default='confirmatory', choices=('confirmatory', 'dev_smoke'))
+    a = ap.parse_args()
+    d = OUT / a.stage
+    df = pd.read_csv(d / 'curves_PER_SEED_SYNTHETIC.csv')
+    one = pd.read_csv(d / 'one_step_table_SYNTHETIC.csv')
+    diag = pd.read_csv(d / 'posterior_diagnostics_b0_SYNTHETIC.csv')
+    out = d / 'analysis'
+    out.mkdir(exist_ok=True)
+    ep = endpoints(df)
+    ess = esscheck(df)
+    res = {'F1': f1_calibration(diag), 'F2': f2_center(diag), 'F3': f3_first_pick(df, one),
+           'F4': paired_family(ep, 'F4', 'H4 (M2-class) / H5 (mismatch)', 'eig_CW', 'eig_LL', 'rmse_b1'),
+           'F5': paired_family(ep, 'F5', 'H6', 'eig_CW', 'max_step', 'aulc')}
+    f5 = res['F5']
+    res['H6_overall'] = {'rule': 'supported iff >=1 condition practically superior AND no condition with '
+                                 'Holm-significant higher error',
+                         'n_practically_superior': sum(r['practically_superior'] for r in f5),
+                         'n_significantly_worse': sum(r['verdict'] == 'target higher error' for r in f5)}
+    res['H6_overall']['supported'] = (res['H6_overall']['n_practically_superior'] >= 1
+                                      and res['H6_overall']['n_significantly_worse'] == 0)
+    for h, sub in (('H4_overall', 'M2_class'), ('H5_overall', 'mismatch')):
+        rr = [r for r in res['F4'] if r['subset'] == sub]
+        ns = sum(r['verdict'] == 'target lower error' for r in rr)
+        nc = sum(r['verdict'] == 'target higher error' for r in rr)
+        res[h] = {'rule': 'supported iff >=1 condition supported AND none contradicted', 'n_conditions': len(rr),
+                  'n_supported': ns, 'n_contradicted': nc, 'n_null': len(rr) - ns - nc,
+                  'supported': ns >= 1 and nc == 0}
+    chain = []
+    for c in M2_CLASS:
+        f1 = next((r for r in res['F1'] if r['condition'] == c), None)
+        f2 = next((r for r in res['F2'] if r['condition'] == c), None)
+        f3 = next((r for r in res['F3'] if r['condition'] == c), None)
+        f4 = next((r for r in res['F4'] if r['condition'] == c), None)
+        if None in (f1, f2, f3, f4):
+            continue
+        post_err = 'H1 supported' in f1['verdict'] or 'H2 supported' in f2['verdict']
+        chain.append({'condition': c, 'posterior_error': post_err, 'first_pick': 'H3 supported' in f3['verdict'],
+                      'rmse_direction_consistent': f4['mean_diff'] < 0,
+                      'mechanism_established': post_err and 'H3 supported' in f3['verdict'] and f4['mean_diff'] < 0})
+    res['mechanism_chain'] = chain
+    flags = []
+    for c, sub in ep.groupby('condition'):
+        piv = sub.pivot(index='seed', columns='arm', values='rmse_b1')
+        r = A4.pair_stats(piv, 'eig_LL', 'eig_v4', ('v5eq', c))
+        if abs(r['mean_diff']) > SESOI * r['comparator_mean'] and (r['ci95_lo'] > 0 or r['ci95_hi'] < 0):
+            flags.append(c)
+    res['reference_equivalence_flagged_conditions'] = flags
+    m2 = [r['mean_diff'] for r in res['F4'] if r['subset'] == 'M2_class']
+    mm = [r['mean_diff'] for r in res['F4'] if r['subset'] == 'mismatch']
+    res['H5_descriptive_contrast'] = {'mean_F4_diff_M2_class': float(np.mean(m2)) if m2 else None,
+                                      'mean_F4_diff_mismatch': float(np.mean(mm)) if mm else None,
+                                      'status': 'DESCRIPTIVE (conditions are not exchangeable)'}
+    res['snis_validity'] = ess.to_dict('records')
+    ep.to_csv(out / 'endpoints_PER_SEED_SYNTHETIC.csv', index=False)
+    ess.to_csv(out / 'snis_ess_check_SYNTHETIC.csv', index=False)
+    for k in ('F1', 'F2', 'F3', 'F4', 'F5'):
+        pd.json_normalize(res[k]).to_csv(out / f'confirmatory_{k}_SYNTHETIC.csv', index=False)
+    secondary(ep).to_csv(out / 'secondary_UNADJUSTED_SYNTHETIC.csv', index=False)
+    df[df.budget.eq(1)].groupby(['condition', 'arm']).candidate_id.value_counts().rename('n_seeds') \
+        .reset_index().to_csv(out / 'first_pick_counts_SYNTHETIC.csv', index=False)
+    res['label'] = f'OFFLINE_SYNTHETIC v5 {a.stage}'
+    res['direction'] = 'difference = target minus comparator; negative = target lower error'
+    (out / 'analysis_v5.json').write_text(json.dumps(res, indent=2, default=float) + '\n')
+    if a.stage == 'dev_smoke':
+        print(json.dumps({'DEV_ONLY_structure_check': True, 'rows': len(df), 'one_step_rows': len(one),
+                          'diag_rows': len(diag), 'nonfinite_rmse': int((~np.isfinite(df.heldout_rmse_deg)).sum()),
+                          'families_computed': [k for k in ('F1', 'F2', 'F3', 'F4', 'F5') if res[k]],
+                          'ess_min': float(ess.ess_min.min()), 'low_ess_frac_max': float(ess.low_frac.max())}))
+        return
+    for k in ('F1', 'F2', 'F3', 'F4', 'F5'):
+        print(k, pd.DataFrame(res[k])[['condition', 'p_raw', 'p_holm', 'verdict']].to_string(index=False))
+
+
+if __name__ == '__main__':
+    main()

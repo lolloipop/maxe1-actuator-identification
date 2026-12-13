@@ -1,0 +1,461 @@
+{
+  "label": "POST-HOC AUDIT of REAL_HARDWARE_COMMANDED_SINGLE_JOINT data (2026-12-11); no new data, no refit unless --refit",
+  "run_at": "2026-12-11T22:54:51",
+  "static_readonly_capture": {
+    "file": "maxe1_axis1_20261119_001030.csv",
+    "rows": 150,
+    "label": "REAL_STATIC (torque off, not actuator-response data)"
+  },
+  "inventory_summary": {
+    "n_capture_files": 40,
+    "n_used_in_analyses": 37,
+    "rows_total_all_files": 3558,
+    "rows_valid_all_files": 3558,
+    "rows_total_used": 3290,
+    "rows_valid_used": 3290,
+    "duration_s_all_files": 175.874,
+    "duration_s_used": 162.62300000000002,
+    "columns_per_capture": [
+      23
+    ],
+    "variables_used_by_models": [
+      "elapsed_s (t)",
+      "commanded_goal_raw (u)",
+      "present_position_raw (q)"
+    ],
+    "by_set": {
+      "C1 (training)": {
+        "files": 12,
+        "rows_total": 1008,
+        "rows_valid": 1008,
+        "duration_s": 49.812
+      },
+      "C2 (training)": {
+        "files": 12,
+        "rows_total": 1011,
+        "rows_valid": 1011,
+        "duration_s": 49.937999999999995
+      },
+      "C3 (test)": {
+        "files": 12,
+        "rows_total": 1010,
+        "rows_valid": 1010,
+        "duration_s": 49.873
+      },
+      "D0 (training)": {
+        "files": 1,
+        "rows_total": 261,
+        "rows_valid": 261,
+        "duration_s": 13.0
+      },
+      "not used": {
+        "files": 3,
+        "rows_total": 268,
+        "rows_valid": 268,
+        "duration_s": 13.251
+      }
+    },
+    "excluded": [
+      {
+        "file": "gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_135203_REAL_HARDWARE_UNREVIEWED.csv",
+        "reason": "time not strictly increasing among valid samples"
+      },
+      {
+        "file": "gate2_G2-3_sine_amp110_dir-1_axis1_20261211_142947_REAL_HARDWARE_UNREVIEWED.csv",
+        "reason": "time not strictly increasing among valid samples"
+      }
+    ],
+    "not_used_but_valid": [
+      {
+        "file": "gate2_G2-1_hold_5s_axis1_20261211_120340_REAL_HARDWARE_UNREVIEWED.csv",
+        "stage": "G2-1",
+        "command": "hold_5s"
+      }
+    ]
+  },
+  "sampling_used_trials": {
+    "n_intervals": 3253,
+    "mean_ms": 49.991699969259145,
+    "median_ms": 47.000000000000156,
+    "std_ms": 10.01435759796703,
+    "min_ms": 30.999999999999694,
+    "max_ms": 79.00000000000018,
+    "rate_hz_from_median": 21.276595744680783,
+    "rate_hz_from_mean": 20.003320563511927,
+    "fraction_within_1ms_of_15.625ms_multiple": 1.0,
+    "most_common_intervals_ms": [
+      {
+        "ms": 47.0,
+        "count": 1690
+      },
+      {
+        "ms": 62.0,
+        "count": 548
+      },
+      {
+        "ms": 63.0,
+        "count": 436
+      },
+      {
+        "ms": 31.0,
+        "count": 300
+      },
+      {
+        "ms": 46.0,
+        "count": 169
+      },
+      {
+        "ms": 32.0,
+        "count": 85
+      }
+    ],
+    "note": "logger targets 50 ms (interval_s=0.05) with time.monotonic + time.sleep; on Windows both are tied to the 15.625 ms system timer unless timeBeginPeriod is raised."
+  },
+  "reproduction_without_refit": {
+    "M1": {
+      "mean_rmse_deg_recomputed": 1.0430579404870666,
+      "mean_rmse_deg_report": 1.0430579404870666,
+      "paper_value_deg": 1.043,
+      "max_abs_diff_per_trial_deg": 0.0,
+      "matches_report": true,
+      "matches_paper_3dp": true
+    },
+    "M2": {
+      "mean_rmse_deg_recomputed": 0.36243802469069664,
+      "mean_rmse_deg_report": 0.36243802469069664,
+      "paper_value_deg": 0.362,
+      "max_abs_diff_per_trial_deg": 0.0,
+      "matches_report": true,
+      "matches_paper_3dp": true
+    },
+    "M2a": {
+      "mean_rmse_deg_recomputed": 0.2699210848357463,
+      "mean_rmse_deg_report": 0.2699210848357463,
+      "paper_value_deg": 0.27,
+      "max_abs_diff_per_trial_deg": 0.0,
+      "matches_report": true,
+      "matches_paper_3dp": true
+    },
+    "M2b": {
+      "mean_rmse_deg_recomputed": 0.26682374879417564,
+      "mean_rmse_deg_report": 0.26682374879417564,
+      "paper_value_deg": 0.267,
+      "max_abs_diff_per_trial_deg": 0.0,
+      "matches_report": true,
+      "matches_paper_3dp": true
+    }
+  },
+  "derived_numbers": {
+    "reduction_M2b_vs_M1_pct": 74.41908656871165,
+    "reduction_M2b_vs_M2_pct": 26.380862211716856,
+    "mean_improvement_M2b_vs_M2_deg": 0.095614275896521,
+    "n_commands_M2b_below_M2": 12
+  },
+  "fitted_parameters_from_report": {
+    "M1": [
+      0.17225129034451525
+    ],
+    "M2": {
+      "theta": [
+        0.02,
+        1,
+        1.3125,
+        471.0004629590036
+      ],
+      "sigma": 4.607992176688408
+    },
+    "M2b": {
+      "theta": [
+        0.020000000317340175,
+        1,
+        2.0306084536758804,
+        2.0306084536758804,
+        467.638232126887,
+        3.535685938635888
+      ],
+      "sigma": 3.137996187932515
+    },
+    "M2a": {
+      "theta": [
+        0.020000000001522057,
+        1,
+        0.0005785314243066108,
+        5.615461160039273,
+        467.7106175880579,
+        0.0
+      ],
+      "sigma": 3.3514792782085876
+    }
+  },
+  "C3_breakdown": {
+    "M1": {
+      "by_waveform_rmse_deg": {
+        "step": 0.8045994831725203,
+        "sine": 1.6368826311763136,
+        "triangle": 1.0392416209703585,
+        "pulse": 0.6915080266290738
+      },
+      "by_amplitude_rmse_deg": {
+        "60": 0.5862187288482918,
+        "110": 0.9785675425495803,
+        "160": 1.5643875500633273
+      },
+      "mean_mae_deg": 0.7418583826950235,
+      "mean_max_abs_deg": 2.5935829924304623,
+      "worst_max_abs_deg": 4.515932849256563
+    },
+    "M2": {
+      "by_waveform_rmse_deg": {
+        "step": 0.33945841206855504,
+        "sine": 0.5162745467997554,
+        "triangle": 0.3798659948506442,
+        "pulse": 0.21415314504383154
+      },
+      "by_amplitude_rmse_deg": {
+        "60": 0.35588372590789763,
+        "110": 0.3703678771324929,
+        "160": 0.3610624710316992
+      },
+      "mean_mae_deg": 0.2879896938539564,
+      "mean_max_abs_deg": 0.8625288002642749,
+      "worst_max_abs_deg": 1.2292338427712246
+    },
+    "M2a": {
+      "by_waveform_rmse_deg": {
+        "step": 0.19380855210654083,
+        "sine": 0.42583668168899685,
+        "triangle": 0.324436666116281,
+        "pulse": 0.1356024394311662
+      },
+      "by_amplitude_rmse_deg": {
+        "60": 0.21818342564741838,
+        "110": 0.2790426072465312,
+        "160": 0.3125372216132891
+      },
+      "mean_mae_deg": 0.1957150892703279,
+      "mean_max_abs_deg": 0.7583284136019598,
+      "worst_max_abs_deg": 1.240736803120106
+    },
+    "M2b": {
+      "by_waveform_rmse_deg": {
+        "step": 0.21211220932373964,
+        "sine": 0.38450047009243143,
+        "triangle": 0.2825754409004578,
+        "pulse": 0.18810687486007394
+      },
+      "by_amplitude_rmse_deg": {
+        "60": 0.21640057223271914,
+        "110": 0.27045718332821544,
+        "160": 0.31361349082159257
+      },
+      "mean_mae_deg": 0.22383623731362642,
+      "mean_max_abs_deg": 0.7603448668725604,
+      "worst_max_abs_deg": 1.3707853767650047
+    }
+  },
+  "per_session_rmse": {
+    "C1": {
+      "role": "in-sample (training data)",
+      "mean_rmse_deg": {
+        "M1": 1.0420324492848125,
+        "M2": 0.38938863609023594,
+        "M2a": 0.2789851154995502,
+        "M2b": 0.2676231285751529
+      }
+    },
+    "C2": {
+      "role": "in-sample (training data)",
+      "mean_rmse_deg": {
+        "M1": 1.033280284474076,
+        "M2": 0.41359724358758654,
+        "M2a": 0.2881381471840957,
+        "M2b": 0.2718940990578759
+      }
+    },
+    "C3": {
+      "role": "held-out test",
+      "mean_rmse_deg": {
+        "M1": 1.0430579404870666,
+        "M2": 0.36243802469069664,
+        "M2a": 0.2699210848357463,
+        "M2b": 0.26682374879417564
+      }
+    }
+  },
+  "settling_error_ticks_by_set": {
+    "C1": {
+      "up": {
+        "n": 9,
+        "mean": 0.1111111111111111,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "down": {
+        "n": 6,
+        "mean": 7.166666666666667,
+        "median": 7.0,
+        "min": 6.0,
+        "max": 9.0
+      }
+    },
+    "C2": {
+      "up": {
+        "n": 9,
+        "mean": 0.4444444444444444,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "down": {
+        "n": 6,
+        "mean": 8.333333333333334,
+        "median": 8.0,
+        "min": 8.0,
+        "max": 10.0
+      }
+    },
+    "C3": {
+      "up": {
+        "n": 9,
+        "mean": 0.1111111111111111,
+        "median": 0.0,
+        "min": 0.0,
+        "max": 1.0
+      },
+      "down": {
+        "n": 6,
+        "mean": 7.5,
+        "median": 7.5,
+        "min": 6.0,
+        "max": 9.0
+      }
+    }
+  },
+  "leakage": {
+    "c3_files_in_training": [],
+    "c3_all_recorded_after_v2_freeze": true,
+    "v2_frozen_at_local": "2026-12-11T15:36:57",
+    "frozen_hashes_verified": true
+  },
+  "variability_vs_model_error": {
+    "label": "EXPLORATORY (not pre-registered)",
+    "repeat_recording_rmse_deg_full_trajectory": {
+      "C1_vs_C2": 0.22391634886175527,
+      "C2_vs_C3": 0.23477276233740926,
+      "C1_vs_C3": 0.24337457593093556
+    },
+    "repeat_recording_rmse_deg_settled_only": {
+      "C1_vs_C2": 0.07199967519533892,
+      "C2_vs_C3": 0.07111900748334143,
+      "C1_vs_C3": 0.08862421773005291
+    },
+    "settled_only_per_command": {
+      "C1_vs_C2": {
+        "step_amp60_dir-1": 0.0754838459815482,
+        "step_amp110_dir-1": 0.06619298213934229,
+        "step_amp160_dir-1": 0.12324818824330182,
+        "sine_amp60_dir-1": 0.17019946345638062,
+        "sine_amp110_dir-1": 0.0,
+        "sine_amp160_dir-1": 0.03447353937975891,
+        "triangle_amp60_dir-1": 0.019233490097908985,
+        "triangle_amp110_dir-1": 0.06267334991016459,
+        "triangle_amp160_dir-1": 0.055187726332862216,
+        "pulse_amp60_dir-1": 0.06254628688957786,
+        "pulse_amp110_dir-1": 0.06239378284793472,
+        "pulse_amp160_dir-1": 0.1323634470652869
+      },
+      "C2_vs_C3": {
+        "step_amp60_dir-1": 0.047313376524717454,
+        "step_amp110_dir-1": 0.16418293993647684,
+        "step_amp160_dir-1": 0.10708859875019329,
+        "sine_amp60_dir-1": 0.03447353937975891,
+        "sine_amp110_dir-1": 0.0681592728263439,
+        "sine_amp160_dir-1": 0.087890625,
+        "triangle_amp60_dir-1": 0.056685489079684175,
+        "triangle_amp110_dir-1": 0.024376473466929015,
+        "triangle_amp160_dir-1": 0.06214584994213701,
+        "pulse_amp60_dir-1": 0.0658096391932844,
+        "pulse_amp110_dir-1": 0.065858156918209,
+        "pulse_amp160_dir-1": 0.06944412878236333
+      },
+      "C1_vs_C3": {
+        "step_amp60_dir-1": 0.07269375054608238,
+        "step_amp110_dir-1": 0.11260380903864046,
+        "step_amp160_dir-1": 0.11111021059676277,
+        "sine_amp60_dir-1": 0.18403833879108444,
+        "sine_amp110_dir-1": 0.06791173976095423,
+        "sine_amp160_dir-1": 0.08084761620185742,
+        "triangle_amp60_dir-1": 0.05021707239933065,
+        "triangle_amp110_dir-1": 0.06894707875951782,
+        "triangle_amp160_dir-1": 0.05446165628320951,
+        "pulse_amp60_dir-1": 0.055786064110195155,
+        "pulse_amp110_dir-1": 0.06333858570145512,
+        "pulse_amp160_dir-1": 0.1415346905715451
+      }
+    },
+    "implied_per_recording_spread_settled_deg": 0.054622325456951344,
+    "correction": "An earlier version of this audit (same day) divided the FULL-trajectory value (0.22-0.24 deg) by sqrt(2) and called it a noise floor (0.165 deg).  That is not valid: on SYNTHETIC fixtures with a deterministic response and 0.06 deg noise the full-trajectory comparison gives 0.26 deg, because two recordings are sampled at different instants and are compared during fast moves.  Only the settled-only comparison (samples >= 0.3 s after a command change, positions relative to the start) is used here.",
+    "caveats": "C1-C3 started at different positions (Section 7 of the paper); settled values relative to the start still contain any position dependence of the settling error, so they are an upper bound on pure repeat noise for this joint.",
+    "model_settled_rmse_deg_on_C3": {
+      "M1": 0.3630826661200353,
+      "M2": 0.3068179802652979,
+      "M2a": 0.09860530423122894,
+      "M2b": 0.15694612911189743
+    },
+    "note": "The paired M2b-M2 difference is computed on the SAME recordings, so variation between recordings largely cancels in it; comparing the 0.096 deg improvement directly with the 0.22-0.24 deg full-trajectory recording-to-recording difference mixes two different quantities."
+  },
+  "time_base_sensitivity": {
+    "label": "EXPLORATORY (not pre-registered)",
+    "repeat_rmse_full_trajectory_deg": {
+      "C1_vs_C2": {
+        "pc_clock": 0.22391634886175527,
+        "servo_clock": 0.27918418634918196
+      },
+      "C2_vs_C3": {
+        "pc_clock": 0.23477276233740926,
+        "servo_clock": 0.23213312966977162
+      },
+      "C1_vs_C3": {
+        "pc_clock": 0.24337457593093556,
+        "servo_clock": 0.24482019490144377
+      }
+    },
+    "C3_model_rmse_deg_device_time_fixed_params": {
+      "M1": {
+        "pc_clock": 1.0430579404870666,
+        "servo_clock": 1.0361587458678423
+      },
+      "M2": {
+        "pc_clock": 0.36243802469069664,
+        "servo_clock": 0.35403233536502404
+      },
+      "M2a": {
+        "pc_clock": 0.2699210848357463,
+        "servo_clock": 0.25895516493343806
+      },
+      "M2b": {
+        "pc_clock": 0.26682374879417564,
+        "servo_clock": 0.2557784667234856
+      }
+    },
+    "repeat_rmse_full_trajectory_onset_aligned_deg": {
+      "C1_vs_C2": 0.24034031088231067,
+      "C2_vs_C3": 0.2200576175285863,
+      "C1_vs_C3": 0.24470071801751722
+    },
+    "first_command_change_time_s": {
+      "min": 0.047,
+      "max": 0.953,
+      "std": 0.3696795534273193
+    },
+    "servo_clock_intervals_ms": {
+      "mean": 49.93752088205814,
+      "median": 50.00000000000004,
+      "std": 7.0464858178056495,
+      "min": 28.999999999999915,
+      "max": 71.00000000000006
+    },
+    "note": "Parameters were fitted with PC-clock time and are NOT refitted; a servo-clock fit would be a new, separate analysis.  realtime_tick is read in the same status packet as the position, so it timestamps the sample more directly than the PC clock (15.625 ms resolution)."
+  }
+}

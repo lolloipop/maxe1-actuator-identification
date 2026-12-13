@@ -1,0 +1,5 @@
+2026-12-06T18:33:54+09:00
+5eeddcacf98f4edef918e040581c0053f1c9603b83b2570e591b707fce848ba0 *results/run_2026-12-06/v3_synthetic/PREREGISTRATION_v3.md
+f73335612f455b890373e6644c9be52802a93e3ce1b03f0962f3bdae37192e0c *src/maxe1lab/m2_identification.py
+dd5e5a844c970495e3a56f81d83e63f939e18a2b0f7a799da44ea138c902eda5 *src/maxe1lab/acquisition_v3.py
+4c3899d3fbcfb9f0cc0e07949ed7b449ed040e6117df5409e10e3b7bfa3e3b49 *scripts/benchmark_v3.py

@@ -1,0 +1,240 @@
+"""v5 posterior-intervention arms for EIG (DRAFT for pre-registration, 2026-12-10).  OFFLINE_SYNTHETIC.
+
+Purpose: test whether errors of the approximate posterior CAUSE poor first-experiment choices.
+Every EIG arm uses the same learner fit, the same noise scale sigma, the same 32 standard-normal
+draws z and the same delay draws (common random numbers); arms differ ONLY in the centre and/or
+covariance used to turn z into parameter samples:
+
+    arm       centre (phi = log tau, deadzone, log rate)    covariance
+    eig_LL    MAP for each delay (as v3/v4)                 Laplace (as v3/v4)
+    eig_LW    MAP                                           SNIS posterior covariance   (width only)
+    eig_CL    SNIS posterior mean                           Laplace                     (centre only)
+    eig_CW    SNIS posterior mean                           SNIS posterior covariance   (both)
+    eig_IS    32 draws resampled from the SNIS posterior itself (non-Gaussian; secondary)
+    oracle_center  TRUE phi and TRUE delay                  Laplace   (ORACLE DIAGNOSTIC, not deployable)
+
+SNIS posterior = self-normalised importance sampling of prior(phi) x uniform(delay) x Gaussian
+likelihood(training data | phi, delay, sigma_hat), with a generic defensive mixture proposal:
+  0.25 x prior  +  0.25 x N(MAP, INFLATE^2 Laplace)  +  sum_j (0.5/3) x Q_j,
+where Q_j is N(MAP, INFLATE^2 Laplace) with coordinate j replaced by its PRIOR marginal (so a
+parameter the data barely constrain - e.g. a one-sided plateau - is explored over its prior range
+while the well-identified ones stay near the MAP).  Applied identically to all three coordinates.  It uses ONLY the training trials, the prior and
+the fit; it never receives the oracle condition (no truth leakage; enforced by signatures and tests).
+Hyper-parameters below are fixed before any evaluation seed is run.
+"""
+from __future__ import annotations
+
+from dataclasses import dataclass
+from typing import Optional, Sequence
+
+import numpy as np
+
+from . import m2_identification as M
+from .acquisition_v3 import stable_rng
+
+N_POST = 32                 # posterior samples per EIG evaluation (= v3/v4)
+IS_N = 20_000               # SNIS draws
+IS_RETRY_FACTOR = 4         # one retry with 4x draws if ESS < ESS_MIN
+ESS_MIN = 200.0
+INFLATE = 2.0               # sd multiplier of the Laplace proposal component
+MIX_WEIGHTS = (0.25, 0.25, 0.5 / 3, 0.5 / 3, 0.5 / 3)   # prior, Laplace, Q_0, Q_1, Q_2
+DEPLOYABLE_EIG_ARMS = ('eig_LL', 'eig_LW', 'eig_CL', 'eig_CW', 'eig_IS')
+ORACLE_ARMS = ('oracle_center', 'oracle_first')
+
+
+@dataclass
+class SNISPosterior:
+    delays: np.ndarray          # [n] int
+    phis: np.ndarray            # [n, 3]
+    weights: np.ndarray         # [n] normalised
+    ess: float
+    n_draws: int
+    retried: bool
+
+    @property
+    def mean(self) -> np.ndarray:
+        return self.weights @ self.phis
+
+    @property
+    def cov(self) -> np.ndarray:
+        d = self.phis - self.mean
+        c = (d * self.weights[:, None]).T @ d
+        return c + 1e-9 * np.eye(3)
+
+    def delay_probs(self) -> dict:
+        return {int(k): float(self.weights[self.delays == k].sum()) for k in np.unique(self.delays)}
+
+
+def _log_normal_pdf(x: np.ndarray, mean: np.ndarray, cov: np.ndarray) -> np.ndarray:
+    L = np.linalg.cholesky(cov)
+    z = np.linalg.solve(L, (x - mean).T).T
+    return -0.5 * np.sum(z * z, axis=1) - np.log(np.diag(L)).sum() - 1.5 * np.log(2 * np.pi)
+
+
+def _in_bounds(phi: np.ndarray) -> np.ndarray:
+    lt, lr = np.log(M.TAU_BOUNDS), np.log(M.RATE_BOUNDS)
+    return ((phi[:, 0] >= lt[0]) & (phi[:, 0] <= lt[1]) & (phi[:, 1] >= M.DZ_BOUNDS[0]) &
+            (phi[:, 1] <= M.DZ_BOUNDS[1]) & (phi[:, 2] >= lr[0]) & (phi[:, 2] <= lr[1]))
+
+
+def _laplace_map_cov(fit: M.M2Fit) -> tuple[np.ndarray, np.ndarray]:
+    d = int(fit.theta[1])
+    if d in fit.laplace:
+        return fit.laplace[d][0], fit.laplace[d][1]
+    return M.theta_to_phi(fit.theta), np.diag(fit.prior.sd ** 2)
+
+
+def proposal_components(fit: M.M2Fit) -> list[tuple[np.ndarray, np.ndarray]]:
+    prior = fit.prior if fit.prior is not None else M.WEAK_PRIOR
+    pc = np.diag(prior.sd ** 2)
+    mu_l, cov_l = _laplace_map_cov(fit)
+    cov_q = cov_l * INFLATE ** 2
+    comps = [(prior.mean.copy(), pc), (mu_l.copy(), cov_q)]
+    for j in range(3):
+        m, cv = mu_l.copy(), cov_q.copy()
+        m[j] = prior.mean[j]
+        cv[j, :] = 0.0
+        cv[:, j] = 0.0
+        cv[j, j] = prior.sd[j] ** 2
+        comps.append((m, cv))
+    return comps
+
+
+def snis_posterior(trials: Sequence[dict], fit: M.M2Fit, rng: np.random.Generator,
+                   n: int = IS_N, _retry: bool = True) -> SNISPosterior:
+    """Bayesian posterior under the learner's own prior and noise scale, by defensive SNIS."""
+    prior = fit.prior if fit.prior is not None else M.WEAK_PRIOR
+    comps = proposal_components(fit)
+    k = rng.choice(len(comps), size=n, p=np.array(MIX_WEIGHTS))
+    phis = np.empty((n, 3))
+    for c, (m, cv) in enumerate(comps):
+        idx = np.where(k == c)[0]
+        if len(idx):
+            phis[idx] = rng.multivariate_normal(m, cv, len(idx))
+    delays = rng.integers(0, len(M.DELAYS), n)
+    logq = np.logaddexp.reduce(np.stack([np.log(w) + _log_normal_pdf(phis, m, cv)
+                                         for w, (m, cv) in zip(MIX_WEIGHTS, comps)]), axis=0)
+    logp = _log_normal_pdf(phis, prior.mean, np.diag(prior.sd ** 2))
+    loglik = np.full(n, -np.inf)
+    ok = _in_bounds(phis)
+    for d in M.DELAYS:
+        idx = np.where(ok & (delays == d))[0]
+        if len(idx):
+            loglik[idx] = -M.sse_batch(trials, phis[idx], d) / (2 * fit.sigma ** 2)
+    logw = logp + loglik - logq
+    logw[~ok] = -np.inf
+    w = np.exp(logw - logw.max())
+    w = w / w.sum()
+    ess = float(1.0 / np.sum(w * w))
+    if ess < ESS_MIN and _retry:
+        r = snis_posterior(trials, fit, rng, n * IS_RETRY_FACTOR, _retry=False)
+        r.retried = True
+        return r
+    return SNISPosterior(np.asarray(delays), phis, w, ess, n, False)
+
+
+def crn_draws(seed: int, phase: str, iteration: int, k: int = N_POST) -> tuple[np.ndarray, np.ndarray]:
+    """Common random numbers shared by every EIG arm at (seed, phase, iteration)."""
+    z = stable_rng('v5z', seed, phase, iteration).standard_normal((k, 3))
+    u = stable_rng('v5d', seed, phase, iteration).random(k)
+    return z, u
+
+
+def _pick_delays(weights: dict, u: np.ndarray) -> np.ndarray:
+    ds = np.array(sorted(weights))
+    p = np.array([weights[d] for d in ds], float)
+    p = p / p.sum()
+    return ds[np.minimum(np.searchsorted(np.cumsum(p), u, side='right'), len(ds) - 1)]
+
+
+def gaussian_arm_samples(fit: M.M2Fit, z: np.ndarray, u: np.ndarray, *, center: str, width: str,
+                         post: Optional[SNISPosterior] = None) -> list[tuple[int, np.ndarray]]:
+    """center in {'map','snis'}, width in {'laplace','snis'}; delays ~ profile weights (all arms)."""
+    if (center == 'snis' or width == 'snis') and post is None:
+        raise ValueError('SNIS posterior required')
+    lap = {d: fit.laplace[d] for d in fit.laplace}
+    dw = {d: fit.delay_weights[d] for d in lap}
+    delays = _pick_delays(dw, u)
+    out = []
+    for i, d in enumerate(delays):
+        mu_d, cov_d = lap[int(d)]
+        mu = mu_d if center == 'map' else post.mean
+        cov = cov_d if width == 'laplace' else post.cov
+        L = np.linalg.cholesky(cov + 1e-12 * np.eye(3))
+        out.append((int(d), M._clip_phi(mu + L @ z[i])[0]))
+    return out
+
+
+def snis_resample(post: SNISPosterior, u: np.ndarray) -> list[tuple[int, np.ndarray]]:
+    """Systematic-style resampling driven by the shared uniforms u (sorted for stability)."""
+    cdf = np.cumsum(post.weights)
+    idx = np.minimum(np.searchsorted(cdf, np.sort(u), side='right'), len(cdf) - 1)
+    return [(int(post.delays[i]), M._clip_phi(post.phis[i])[0]) for i in idx]
+
+
+def oracle_center_samples(fit: M.M2Fit, truth: Sequence[float], z: np.ndarray) -> list[tuple[int, np.ndarray]]:
+    """ORACLE DIAGNOSTIC: true phi and true delay as centre, Laplace covariance of the MAP delay."""
+    _, cov = _laplace_map_cov(fit)
+    L = np.linalg.cholesky(cov + 1e-12 * np.eye(3))
+    mu = M.theta_to_phi(truth)
+    return [(int(truth[1]), M._clip_phi(mu + L @ z[i])[0]) for i in range(len(z))]
+
+
+def eig_scores(sigma: float, candidates: list[dict], samples: list[tuple[int, np.ndarray]]) -> np.ndarray:
+    """0.5 logdet(I + C/sigma^2) from rollouts of the given samples (same formula as v3)."""
+    k = len(samples)
+    groups = M._groups(candidates, initial='q0')
+    preds = [None] * len(candidates)
+    for t, U, Q0, idx in groups:
+        out = np.empty((k, len(idx), len(t)))
+        for d in sorted({d for d, _ in samples}):
+            rows = [i for i, (dd, _) in enumerate(samples) if dd == d]
+            out[rows] = M.rollout_batch(t, U, Q0, np.array([samples[i][1] for i in rows]), d)
+        for j, ci in enumerate(idx):
+            preds[ci] = out[:, j, 1:]
+    s2 = sigma ** 2
+    res = []
+    for Y in preds:
+        A = (Y - Y.mean(axis=0)) / np.sqrt(k - 1)
+        _, logdet = np.linalg.slogdet(np.eye(k) + (A @ A.T) / s2)
+        res.append(0.5 * logdet)
+    return np.array(res)
+
+
+def select_eig_arm(arm: str, cands: list[dict], fit: M.M2Fit, trials: Sequence[dict], used: list[dict],
+                   *, seed: int, phase: str, iteration: int) -> tuple[dict, dict]:
+    """DEPLOYABLE arms only.  Receives no oracle/condition object by design."""
+    if arm not in DEPLOYABLE_EIG_ARMS:
+        raise ValueError(arm)
+    rem = [c for c in cands if c['id'] not in {x['id'] for x in used}]
+    if not rem:
+        raise ValueError('Approved candidate pool exhausted; no replacement allowed')
+    if any(not c.get('human_approved', False) for c in rem):
+        raise PermissionError('Every candidate must carry explicit offline human approval')
+    z, u = crn_draws(seed, phase, iteration)
+    post = None
+    info: dict = {'arm': arm, 'proposal_only': True, 'commands_sent': False}
+    if arm != 'eig_LL':
+        post = snis_posterior(trials, fit, stable_rng('v5is', seed, phase, iteration))
+        info.update({'snis_ess': post.ess, 'snis_draws': post.n_draws, 'snis_retried': post.retried,
+                     'snis_low_ess': post.ess < ESS_MIN, 'snis_mean_lograte': float(post.mean[2]),
+                     'snis_sd_lograte': float(np.sqrt(post.cov[2, 2]))})
+    if arm == 'eig_IS':
+        samples = snis_resample(post, u)
+    else:
+        center = 'snis' if arm in ('eig_CL', 'eig_CW') else 'map'
+        width = 'snis' if arm in ('eig_LW', 'eig_CW') else 'laplace'
+        samples = gaussian_arm_samples(fit, z, u, center=center, width=width, post=post)
+    sc = eig_scores(fit.sigma, rem, samples)
+    chosen = rem[int(np.argmax(sc))]
+    info['selected_id'] = chosen['id']
+    return chosen, info
+
+
+def select_oracle_center(cands: list[dict], fit: M.M2Fit, used: list[dict], truth: Sequence[float],
+                         *, seed: int, phase: str, iteration: int) -> dict:
+    """ORACLE DIAGNOSTIC (needs the true M2 parameters; not deployable)."""
+    rem = [c for c in cands if c['id'] not in {x['id'] for x in used}]
+    z, _ = crn_draws(seed, phase, iteration)
+    sc = eig_scores(fit.sigma, rem, oracle_center_samples(fit, truth, z))
+    return rem[int(np.argmax(sc))]

@@ -1,0 +1,13 @@
+family,hypothesis,condition,n_seeds,first_pick_changed,changed_cp95,discordant_with_rmse_difference,cw_pick_better,ll_pick_better,frac_cw_better_cp95,p_raw,p_holm,verdict,snis_interpretable,verdict_as_computed
+F3,H3,N1_high_noise,2,2,"(0.15811388300839305, 1.0)",2,2,0,"(0.15811388300839305, 1.0)",0.5,1.0,no evidence of a directional change,True,
+F3,H3,S0_nominal,2,1,"(0.01257911709367899, 0.987420882906321)",1,1,0,"(0.025000000000000022, 1.0)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,S1_rate_inactive,2,1,"(0.01257911709367899, 0.987420882906321)",0,0,0,"(nan, nan)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,S2_rate_low,2,1,"(0.01257911709367899, 0.987420882906321)",1,0,1,"(0.0, 0.975)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,S3_slow_tau,2,1,"(0.01257911709367899, 0.987420882906321)",1,1,0,"(0.025000000000000022, 1.0)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,S4_long_delay,2,2,"(0.15811388300839305, 1.0)",2,2,0,"(0.15811388300839305, 1.0)",0.5,1.0,no evidence of a directional change,True,
+F3,H3,S5_large_deadzone,2,1,"(0.01257911709367899, 0.987420882906321)",1,0,1,"(0.0, 0.975)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,X1_quantized_lownoise,2,2,"(0.15811388300839305, 1.0)",2,2,0,"(0.15811388300839305, 1.0)",0.5,1.0,no evidence of a directional change,True,
+F3,H3,X2_backlash,2,1,"(0.01257911709367899, 0.987420882906321)",1,1,0,"(0.025000000000000022, 1.0)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,X3_second_order,2,0,"(0.0, 0.841886116991607)",0,0,0,"(nan, nan)",1.0,1.0,not interpretable (SNIS ESS rule),False,no evidence of a directional change
+F3,H3,X4_asymmetric_load,2,2,"(0.15811388300839305, 1.0)",2,1,1,"(0.01257911709367899, 0.987420882906321)",1.0,1.0,no evidence of a directional change,True,
+F3,H3,X5_accel_limit,2,0,"(0.0, 0.841886116991607)",0,0,0,"(nan, nan)",1.0,1.0,no evidence of a directional change,True,

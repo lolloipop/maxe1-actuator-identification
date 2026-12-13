@@ -1,0 +1,69 @@
+{
+  "label": "EXPLORATORY (not pre-registered); Present PWM/Load are register values, not torque/current",
+  "n_holds": 51,
+  "n_recordings": 37,
+  "down": {
+    "n": 21,
+    "err_mean_ticks": 7.523809523809524,
+    "err_sd_ticks": 1.0779168622415933,
+    "corr_err_target": 0.5338378286634249,
+    "corr_err_abs_jump": 0.23543955522918264,
+    "corr_err_pwm_end": -0.9999999999999996,
+    "pwm_end_mean_raw": -37.61904761904762,
+    "load_end_mean_raw": -42.666666666666664,
+    "vel_end_nonzero_fraction": 0.0,
+    "err_by_abs_jump": {
+      "28": 7.333333333333333,
+      "30": 6.666666666666667,
+      "47": 8.0,
+      "52": 7.5,
+      "60": 7.0,
+      "69": 7.0,
+      "75": 8.5,
+      "110": 8.666666666666666,
+      "160": 7.333333333333333
+    },
+    "err_by_set": {
+      "C1": 7.166666666666667,
+      "C2": 8.333333333333334,
+      "C3": 7.5,
+      "D0": 6.666666666666667
+    }
+  },
+  "up": {
+    "n": 30,
+    "err_mean_ticks": 0.23333333333333334,
+    "err_sd_ticks": 0.4301830671520762,
+    "corr_err_target": 0.12669485745375547,
+    "corr_err_abs_jump": 0.04308794286989725,
+    "corr_err_pwm_end": -1.0,
+    "pwm_end_mean_raw": -1.1666666666666667,
+    "load_end_mean_raw": -1.4666666666666666,
+    "vel_end_nonzero_fraction": 0.0,
+    "err_by_abs_jump": {
+      "25": 0.0,
+      "30": 0.3333333333333333,
+      "44": 0.0,
+      "46": 0.0,
+      "60": 0.16666666666666666,
+      "63": 0.0,
+      "67": 1.0,
+      "110": 0.3333333333333333,
+      "160": 0.16666666666666666
+    },
+    "err_by_set": {
+      "C1": 0.1111111111111111,
+      "C2": 0.4444444444444444,
+      "C3": 0.1111111111111111,
+      "D0": 0.3333333333333333
+    }
+  },
+  "pwm_end_vs_settling_error": {
+    "slope_pwm_units_per_tick": -4.999999999999998,
+    "intercept": -5.32189791085504e-16,
+    "max_abs_residual": 1.4210854715202004e-14,
+    "reading": "At standstill Present PWM = slope x (q - u) exactly: the servo behaves as a proportional position controller at rest (no integral action visible), so the settling error equals the holding PWM divided by |slope|.  PWM is therefore a re-expression of the error, not independent evidence about its cause.  The Position P/I gain registers were not read (a read-only check could confirm them).",
+    "implication": "The joint needs about -38 PWM units to hold after downward moves and about 0 after upward moves. A load that depends only on position (e.g. gravity at a fixed posture) would need the same holding effort from either side; a direction-dependent effort is what hysteresis-type effects (friction, backlash) would produce.  Not tested: a hypothesis for C4 stair_mixed and a posture change."
+  },
+  "pwm_end_vs_direction_note": "If the held position needs a sustained PWM in one direction only (e.g. against gravity), pwm_end should differ in sign/magnitude between directions; this is a descriptive check, not a test of the cause."
+}

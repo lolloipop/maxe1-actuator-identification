@@ -1,0 +1,6 @@
+                  variant    mean  ci95_low  ci95_high
+                     full 0.74876   0.74677    0.75074
+             without_cost 0.74876   0.74677    0.75074
+        without_diversity 0.74876   0.74677    0.75074
+without_sensitivity_proxy 0.74876   0.74677    0.75074
+      without_uncertainty 0.74754   0.74558    0.74950

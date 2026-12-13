@@ -1,0 +1,30 @@
+{
+  "source": "SYNTHETIC; generated numerical toy servo model",
+  "not_real_maxe1": true,
+  "experiment_budget": 8,
+  "n_independent_seeds": 3,
+  "model": "First-order system with deadzone, delay, slew limit and Gaussian noise",
+  "baseline_comparison": {
+    "active": {
+      "mean": 0.61277,
+      "std": 0.0044,
+      "count": 3
+    },
+    "fixed": {
+      "mean": 0.54561,
+      "std": 0.00199,
+      "count": 3
+    },
+    "random": {
+      "mean": 0.54772,
+      "std": 0.00479,
+      "count": 3
+    },
+    "uniform": {
+      "mean": 0.59206,
+      "std": 0.00034,
+      "count": 3
+    }
+  },
+  "caution": "Synthetic method ranking does not prove proposed method works on physical MAX-E1. No automatic motor writes."
+}

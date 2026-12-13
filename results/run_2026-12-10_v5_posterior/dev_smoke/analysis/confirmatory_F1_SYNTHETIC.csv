@@ -1,0 +1,9 @@
+family,hypothesis,condition,n,lap_cover,snis_cover,lap_cover_cp95,snis_cover_cp95,lap_sd_lograte_median,snis_sd_lograte_median,b_only,a_only,both,neither,p_raw,p_holm,verdict,snis_interpretable,verdict_as_computed
+F1,H1,S0_nominal,2,1,2,"(0.01257911709367899, 0.987420882906321)","(0.15811388300839305, 1.0)",0.7107352521841352,0.9407954591971261,1,0,1,0,1.0,1.0,no evidence of a coverage difference,True,
+F1,H1,S1_rate_inactive,2,1,2,"(0.01257911709367899, 0.987420882906321)","(0.15811388300839305, 1.0)",0.7107352521841352,0.9407954591971261,1,0,1,0,1.0,1.0,no evidence of a coverage difference,True,
+F1,H1,S2_rate_low,2,1,2,"(0.01257911709367899, 0.987420882906321)","(0.15811388300839305, 1.0)",0.7107352521841352,0.9407954591971261,1,0,1,0,1.0,1.0,no evidence of a coverage difference,True,
+F1,H1,S3_slow_tau,2,1,2,"(0.01257911709367899, 0.987420882906321)","(0.15811388300839305, 1.0)",0.7016085389378597,0.987546565404831,1,0,1,0,1.0,1.0,no evidence of a coverage difference,True,
+F1,H1,S4_long_delay,2,0,2,"(0.0, 0.841886116991607)","(0.15811388300839305, 1.0)",0.0565994080001075,0.9301448546971458,2,0,0,0,0.5,1.0,no evidence of a coverage difference,True,
+F1,H1,S5_large_deadzone,2,2,2,"(0.15811388300839305, 1.0)","(0.15811388300839305, 1.0)",1.3781993556208365,1.0359504999861386,0,0,2,0,1.0,1.0,not interpretable (SNIS ESS rule),False,no evidence of a coverage difference
+F1,H1,N1_high_noise,2,1,2,"(0.01257911709367899, 0.987420882906321)","(0.15811388300839305, 1.0)",0.7158879142785533,1.026894155328328,1,0,1,0,1.0,1.0,no evidence of a coverage difference,True,
+F1,H1,X1_quantized_lownoise,2,0,2,"(0.0, 0.841886116991607)","(0.15811388300839305, 1.0)",0.021252186143782152,0.9293426921996933,2,0,0,0,0.5,1.0,no evidence of a coverage difference,True,

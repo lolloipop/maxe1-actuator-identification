@@ -1,0 +1,103 @@
+{
+  "label": "OFFLINE_SYNTHETIC; not MAX-E1 measurements",
+  "tag": "v5pi",
+  "seeds": [
+    5000,
+    5001
+  ],
+  "conditions": [
+    "S0_nominal",
+    "S1_rate_inactive",
+    "S2_rate_low",
+    "S3_slow_tau",
+    "S4_long_delay",
+    "S5_large_deadzone",
+    "N1_high_noise",
+    "X1_quantized_lownoise",
+    "X2_backlash",
+    "X3_second_order",
+    "X4_asymmetric_load",
+    "X5_accel_limit"
+  ],
+  "arms": [
+    "eig_v4",
+    "eig_LL",
+    "eig_LW",
+    "eig_CL",
+    "eig_CW",
+    "eig_IS",
+    "uncertainty",
+    "max_step",
+    "max_amplitude",
+    "oracle_center",
+    "oracle_first"
+  ],
+  "budget": 8,
+  "workers": 7,
+  "elapsed_s_this_invocation": 193.4,
+  "cell_elapsed_s": {
+    "median": 202.20804798603058,
+    "max": 3042.158893108368
+  },
+  "fairness_assertions_passed": true,
+  "n_nonfinite_rmse": 0,
+  "snis_steps": 768,
+  "snis_low_ess_frac": 0.00390625,
+  "snis_ess_min": 77.59161331206896,
+  "snis_method": "adaptive1",
+  "environment": {
+    "python": "3.11.4",
+    "implementation": "CPython",
+    "os": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "thread_env": {
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1",
+      "MKL_NUM_THREADS": "1",
+      "NUMEXPR_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1"
+    },
+    "rng": "numpy.random.default_rng (PCG64) seeded by int(sha256(key)[:16], 16) (acquisition_v3.stable_rng); oracle noise seed int(sha256(tag|seed|phase|cid)[:8], 16)",
+    "threadpools": [
+      {
+        "internal_api": "openblas",
+        "version": "0.3.23.dev",
+        "num_threads": 1,
+        "threading_layer": "pthreads"
+      },
+      {
+        "internal_api": "openblas",
+        "version": "0.3.30",
+        "num_threads": 1,
+        "threading_layer": "pthreads"
+      }
+    ],
+    "numpy_blas": {
+      "blas": {
+        "name": "openblas64",
+        "found": true,
+        "version": "0.3.23.dev",
+        "detection method": "pkgconfig",
+        "include directory": "/c/opt/64/include",
+        "lib directory": "/c/opt/64/lib",
+        "openblas configuration": "USE_64BITINT=1 DYNAMIC_ARCH=1 DYNAMIC_OLDER= NO_CBLAS= NO_LAPACK= NO_LAPACKE= NO_AFFINITY=1 USE_OPENMP= SKYLAKEX MAX_THREADS=2",
+        "pc file directory": "C:/opt/64/lib/pkgconfig"
+      },
+      "lapack": {
+        "name": "dep2270588361616",
+        "found": true,
+        "version": "1.26.4",
+        "detection method": "internal",
+        "include directory": "unknown",
+        "lib directory": "unknown",
+        "openblas configuration": "unknown",
+        "pc file directory": "unknown"
+      }
+    }
+  },
+  "freeze_record": null
+}

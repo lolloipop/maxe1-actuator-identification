@@ -1,0 +1,49 @@
+{
+  "label": "diagnosis of saved OFFLINE_SYNTHETIC v2 results",
+  "spearman_uncertainty_vs_sensitivity": {
+    "n_tables": 320,
+    "median": 1.0,
+    "min": 0.9428571428571428
+  },
+  "uncertainty_over_sensitivity_ratio_cv_median": 0.00453566182926818,
+  "distinct_selection_sequences_over_seeds": {
+    "nominal/proposed": 1,
+    "nominal/disagreement": 1,
+    "nominal/random": 20,
+    "adaptation/proposed": 1,
+    "adaptation/disagreement": 3,
+    "adaptation/random": 20
+  },
+  "proposed_sequence_nominal": "sine_160>triangle_160>step_160>sine_110>pulse_160>triangle_110>step_110>sine_60",
+  "same_final_set_proposed_vs_disagreement": {
+    "nominal": 1.0,
+    "adaptation": 0.45
+  },
+  "nominal_mean_rmse_by_budget": {
+    "disagreement": {
+      "0": 0.744,
+      "4": 0.7424,
+      "8": 0.7513
+    },
+    "fixed": {
+      "0": 0.744,
+      "4": 0.7787,
+      "8": 0.7491
+    },
+    "proposed": {
+      "0": 0.744,
+      "4": 0.7424,
+      "8": 0.7513
+    },
+    "random": {
+      "0": 0.744,
+      "4": 0.7539,
+      "8": 0.7614
+    },
+    "uniform": {
+      "0": 0.744,
+      "4": 0.748,
+      "8": 0.7542
+    }
+  }
+}

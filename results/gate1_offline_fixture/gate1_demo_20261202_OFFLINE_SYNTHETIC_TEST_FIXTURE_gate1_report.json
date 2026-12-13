@@ -1,0 +1,44 @@
+{
+  "file": "gate1_demo_20261202_OFFLINE_SYNTHETIC_TEST_FIXTURE.csv",
+  "schema": "route_b_maxe1log0",
+  "expect": "commanded",
+  "provenance_in_file": [
+    "OFFLINE_SYNTHETIC_TEST_FIXTURE"
+  ],
+  "rows": 68,
+  "valid_samples": 56,
+  "error_rows": 12,
+  "error_fraction": 0.17647058823529413,
+  "error_status_counts": {
+    "orphan_value": 6,
+    "truncated_frame": 3,
+    "malformed_line": 2,
+    "checksum_mismatch": 1
+  },
+  "duration_s": 5.9,
+  "goal_span_ticks": 100.0,
+  "present_span_ticks": 100.0,
+  "goal_span_deg_encoder_scale": 8.7890625,
+  "present_span_deg_encoder_scale": 8.7890625,
+  "interval_ms": {
+    "mean": 107.27272727272728,
+    "median": 100.00000000000009,
+    "min": 99.99999999999964,
+    "max": 200.00000000000017,
+    "p95": 199.99999999999997
+  },
+  "frames_missing_by_seq": 4,
+  "checks": {
+    "enough_valid_samples": true,
+    "time_strictly_increasing": true,
+    "present_changes": true,
+    "goal_changes": true
+  },
+  "warnings": [
+    "sequence gaps: frames were lost between task and PC",
+    "error fraction above 10%",
+    "SYNTHETIC input: a pass here says nothing about the robot"
+  ],
+  "gate1_pass": true,
+  "note": "raw ticks x 360/4096 is encoder scale only; joint sign/offset/limits unknown. host timestamps are not command timestamps."
+}

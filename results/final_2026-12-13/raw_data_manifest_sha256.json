@@ -1,0 +1,721 @@
+{
+ "label": "DERIVED_FROM_REAL_HARDWARE_LOGS (SHA-256 of raw files; read-only)",
+ "created": "2026-12-13T12:18:50",
+ "root": "data/real",
+ "n_files": 178,
+ "total_bytes": 8311794,
+ "files": {
+  "axis3_incoming/axis3_A3_hold5_axis3_20261212_031519_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "0cf493d5e0cb078793e5711f3086496dc8a051bddb8a09f90532a84dda338a86",
+   "bytes": 9898
+  },
+  "axis3_incoming/axis3_A3_hold5_axis3_20261212_031519_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "3984e52f685a9ead4c3ba4a978ffea04cf13e6cc0bb9f0a81a65c1f860c4c141",
+   "bytes": 2940
+  },
+  "axis3_incoming/axis3_A3_R_pulse60_axis3_20261212_032236_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "cb91ccee2805cf5c4d926dccf2760b89b81ce9201a751bf914aaa2df4e93f72a",
+   "bytes": 8256
+  },
+  "axis3_incoming/axis3_A3_R_pulse60_axis3_20261212_032236_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "3f01673a1e3d250f3dd664ba3d8caf57c61e67be272461e817aea943e82118cc",
+   "bytes": 3172
+  },
+  "axis3_incoming/axis3_A3_R_sine110_axis3_20261212_032158_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "feb897dbcc97f1f8c0d78093f6209e705cb61608b4c6e66efcd909a31e0c062f",
+   "bytes": 8676
+  },
+  "axis3_incoming/axis3_A3_R_sine110_axis3_20261212_032158_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "3b0671bf628cdbfc98111a3fd3147d491d5cfffd1bf42f312866d765fcff5fe8",
+   "bytes": 10057
+  },
+  "axis3_incoming/axis3_A3_R_step110_axis3_20261212_032120_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "ddad5ad0a23c208c7ca80c43ac425512772efc08c6a16eb2af2163ad5b3a600e",
+   "bytes": 8307
+  },
+  "axis3_incoming/axis3_A3_R_step110_axis3_20261212_032120_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "a43266914950a2a6998a21b7ddad0be5716774bdf2fae51aac0cbf04a1c68018",
+   "bytes": 3174
+  },
+  "axis3_incoming/axis3_A3_step30_axis3_20261212_031628_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "50a777e39641deeedbc4e1dd00a3a3e2fe70c83f48a3e621c617a0950192892e",
+   "bytes": 25887
+  },
+  "axis3_incoming/axis3_A3_step30_axis3_20261212_031628_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "43b81799a0a0a8e5c04b9e95977b35448a00b77acaa79f84687e5fb477b2d4c4",
+   "bytes": 3613
+  },
+  "c4r_incoming/S1/c4r_C4_chirp_S1_r1_axis1_20261212_012527_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5a2be16adf4729507edb6911a411c470b85727bf34122c45c42d27c53da4296f",
+   "bytes": 31451
+  },
+  "c4r_incoming/S1/c4r_C4_chirp_S1_r1_axis1_20261212_012527_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "5eb3bd80a1a085082752285a1d8d4a0be8eeeef5b37b53645c1e08697e402566",
+   "bytes": 28210
+  },
+  "c4r_incoming/S1/c4r_C4_fast_sine_S1_r1_axis1_20261212_012124_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "b5ae047df7b7e19502e546ff88c8cda586d077277a45bf8d704b92a5de409173",
+   "bytes": 20774
+  },
+  "c4r_incoming/S1/c4r_C4_fast_sine_S1_r1_axis1_20261212_012124_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "d86d58b11c08ff8e0d950125a30bea6193e33908d1d97fc7e86e5de22907ab76",
+   "bytes": 17612
+  },
+  "c4r_incoming/S1/c4r_C4_fast_sine_S1_r1_axis1_20261212_012209_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5d18ef07fe74872ced0c3cd7c784ab24c2aa667911f227fec049a4d8802532ad",
+   "bytes": 21051
+  },
+  "c4r_incoming/S1/c4r_C4_fast_sine_S1_r1_axis1_20261212_012209_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "57e4831bba3ecd1a7a98837278c2d53da9b9f65b0dd1c9d3cf17340e0c41afe5",
+   "bytes": 17390
+  },
+  "c4r_incoming/S1/c4r_C4_multisine_S1_r1_axis1_20261212_011508_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "6a3b90ca0c17656b70da405609d5c9121be5b182720e970f4b7cfa37c50bc860",
+   "bytes": 31317
+  },
+  "c4r_incoming/S1/c4r_C4_multisine_S1_r1_axis1_20261212_011508_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "adb20bc5c12eb9c0becda310ce8e270d081415aa5579de65a1628c2c9b84eaf7",
+   "bytes": 28096
+  },
+  "c4r_incoming/S1/c4r_C4_ramps_S1_r1_axis1_20261212_012435_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "1d14c0512513817b7a3ff549c41d9a1baef6922e8c4bae22e70c0b963868e44c",
+   "bytes": 37057
+  },
+  "c4r_incoming/S1/c4r_C4_ramps_S1_r1_axis1_20261212_012435_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "be220da5a0f9a492a77174016231eb0910ebd741cafa1fa5604047357a262271",
+   "bytes": 24629
+  },
+  "c4r_incoming/S1/c4r_C4_random_steps_S1_r1_axis1_20261212_012302_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "e7ddad0ab1fee2e2372e2b43b0a8bed2e56be5f8a07e8d9019433396b95b6ddc",
+   "bytes": 32034
+  },
+  "c4r_incoming/S1/c4r_C4_random_steps_S1_r1_axis1_20261212_012302_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "3e54fb6b5d59aec35941704cea233f0400cb9486910567c7149e5fc16f65aa5d",
+   "bytes": 7878
+  },
+  "c4r_incoming/S1/c4r_C4_slow_sine_S1_r1_axis1_20261212_012757_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "c3443025790d207be55979b5633ea3ff135c1a2fb89814263ded74dc8c6eb6f1",
+   "bytes": 31082
+  },
+  "c4r_incoming/S1/c4r_C4_slow_sine_S1_r1_axis1_20261212_012757_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2e20f57ed361900494ec6dc592b5453b5aa7a6aa7c0a4dd882325be2f74304c6",
+   "bytes": 27938
+  },
+  "c4r_incoming/S1/c4r_C4_small_steps_S1_r1_axis1_20261212_011557_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "8a90b49460c3d91abde0d0c8ff753f22a69ce8cf890e38d379db5f260943d6e7",
+   "bytes": 36435
+  },
+  "c4r_incoming/S1/c4r_C4_small_steps_S1_r1_axis1_20261212_011557_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fa6c74ead078749dbe6176e70c9f9b26ede252cae774b9560b2d618e98104f75",
+   "bytes": 7784
+  },
+  "c4r_incoming/S1/c4r_C4_small_steps_S1_r1_axis1_20261212_011739_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "184bd126e3b7874b2b9ed16e51ef5c51789e9ef6e90934a7710493867641bf25",
+   "bytes": 36499
+  },
+  "c4r_incoming/S1/c4r_C4_small_steps_S1_r1_axis1_20261212_011739_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "3686df1e77a2be06dbd1f1b4f09d599d9a1bb4590b9a842bd1f68b783b134c19",
+   "bytes": 7895
+  },
+  "c4r_incoming/S1/c4r_C4_stair_mixed_S1_r1_axis1_20261212_012659_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "0228cd67c0a3b954844306dec40c6084131f4e6364bf0b580e8cf4da14b6dfc9",
+   "bytes": 34554
+  },
+  "c4r_incoming/S1/c4r_C4_stair_mixed_S1_r1_axis1_20261212_012659_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "e511eb3bfc980d9b61ed2cadc4b1207eb9248ca63d50119ec1b52c481655bea6",
+   "bytes": 7445
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r1_axis1_20261212_012352_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "ad3d8f592ae3ab83911fc7344096c9606206a0887b93c32bb9cc48b86babf06f",
+   "bytes": 16820
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r1_axis1_20261212_012352_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "80ce4279b018163806700f087509a7c5d52e37796afe56fe2eff89e8ad37f3bc",
+   "bytes": 6647
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r2_axis1_20261212_012617_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "fbdeae416f6917471b15932a9dcfd3c5ebac0d40667b838400b024143b69e606",
+   "bytes": 16677
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r2_axis1_20261212_012617_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "8a1a6dcfce5f4ddc94508b2b1074c63380f26515ea9b514e990d25b0f3f07da3",
+   "bytes": 6647
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r3_axis1_20261212_012847_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "71b027c30eb348637e9937cc24e109ba39ad10190177238b351b15d1b228a75d",
+   "bytes": 16818
+  },
+  "c4r_incoming/S1/c4r_R_R_pulse60_S1_r3_axis1_20261212_012847_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "c707ddf2571ace4da82535c6fc6e5f9efa6a6b234c4a9a249a20da814d081ba4",
+   "bytes": 6647
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r1_axis1_20261212_011915_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "8e653a695d3574f75fd902fd172734b0bec90751a6ba350dc3fc63891526802a",
+   "bytes": 16976
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r1_axis1_20261212_011915_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "58d3030ae1b29299ee5ddab5abec5bab3b52fa59530b1e8484e00789400fbb46",
+   "bytes": 13643
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r2_axis1_20261212_012041_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "4186ec6ccc040107c1959f23b9528929b87889f389dab8f11c547fd7bc554360",
+   "bytes": 17208
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r2_axis1_20261212_012041_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "9d54490a348b9407a4643e1c48396e83890e101d0fc9c9b9800e1eaf5362839b",
+   "bytes": 13754
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r3_axis1_20261212_012929_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "3e1acab427ee9c2f014595f1706ca514a08aa1502a7a8973b3e9b8eb3cd8dc12",
+   "bytes": 17079
+  },
+  "c4r_incoming/S1/c4r_R_R_sine110_S1_r3_axis1_20261212_012929_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "ac34571f960135318c3d6f8d072206c0a009fc28977ee9dcd661d2c4f256c2d8",
+   "bytes": 13643
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r1_axis1_20261212_011329_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "74792cf4cbf6b7b084c91eb1871e21fba2cfced0eedb19557142965e47260448",
+   "bytes": 16884
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r1_axis1_20261212_011329_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "096e3cbec6ac1d5b788a3d4b8ebaa82af6275dc80683d2899b4022330d7bc362",
+   "bytes": 6760
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r2_axis1_20261212_011832_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "108b1fda477ab58ad520ec02a98a8c86722291920b3b4dac4a9fc839b5812e32",
+   "bytes": 16818
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r2_axis1_20261212_011832_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "53671b882595d140b81613e1efc0e4aa39912d8359e3de1e9a8e51b699fcf1c0",
+   "bytes": 6649
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r3_axis1_20261212_011958_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "95c758e6b98a72a9a52e22680052806a0c2203a3519985978b1da863fd3cbc9c",
+   "bytes": 16870
+  },
+  "c4r_incoming/S1/c4r_R_R_step110_S1_r3_axis1_20261212_011958_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "a855240a8a68d80034c6cde01d3d544fa1a71dd9478703a54d6e73d29897b986",
+   "bytes": 6649
+  },
+  "c4r_incoming/S2/c4r_C4_chirp_S2_r1_axis1_20261212_015101_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "4c4e48517991444dd812755a9fdf1638d8259ffe1a58eb0f144e4c371d96347d",
+   "bytes": 31312
+  },
+  "c4r_incoming/S2/c4r_C4_chirp_S2_r1_axis1_20261212_015101_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "bf0dec3cf8ccfa9011c00fcb3874f6b8372349ca8a86764bf1ad272ee351e408",
+   "bytes": 27877
+  },
+  "c4r_incoming/S2/c4r_C4_fast_sine_S2_r1_axis1_20261212_015150_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "310b2b9b0634feab3dfa01a7581b8ab36281bc82e61a970e861157323550149d",
+   "bytes": 20905
+  },
+  "c4r_incoming/S2/c4r_C4_fast_sine_S2_r1_axis1_20261212_015150_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "c5e582c0d3627618526d5df7de62afcb20a1806ef179f372bf29a29c1c706087",
+   "bytes": 17612
+  },
+  "c4r_incoming/S2/c4r_C4_multisine_S2_r1_axis1_20261212_015929_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "a8bf70a745459d9a3234cee2d2f8cfbe9e775de5f7418c6d60fb150b72e51944",
+   "bytes": 31334
+  },
+  "c4r_incoming/S2/c4r_C4_multisine_S2_r1_axis1_20261212_015929_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "bbcfdfecdde9257d7376d6449e30837cbcb8251b495ccfeb8302c3564c85e906",
+   "bytes": 27985
+  },
+  "c4r_incoming/S2/c4r_C4_ramps_S2_r1_axis1_20261212_015614_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "30dc583328b214602d73bbf918b2335b4dd86719ecd0f4c0f1568a46ba1a2680",
+   "bytes": 37052
+  },
+  "c4r_incoming/S2/c4r_C4_ramps_S2_r1_axis1_20261212_015614_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "5a11cc49076c0e05d3d2ee01a880726b782837c893113c6f7e45ec3d05635b18",
+   "bytes": 24962
+  },
+  "c4r_incoming/S2/c4r_C4_random_steps_S2_r1_axis1_20261212_020019_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "7e4006a0530ea5f664d43119af541caf92d091ad3c1a606020e1b437a01cfef7",
+   "bytes": 32084
+  },
+  "c4r_incoming/S2/c4r_C4_random_steps_S2_r1_axis1_20261212_020019_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "0072957367be298b6037a829400104d82bb1231de305c2bb7ba8a2d3f6490e44",
+   "bytes": 7769
+  },
+  "c4r_incoming/S2/c4r_C4_slow_sine_S2_r1_axis1_20261212_015011_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "ba79c7fd39b8d47a43282707751f6744edfca645dba25ba577e29e0593982124",
+   "bytes": 31181
+  },
+  "c4r_incoming/S2/c4r_C4_slow_sine_S2_r1_axis1_20261212_015011_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "547b1192d13d4008b8405e2955829325397068d9b485beb295e9e43f48b5424e",
+   "bytes": 27827
+  },
+  "c4r_incoming/S2/c4r_C4_small_steps_S2_r1_axis1_20261212_015754_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "b1a7d3dab577589a4191043df3232b327ddb6c7541cf7163780a4f8911d3e352",
+   "bytes": 36516
+  },
+  "c4r_incoming/S2/c4r_C4_small_steps_S2_r1_axis1_20261212_015754_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "817e9140ae1a1bafe9bd70be561d0e831b8b0e39dcc8be8a3c435d71431a78d1",
+   "bytes": 7784
+  },
+  "c4r_incoming/S2/c4r_C4_stair_mixed_S2_r1_axis1_20261212_014838_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "adf23cae84c43f4e0e97ffe5c457a867245f95036299c67608a5392ed45109d0",
+   "bytes": 34525
+  },
+  "c4r_incoming/S2/c4r_C4_stair_mixed_S2_r1_axis1_20261212_014838_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "6921605eb8ec97922077887b2763988fda80ad48ca6887f3a25667cda3425b8b",
+   "bytes": 7556
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r1_axis1_20261212_015406_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "c4250eccb8308a88bd58181eb2568eaa9f0fae660873f16b042223c95aa15653",
+   "bytes": 16801
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r1_axis1_20261212_015406_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fb54cd5d6b0c495745d1353723168376d5d10ad21f969bb56d1d421c7a81f2fb",
+   "bytes": 6647
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r2_axis1_20261212_015711_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5b035c1c08dadcd71c2134acd13b82d2b27875d0d3bc8671dfd1c261275cfbd2",
+   "bytes": 16682
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r2_axis1_20261212_015711_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "d2c7f2f5ca292a35310c8bc867cced8b63f5712b71c20f5a1b0dcd0e11fb4135",
+   "bytes": 6758
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r3_axis1_20261212_015846_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "c26493286bc940e859610f92e2864abec11a3bb01cf1c4c2d5e562a46c65b762",
+   "bytes": 16728
+  },
+  "c4r_incoming/S2/c4r_R_R_pulse60_S2_r3_axis1_20261212_015846_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "9056624aed1adea4c607cc8b43445c64dea4511ff68b581cef7f9d4eb1b4296c",
+   "bytes": 6758
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r1_axis1_20261212_014929_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "204dbf763e01242419a6a9ed770e310d1b70063f210727dab004b111bd28e477",
+   "bytes": 17106
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r1_axis1_20261212_014929_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "e5a1ced49cabd910a2df714a6e24bedb891edb70115fbbeda78f8d970eab23a8",
+   "bytes": 13643
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r2_axis1_20261212_015240_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "61f93cdb0e4ce921c8984bd1e8508abc0a5a3b2af11b60f95fbd6b9123303063",
+   "bytes": 17204
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r2_axis1_20261212_015240_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2cb42e1da52bd47ff046e2642fa4ae0892009db9af17cc6c690aa2fe625ff568",
+   "bytes": 13643
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r3_axis1_20261212_015323_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "b73ab6d0e9b1aa64789a9e156ee14324605b87b59ee9fdf76db828c1d2c8998d",
+   "bytes": 17010
+  },
+  "c4r_incoming/S2/c4r_R_R_sine110_S2_r3_axis1_20261212_015323_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "cee0aafd80d7eb505896a311dca2598a5d217733f00db2143f293cae815d95a5",
+   "bytes": 13754
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r1_axis1_20261212_014755_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "56ac378e3c2e6d4c2bb7818cbfcdf148319daee81c869e99b68fe4e809c966d7",
+   "bytes": 16711
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r1_axis1_20261212_014755_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "54637abfaba0d89766f379811ae4345eef3e21011b84561adfe65a7ff6fe2996",
+   "bytes": 6647
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r2_axis1_20261212_015449_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "8692ba045da642e7ec94adc9037070c180a148c9392c56fabccb7035cc2f5335",
+   "bytes": 16890
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r2_axis1_20261212_015449_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "331b8397e603815998b52bd51e4f1bf97e6ac0e4bbb6bb2467a6b7bbd305435f",
+   "bytes": 6649
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r3_axis1_20261212_015532_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "a12a3ef7a4e37c781323b9324b963cb5b557aaa64390344ee7f2ad0e1c989907",
+   "bytes": 16764
+  },
+  "c4r_incoming/S2/c4r_R_R_step110_S2_r3_axis1_20261212_015532_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "11b5c5bbba62872d284b2e7728630beaea8c11a07bee7eea4e65afd966a02247",
+   "bytes": 6649
+  },
+  "gate1_incoming/gate1a_axis1_20261211_110909_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "de257874be2456a4d040888a9128ebef69d2abfa80d68654345f9919fcab3490",
+   "bytes": 34384
+  },
+  "gate1_incoming/gate1a_axis1_20261211_110909_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "e13e5bc6aa5a1d73bc46709bc5e975228acbc984f58442777a912f6a1ecf100f",
+   "bytes": 439
+  },
+  "gate1_incoming/gate1a_axis1_20261211_110909_REAL_HARDWARE_UNREVIEWED_gate1_report.json": {
+   "sha256": "c4928439fa3901b01da136b8c768c716436d6cde3532d116ee3e12939858f1d1",
+   "bytes": 1047
+  },
+  "gate1_incoming/gate1a_axis1_20261211_111821_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "56bcf0914098fc42e563b64917a8223721a01dbd90d7ef2c7f79b78bf078b6b4",
+   "bytes": 34187
+  },
+  "gate1_incoming/gate1a_axis1_20261211_111821_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "6d3e4b1597f1e435948fc225cb879f99d1a2bf98e48a0ca333974a411d465814",
+   "bytes": 439
+  },
+  "gate1_incoming/gate1a_axis1_20261211_111821_REAL_HARDWARE_UNREVIEWED_gate1_report.json": {
+   "sha256": "afa887390e402f8f2834a0c6e0c4e86083b35779a8a1f7a17bbcc9be9fafb542",
+   "bytes": 1047
+  },
+  "gate1_incoming/gate1a_jointfind_axis1_20261211_110048_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "aebeff2426b2433dcf843618ea23ebe98d5fe7be0910039a8f95770016c7f265",
+   "bytes": 101654
+  },
+  "gate1_incoming/gate1a_jointfind_axis1_20261211_110048_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "15c61e946c878105e8ed9b21e290953900c0a291752f1af25f6ff9ab5fadcf6d",
+   "bytes": 1134
+  },
+  "gate1_incoming/gate1a_jointfind_axis2_20261212_020633_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "a6331106b1a030d24ff6b1596f75506970953fae079cc3a5de5782f89482096a",
+   "bytes": 152964
+  },
+  "gate1_incoming/gate1a_jointfind_axis2_20261212_020633_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "b195aa3f0c90797190023efecd93cf0b4ff341bb5493a986adad857aa6fb2c18",
+   "bytes": 831
+  },
+  "gate1_incoming/gate1a_multiscan_20261212_020948_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "e159b72f40867dda6dcd7970d4109f182b139ede4e7658d548b289c1dbbfd85a",
+   "bytes": 2681157
+  },
+  "gate1_incoming/gate1a_multiscan_20261212_020948_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2d8ca82c8fd1b6f009bd832cc47c2cb73e390334770adddd513435471c37def7",
+   "bytes": 2840
+  },
+  "gate1_incoming/gate1a_multiscan_20261212_023036_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "d4f85e765021a712ffd4e065d4b15c2b4a4a8f0610b3c49f2e441f93525626a5",
+   "bytes": 3216073
+  },
+  "gate1_incoming/gate1a_multiscan_20261212_023036_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fadbe72915f11536ec5d7a36b834729c0063527f8b1cf229595efbcfde224797",
+   "bytes": 6487
+  },
+  "gate2_incoming/c1_rerecord/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_144347_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "006aab2714f74fd003e8e9c793121394f5e1508a102c610d1cbc48c5840ad2ac",
+   "bytes": 8512
+  },
+  "gate2_incoming/c1_rerecord/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_144347_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "44392aa43ba122a4b2b4aae8ed74abe4f6e40f6616ff9bb2bfbaf405d5cc8e7d",
+   "bytes": 3162
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_154509_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "2ba3b69a8ef1fa85fa69ad8bebcb5b6c6ed35d81d51f9139337b77dca4d7f826",
+   "bytes": 8444
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_154509_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "bad0aa4444aa7555c2222e8dfc0feebb717abc7fb80e91017bb4eb1ac768e7cf",
+   "bytes": 3167
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_154422_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "17e9eb8ec7d563f0d34f66f62a552e90392a5f104774961b6ecde90c20986e1f",
+   "bytes": 8631
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_154422_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "0c05ef4a6f0218b1f2e6aa695f8335e05cf8f4416d545878266704a6f2bffbc9",
+   "bytes": 3167
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_154449_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "119adc2383e906025254e743329e8d223bc5c86a5eefb59c348bd4a8b0ff9e13",
+   "bytes": 8473
+  },
+  "gate2_incoming/c3/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_154449_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "a27e0e89bb8c62b165a17efeddbae8382c4f50a0ad3135fe1501398d24c7b77a",
+   "bytes": 3162
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_154544_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "e7af0720c541ec008dcb356d7b0ef28dd01947a78540fc9dac19442e8ad4822e",
+   "bytes": 8852
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_154544_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "0c0df0335cbc7dd314118284f36f1a08c8b4a4436c1efb82e4045c5f723c2669",
+   "bytes": 10047
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_154440_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "bf3c17b8cd1b7949a9a0e91e58a15e4d610c918ed8a10974c84818d0a50a2ce9",
+   "bytes": 8866
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_154440_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "03533a6ae0f88dfe984d2033424449b50a905465f7cd5b0f8f6761a40641e6f4",
+   "bytes": 10047
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_154458_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "19ed50bab41351df2818a67e6a03587b0afa872c033223c1ff7565a7ff1a3949",
+   "bytes": 8899
+  },
+  "gate2_incoming/c3/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_154458_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f02e342edbeb7f7700956694421a8d08df28b0b7502260dd8f262bd2e75f8d80",
+   "bytes": 10042
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp110_dir-1_axis1_20261211_154535_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "8f860942b0c85cf44e59eca62d5d42dcdcf4b2fb889d8cc767ed523006e2d7ca",
+   "bytes": 8553
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp110_dir-1_axis1_20261211_154535_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "bfc54d3c4f2272335a13ab5e76f61732622b8aa52df8537f921893f123f9a0c9",
+   "bytes": 3164
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp160_dir-1_axis1_20261211_154431_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "c17016506dd96295b693f64ac62914233c808b3d8a6a57f8c105128e38ce105a",
+   "bytes": 8595
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp160_dir-1_axis1_20261211_154431_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "80889d3ce0d5ea5b5c4fa2e500b492ec0c5efdf48fffafe150e88a0945860683",
+   "bytes": 3164
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp60_dir-1_axis1_20261211_154526_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "2776bb8693a16db47e06c0bee0589b174980168f062454a3bec5a0aafbc1989e",
+   "bytes": 8645
+  },
+  "gate2_incoming/c3/gate2_G2-3_step_amp60_dir-1_axis1_20261211_154526_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "9ce3a5459e2537e839d1005b03dddfa7dec25f967070c729670ff1d9e2c4a65b",
+   "bytes": 3159
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_154413_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "25c7853b1646770b20e8bd2ab6d9a1eb6647aab28c678b5bea4efad9659a81e8",
+   "bytes": 8808
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_154413_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "9fc93e0a4aa9f61fee1395406200236897148f715964e9bb9817c0a25aaa1bc5",
+   "bytes": 10109
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_154517_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "6dc2c2ed6a6bb266d21b686f27eeb128647a2ec3db608e593599908f235c8b6b",
+   "bytes": 8821
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_154517_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fe27f6ad3ab54bdd504e44ffa1fb258228f28724026b006e7685dcbad502bef1",
+   "bytes": 10109
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_154405_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "2041216834223ce75baa88e77b00fccc08b6524a6f0c6b332496b57b0c95aa2f",
+   "bytes": 8711
+  },
+  "gate2_incoming/c3/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_154405_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f4f30566950be25f634c2db2bed519cf2fc50299a1b17f3c234bf5f2ad2fa57b",
+   "bytes": 10104
+  },
+  "gate2_incoming/gate2_G2-1_hold_5s_axis1_20261211_120340_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "9ede4680640767f405bb6a927a5a670bef790ce0b1d410e1d78ce25682ab2fff",
+   "bytes": 9702
+  },
+  "gate2_incoming/gate2_G2-1_hold_5s_axis1_20261211_120340_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f351e5c596e342df6b167d30171ae99832faff16e16e08d98f216cb137175187",
+   "bytes": 2916
+  },
+  "gate2_incoming/gate2_G2-2_step30x3_dir-1_axis1_20261211_120600_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "aee3037f0710b4b848320e96ac2ffdc44bf68c383a2caa686b10ddb2bb5cd961",
+   "bytes": 26260
+  },
+  "gate2_incoming/gate2_G2-2_step30x3_dir-1_axis1_20261211_120600_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fd270b5b5afe975cf19ceb1aaa17a6e60a7ce4bfa1df5056396202e4b1562896",
+   "bytes": 3602
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_135702_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "c776f582ef702cc5b9bbdc0b118f9c608a06359f42938c1b701015de8dcc8e08",
+   "bytes": 8523
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_135702_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "af38906b627a40c67c71c2bdbc6c7c1c1877f205b94e2fbc51c8931a9abaf62f",
+   "bytes": 3167
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_142901_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "3c020f6ad7986ddca0ce1239e15e1ce41d87178e6ff7a4091cee7e4cdb93c985",
+   "bytes": 8548
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp110_dir-1_axis1_20261211_142901_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "4086c1193e75648000a4007fc2915faeef90e88eb997f112699a6f7f99487a25",
+   "bytes": 3167
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_135744_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "a237d889c53514f47cef39bc04bda72ac4923927d1c494608006519fcbcac561",
+   "bytes": 8547
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_135744_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "fb62b90eea83099e19f4b770644182d62204f7c1889bf83b6cd362e2f908c747",
+   "bytes": 3167
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_142909_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "4ec08a359606313d65bc54a074be81b5072769be3a1cb34fcbc226c69ce03293",
+   "bytes": 8566
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp160_dir-1_axis1_20261211_142909_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "4ff8ec5171013100a23191be79eee388084648e0537467eb92af907d9d5d8b9e",
+   "bytes": 3167
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_135203_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "a173bf05b123ccc1cae639c2309aa3634108644e4d1f47f33a6a04184b5820bc",
+   "bytes": 8465
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_135203_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "ef583278fa5903bcd22e59e6d091bacf35293c1e05f876e9a366e2773b3b836a",
+   "bytes": 3162
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_142940_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "47b1097bbe8a6dad105dc641687014b65bc2ac9978d8a21b8c26c91e16eb82e4",
+   "bytes": 8557
+  },
+  "gate2_incoming/gate2_G2-3_pulse_amp60_dir-1_axis1_20261211_142940_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "38991c62aa07441a234d0f5d8aba3cab2f1d77bc7dbdd9dcb0b1717ec5c2caa8",
+   "bytes": 3162
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_135642_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "3b0d599f5fef37070c1a3960b858725eef421f5a4b138f4de1ac1393677b4e3f",
+   "bytes": 8863
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_135642_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "87b534bf1b3bf421617736dcf3a8d70775d317ba38e600bd34785bf8cee89205",
+   "bytes": 10047
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_142947_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "135945005e3b42291b44b04a041765094d3393a5c6f61706bd2a9c4146e6e326",
+   "bytes": 8844
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_142947_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "8917fa002277e0c9014406fb33511c81caa969b3368d7713889f7840aeb5735c",
+   "bytes": 9714
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_144135_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5fbbdfd25e63d6196ca53a1b5ad8719c4fcceda9c9226c8216e382dfa15a50ca",
+   "bytes": 8930
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp110_dir-1_axis1_20261211_144135_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "15e85cbc0346f117ed52fc6870ad7b1b85ceb7d5253183075aab1c754efad733",
+   "bytes": 10047
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_135723_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "710c84db25f9579b68d8eca772f6ca3f56bb7f6ef584bf54ee6dec97931d9246",
+   "bytes": 8894
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_135723_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2547caf6e4f542c35906f2543ac2d1af1fe79d3f4402585e5475527d8480d4c5",
+   "bytes": 10047
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_142917_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "e532cfa8de0a16112054e55c00acc5c7f6fac3c784e2037930a7f2fa3b8fce99",
+   "bytes": 8864
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp160_dir-1_axis1_20261211_142917_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "1ffa4a29afb75e63f165b09cf5d32de967a43e7f3bca85383e9896633c0c022e",
+   "bytes": 10047
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_135139_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "039ee9bf2f4dcb30383ddbdba3f4d3c8509d75880d8128978a19c9f8e3508e2c",
+   "bytes": 8896
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_135139_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "a46dab938fa67ba5303f756f7569377312a47133d407fdf1bfcbedb7d5d7ebf1",
+   "bytes": 10042
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_142955_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5da34eb09dcef69e47dcf89c7440a96da0649fbefa2a1fa2a8a2b383f435c222",
+   "bytes": 8906
+  },
+  "gate2_incoming/gate2_G2-3_sine_amp60_dir-1_axis1_20261211_142955_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "475eb33c634c9843ede5d1199f99bbfc030c9214e5461cf78649f7193ca1b24d",
+   "bytes": 9931
+  },
+  "gate2_incoming/gate2_G2-3_step_amp110_dir-1_axis1_20261211_135631_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "64819155c68895164474b83093386314716b22ea6e99cc851f0d871ca0d5ebd4",
+   "bytes": 8566
+  },
+  "gate2_incoming/gate2_G2-3_step_amp110_dir-1_axis1_20261211_135631_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "86444c0a9b3cbffacb30812a729514dbf76f85b1b8168ec76a96dad7b860072d",
+   "bytes": 3164
+  },
+  "gate2_incoming/gate2_G2-3_step_amp110_dir-1_axis1_20261211_143026_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "397b7b7081d7b2d98d2b3611dad8f5ffb05c2ebffd673ace5058b03180e3f63a",
+   "bytes": 8567
+  },
+  "gate2_incoming/gate2_G2-3_step_amp110_dir-1_axis1_20261211_143026_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2e2c245774838c4034a95cda0a74d15b5f9c57f22440972cc002d38402ead3d5",
+   "bytes": 3164
+  },
+  "gate2_incoming/gate2_G2-3_step_amp160_dir-1_axis1_20261211_135713_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "18c92618fcc70795e71e695fd7ec2528587f7601989181cfc3dfa78044a75108",
+   "bytes": 8558
+  },
+  "gate2_incoming/gate2_G2-3_step_amp160_dir-1_axis1_20261211_135713_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2a05d1379a8f3948523b40c6adda0d02e6b8b0211e2daded7a2334c2eb63fb8f",
+   "bytes": 3164
+  },
+  "gate2_incoming/gate2_G2-3_step_amp160_dir-1_axis1_20261211_143019_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "3427613c5973d5e765db69b2cfd917d258c11fead374bca083fe386624f7ac6d",
+   "bytes": 8507
+  },
+  "gate2_incoming/gate2_G2-3_step_amp160_dir-1_axis1_20261211_143019_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "cd9f2d0f5c8cb348f5896d0484d013bd455af37b13879c7054310a2ca9e855a0",
+   "bytes": 3164
+  },
+  "gate2_incoming/gate2_G2-3_step_amp60_dir-1_axis1_20261211_135127_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "f32e3c0d57f53d83790a4441f0205d58ddcb9fad5bf7cf5d8e7ef253b60bf477",
+   "bytes": 8549
+  },
+  "gate2_incoming/gate2_G2-3_step_amp60_dir-1_axis1_20261211_135127_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "2be5d1681038ee33fefe8cd1671324cabae4be65d8fa057243c878ffff1618ea",
+   "bytes": 3159
+  },
+  "gate2_incoming/gate2_G2-3_step_amp60_dir-1_axis1_20261211_142932_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "b90a1747a0fc9d086b8cc12be4090c0ba283288f5e0b207a18467e33298f1d2b",
+   "bytes": 8610
+  },
+  "gate2_incoming/gate2_G2-3_step_amp60_dir-1_axis1_20261211_142932_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "833a3d0f4e1e7aaf4010be381dc2201edc98ff33be6150fe386bd06170ec8a6f",
+   "bytes": 3159
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_135652_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "0080c1872784fc015f960bec46bc7330c34bc1a4ead5533e75565d466e4f12d6",
+   "bytes": 8843
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_135652_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "31a4abbda804a29d1610b8d063d99fd04fbd040a028dd00d852e844346bc5db8",
+   "bytes": 10109
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_143003_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "92bcfd962c925c4632f639124fef4d5d0e53510d870ce50d953b7b1b16d00ece",
+   "bytes": 8981
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp110_dir-1_axis1_20261211_143003_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "e29941fed8268a0c1b210a876541e3cb83de23124f35ce41f2147cb28aa6c60e",
+   "bytes": 10109
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_135733_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "5f4a0a861a2c59f3ea0c3ff32a22e0c562a98cd9e92bce4a20ea408398510fe0",
+   "bytes": 8883
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_135733_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f078062664e8af2238eef70a145177c4d0a3f5cd6bfddd7aab5cf4ea53eb815f",
+   "bytes": 10109
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_142924_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "3ed343950f039b1ab678ca24080aa53baab3d2981dfe28cf01274db9f65a392d",
+   "bytes": 8903
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp160_dir-1_axis1_20261211_142924_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f5d5436c754f3f87f719c8f708552f66b70be657687d63321cd546ecc2c979ec",
+   "bytes": 10109
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_135151_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "b886c9cc12bb08069e0d79a0570daeca50cd7e91a58e0e45de3d58976649b13c",
+   "bytes": 8723
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_135151_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f1cdeff2c172295b039dcd9159d84b7699a26059ffd75f2bea0a02535281d50a",
+   "bytes": 10104
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_143011_REAL_HARDWARE_UNREVIEWED.csv": {
+   "sha256": "7f008739a638c8cac882cdcf363e7c57c18a8bf43483835bc92057999000ad5d",
+   "bytes": 8934
+  },
+  "gate2_incoming/gate2_G2-3_triangle_amp60_dir-1_axis1_20261211_143011_REAL_HARDWARE_UNREVIEWED.summary.json": {
+   "sha256": "f3eb681b7b85f41ee5ff97b66d79ba87e78f36ef48a99926fe8c00fe295e1b11",
+   "bytes": 10104
+  },
+  "latency_bench/latency_20261212_020606_REAL_HARDWARE_READONLY.json": {
+   "sha256": "41f4b2ce09bc66ca04aeaf290b0145a9778dafaacaf1bddf1229e2e6e5e2158e",
+   "bytes": 2337
+  },
+  "maxe1_axis1_20261119_001030.csv": {
+   "sha256": "5d76ca059fca476b20d1b41a8c6cb4cbd2e6998e8f62899b18c97ae51acf9540",
+   "bytes": 8744
+  }
+ }
+}

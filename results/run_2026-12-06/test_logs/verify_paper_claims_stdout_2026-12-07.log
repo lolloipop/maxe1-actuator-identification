@@ -1,0 +1,105 @@
+﻿PASS [1 REAL_STATIC] file sha256 prefix: recomputed='5d76ca05' expected='5d76ca05'
+PASS [1 REAL_STATIC] rows: recomputed=150 expected=150
+PASS [1 REAL_STATIC] status ok rows: recomputed=150 expected=150
+PASS [1 REAL_STATIC] duration s: recomputed=14.907 expected=14.907
+PASS [1 REAL_STATIC] mean interval ms: recomputed=100.05 expected=100.05
+PASS [1 REAL_STATIC] min/max interval ms: recomputed=[78, 125] expected=[78, 125]
+PASS [1 REAL_STATIC] goal==present==1503 every row: recomputed=True expected=True
+PASS [1 REAL_STATIC] velocity/pwm/load all zero: recomputed=True expected=True
+PASS [1 REAL_STATIC] voltage raw 112: recomputed=True expected=True
+PASS [4 M0/M1/M2] open-loop RMSE n=9 M0: recomputed=4.767 expected=4.767
+PASS [4 M0/M1/M2] open-loop RMSE n=9 M1: recomputed=0.747 expected=0.747
+PASS [4 M0/M1/M2] open-loop RMSE n=9 M2_v2fit: recomputed=0.63 expected=0.63
+PASS [4 M0/M1/M2] open-loop RMSE n=9 M2_v3fit: recomputed=0.0661 expected=0.0661
+PASS [4 M0/M1/M2] open-loop RMSE n=9 M2_trueparams: recomputed=0.0655 expected=0.0655
+PASS [4 M0/M1/M2] open-loop RMSE n=3 M1: recomputed=0.781 expected=0.781
+PASS [4 M0/M1/M2] open-loop RMSE n=3 M2_v2fit: recomputed=0.734 expected=0.734
+PASS [4 M0/M1/M2] open-loop RMSE n=3 M2_v3fit: recomputed=0.392 expected=0.392
+PASS [4 M0/M1/M2] open-loop RMSE n=1 M1: recomputed=0.895 expected=0.895
+PASS [4 M0/M1/M2] open-loop RMSE n=1 M2_v2fit: recomputed=0.895 expected=0.895
+PASS [4 M0/M1/M2] open-loop RMSE n=1 M2_v3fit: recomputed=0.516 expected=0.516
+PASS [4 M0/M1/M2] test trials per cell: recomputed=24 expected=24
+PASS [2 E1] v2 fit: delay/deadzone/rate identical in all 6 seeds: recomputed=[(1.0, 0.0132, 2710.7243)] expected=[(1.0, 0.0132, 2710.7243)]
+PASS [2 E1] v2 fit: tau range over 6 seeds: recomputed=[0.3406, 0.3413] expected=[0.3406, 0.3413]
+PASS [2 E1] training MSE (tick^2) v2 fit, seed 0 (saved 4-dp theta): recomputed=54.2 expected=54.2
+PASS [2 E1] training MSE (tick^2) true params, seed 0: recomputed=0.52 expected=0.52
+PASS [4 M0/M1/M2] M2_v3fit sd n=9: recomputed=0.01 expected=0.01
+PASS [4 M0/M1/M2] M2_v3fit sd n=3: recomputed=0.42 expected=0.42
+PASS [4 M0/M1/M2] M2_v3fit sd n=1: recomputed=0.6 expected=0.6
+PASS [4 M0/M1/M2] one-step RMSE n=9 M1: recomputed=0.2658 expected=0.2658
+PASS [4 M0/M1/M2] one-step RMSE n=9 M2_v2fit: recomputed=0.216 expected=0.216
+PASS [4 M0/M1/M2] one-step RMSE n=9 M2_v3fit: recomputed=0.0806 expected=0.0806
+PASS [4 M0/M1/M2] one-step RMSE n=9 M2_trueparams: recomputed=0.0804 expected=0.0804
+PASS [3 v2 reproduction] files reproduced within 1e-8: recomputed=10 expected=10
+PASS [2/3 v2 nominal] fixed budget 0: recomputed=0.744 expected=0.744
+PASS [2/3 v2 nominal] fixed budget 8: recomputed=0.7491 expected=0.7491
+PASS [2/3 v2 nominal] proposed budget 8: recomputed=0.7513 expected=0.7513
+PASS [2/3 v2 nominal] random budget 8: recomputed=0.7614 expected=0.7614
+PASS [2 E2] Spearman(U,I) tables: recomputed=320 expected=320
+PASS [2 E2] Spearman(U,I) median: recomputed=1.0 expected=1.0
+PASS [2 E2] distinct proposed sequences over 20 nominal seeds: recomputed=[20, 1] expected=[20, 1]
+PASS [5.1 design] evaluation seeds: recomputed=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29] expected=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]
+PASS [5.1 design] provenance: recomputed=['OFFLINE_SYNTHETIC'] expected=['OFFLINE_SYNTHETIC']
+PASS [5.2 AULC] A_scarce fixed: recomputed=0.146 expected=0.146
+PASS [5.2 AULC] A_scarce random: recomputed=0.129 expected=0.129
+PASS [5.2 AULC] A_scarce uniform: recomputed=0.139 expected=0.139
+PASS [5.2 AULC] A_scarce uncertainty: recomputed=0.0735 expected=0.0735
+PASS [5.2 AULC] A_scarce eig: recomputed=0.0705 expected=0.0705
+PASS [5.2 AULC] A_scarce v2_heuristic: recomputed=0.086 expected=0.086
+PASS [5.2 AULC] B_v2D0 fixed: recomputed=0.127 expected=0.127
+PASS [5.2 AULC] B_v2D0 random: recomputed=0.128 expected=0.128
+PASS [5.2 AULC] B_v2D0 uniform: recomputed=0.122 expected=0.122
+PASS [5.2 AULC] B_v2D0 uncertainty: recomputed=0.0764 expected=0.0764
+PASS [5.2 AULC] B_v2D0 eig: recomputed=0.0704 expected=0.0704
+PASS [5.2 AULC] B_v2D0 v2_heuristic: recomputed=0.089 expected=0.089
+PASS [5.2 AULC] C_adapt fixed: recomputed=0.092 expected=0.092
+PASS [5.2 AULC] C_adapt random: recomputed=0.103 expected=0.103
+PASS [5.2 AULC] C_adapt uniform: recomputed=0.089 expected=0.089
+PASS [5.2 AULC] C_adapt uncertainty: recomputed=0.0693 expected=0.0693
+PASS [5.2 AULC] C_adapt eig: recomputed=0.0679 expected=0.0679
+PASS [5.2 AULC] C_adapt v2_heuristic: recomputed=0.071 expected=0.071
+PASS [5.3 primary] eig-fixed mean diff: recomputed=-0.075 expected=-0.075
+PASS [5.3 primary] eig-fixed seeds better/tied: recomputed=[30, 0] expected=[30, 0]
+PASS [5.3 primary] eig-fixed Holm p < 1e-08: recomputed=True expected=True
+PASS [5.3 primary] eig-random mean diff: recomputed=-0.059 expected=-0.059
+PASS [5.3 primary] eig-random seeds better/tied: recomputed=[26, 0] expected=[26, 0]
+PASS [5.3 primary] eig-random Holm p < 1e-05: recomputed=True expected=True
+PASS [5.3 primary] eig-uniform mean diff: recomputed=-0.069 expected=-0.069
+PASS [5.3 primary] eig-uniform seeds better/tied: recomputed=[30, 0] expected=[30, 0]
+PASS [5.3 primary] eig-uniform Holm p < 1e-08: recomputed=True expected=True
+PASS [5.3 primary] eig-uncertainty mean diff: recomputed=-0.003 expected=-0.003
+PASS [5.3 primary] eig-uncertainty seeds better/tied: recomputed=[11, 14] expected=[11, 14]
+PASS [5.3 primary] eig-uncertainty Holm p: recomputed=0.058 expected=0.058
+PASS [5.3 primary] verdict vs uncertainty = no evidence (Holm p >= .05): recomputed=True expected=True
+PASS [5.3 secondary] B_v2D0 eig-uncertainty mean diff: recomputed=-0.006 expected=-0.006
+PASS [5.3 secondary] B_v2D0 eig-uncertainty Holm p (1 sig. fig.): recomputed=0.0002 expected=0.0002
+PASS [5.3 secondary] B_v2D0 eig better than fixed/random/uniform (Holm p<.05, mean<0): recomputed=True expected=True
+PASS [5.3 secondary] C_adapt eig-uncertainty mean diff: recomputed=-0.0014 expected=-0.0014
+PASS [5.3 secondary] C_adapt eig-uncertainty Holm p (1 sig. fig.): recomputed=7e-05 expected=7e-05
+PASS [5.3 secondary] C_adapt eig better than fixed/random/uniform (Holm p<.05, mean<0): recomputed=True expected=True
+PASS [5.3 secondary] A b2 eig vs uncertainty tied in all seeds: recomputed=30 expected=30
+PASS [5.3 secondary] A b2 eig-uniform mean diff: recomputed=-0.0005 expected=-0.0005
+PASS [5.3 secondary] A b8 no Holm p<.05 vs any baseline: recomputed=True expected=True
+PASS [5.4 interpretation] A budget1 mean RMSE eig: recomputed=0.108 expected=0.108
+PASS [5.4 interpretation] A budget1 mean RMSE uncertainty: recomputed=0.132 expected=0.132
+PASS [5.4 interpretation] A budget1 mean RMSE random: recomputed=0.303 expected=0.303
+PASS [5.4 interpretation] A budget1 mean RMSE fixed: recomputed=0.655 expected=0.655
+PASS [5.4 interpretation] A budget1 mean RMSE uniform: recomputed=0.655 expected=0.655
+PASS [5.4 interpretation] A budget>=3: every non-random method mean in [0.0650, 0.0660]: recomputed=True expected=True
+PASS [5.4 interpretation] A random mean RMSE b4 / b8: recomputed=[0.0985, 0.07] expected=[0.0985, 0.07]
+PASS [5.4 interpretation] A abs log-rate error eig b0: recomputed=0.669 expected=0.669
+PASS [5.4 interpretation] A abs log-rate error eig b1: recomputed=0.292 expected=0.292
+PASS [5.4 interpretation] A abs log-rate error eig b2: recomputed=0.008 expected=0.008
+PASS [5.4 interpretation] A abs log-rate error fixed b1: recomputed=0.67 expected=0.67
+PASS [5.4 interpretation] A eig first pick counts: recomputed={'sine_160': 20, 'step_160': 10} expected={'sine_160': 20, 'step_160': 10}
+PASS [5.4 interpretation] fixed/uniform first pick is step_60: recomputed=['step_60'] expected=['step_60']
+PASS [6 fairness] budget-0 RMSE identical across methods (every regime/seed): recomputed=True expected=True
+PASS [6 fairness] budget-0 theta string identical across methods: recomputed=True expected=True
+PASS [6 fairness] same n_train_trials per regime/budget: recomputed=True expected=True
+PASS [6 fairness] C: one pre-change model hash per seed: recomputed=True expected=True
+PASS [6 fairness] every run used 8 distinct candidates: recomputed=True expected=True
+PASS [6 fairness] saved fairness report: no failing check: recomputed=True expected=True
+PASS [5.1 prereg] PREREGISTRATION_v3.md sha256 matches frozen hash: recomputed='5eeddcacf98f4edef918e040581c0053f1c9603b83b2570e591b707fce848ba0' expected='5eeddcacf98f4edef918e040581c0053f1c9603b83b2570e591b707fce848ba0'
+PASS [5.1 prereg] benchmark_v3.py unchanged since freeze: recomputed='4c3899d3fbcfb9f0cc0e07949ed7b449ed040e6117df5409e10e3b7bfa3e3b49' expected='4c3899d3fbcfb9f0cc0e07949ed7b449ed040e6117df5409e10e3b7bfa3e3b49'
+
+103/103 claims verified

@@ -1,0 +1,25 @@
+family             condition  mean_diff   ci95_lo   ci95_hi  rel_diff_pct  wins_target_lower  ties  losses  p_perm_raw  p_holm                     verdict                         practical
+    F1            S0_nominal   0.015872  0.015872  0.015873     25.877200                  0     0       2         0.5     1.0 no evidence of a difference              practically relevant
+    F1      S1_rate_inactive   0.022217  0.021768  0.022666     36.414952                  0     0       2         0.5     1.0 no evidence of a difference              practically relevant
+    F1           S2_rate_low  -0.093248 -0.095904 -0.090591    -60.310762                  2     0       0         0.5     1.0 no evidence of a difference              practically relevant
+    F1           S3_slow_tau  -0.000389 -0.000698 -0.000079     -0.627458                  2     0       0         0.5     1.0 no evidence of a difference            practically equivalent
+    F1         S4_long_delay   0.009772  0.003378  0.016165     15.725432                  0     0       2         0.5     1.0 no evidence of a difference              practically relevant
+    F1     S5_large_deadzone  -0.000431 -0.000560 -0.000303     -0.694586                  2     0       0         0.5     1.0 no evidence of a difference            practically equivalent
+    F1         N1_high_noise   0.005652 -0.000515  0.011819      3.201749                  1     0       1         1.0     1.0 no evidence of a difference inconclusive about practical size
+    F1 X1_quantized_lownoise   0.002254 -0.000326  0.004834      6.466274                  1     0       1         1.0     1.0 no evidence of a difference              practically relevant
+    F1           X2_backlash   0.054133  0.000778  0.107488     34.807988                  0     0       2         0.5     1.0 no evidence of a difference              practically relevant
+    F1       X3_second_order  -0.102720 -0.103817 -0.101624    -15.789400                  2     0       0         0.5     1.0 no evidence of a difference              practically relevant
+    F1    X4_asymmetric_load   0.045466 -0.005599  0.096530      9.385854                  1     0       1         1.0     1.0 no evidence of a difference              practically relevant
+    F1        X5_accel_limit  -0.054457 -0.058913 -0.050001    -11.090911                  2     0       0         0.5     1.0 no evidence of a difference              practically relevant
+    F2            S0_nominal   0.000013  0.000000  0.000026      0.017033                  0     1       1         1.0     1.0 no evidence of a difference            practically equivalent
+    F2      S1_rate_inactive  -0.001097 -0.001655 -0.000540     -1.301293                  2     0       0         0.5     1.0 no evidence of a difference            practically equivalent
+    F2           S2_rate_low  -0.000002 -0.000016  0.000011     -0.003742                  1     0       1         1.0     1.0 no evidence of a difference            practically equivalent
+    F2           S3_slow_tau   0.000058  0.000000  0.000116      0.094674                  0     1       1         1.0     1.0 no evidence of a difference            practically equivalent
+    F2         S4_long_delay   0.000029 -0.000012  0.000070      0.040145                  1     0       1         1.0     1.0 no evidence of a difference            practically equivalent
+    F2     S5_large_deadzone  -0.011212 -0.011341 -0.011083    -15.379836                  2     0       0         0.5     1.0 no evidence of a difference              practically relevant
+    F2         N1_high_noise  -0.004904 -0.010049  0.000241     -2.621313                  1     0       1         1.0     1.0 no evidence of a difference inconclusive about practical size
+    F2 X1_quantized_lownoise  -0.008691 -0.017442  0.000060    -18.974040                  1     0       1         1.0     1.0 no evidence of a difference              practically relevant
+    F2           X2_backlash  -0.000799 -0.001599  0.000000     -0.379858                  1     1       0         1.0     1.0 no evidence of a difference            practically equivalent
+    F2       X3_second_order   0.048645  0.046212  0.051079      9.744678                  0     0       2         0.5     1.0 no evidence of a difference              practically relevant
+    F2    X4_asymmetric_load   0.050509  0.000000  0.101017     10.536572                  0     1       1         1.0     1.0 no evidence of a difference              practically relevant
+    F2        X5_accel_limit  -0.000063 -0.000126  0.000000     -0.014436                  1     1       0         1.0     1.0 no evidence of a difference            practically equivalent

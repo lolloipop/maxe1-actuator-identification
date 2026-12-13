@@ -1,0 +1,1715 @@
+{
+  "config": {
+    "axis_id": 1,
+    "band_lo": 1150,
+    "band_hi": 1800,
+    "goal_pwm": 265,
+    "profile_velocity": 30,
+    "profile_accel": 0,
+    "interval_s": 0.05,
+    "abort_margin_ticks": 20,
+    "tracking_error_ticks": 150,
+    "tracking_error_s": 0.5,
+    "max_consecutive_comm_failures": 3,
+    "temp_abort_c": 55,
+    "temp_preflight_max_c": 45,
+    "servo_volt_abort_0p1v": 108,
+    "controller_volt_min_0p1v": 110,
+    "goal_present_max_diff": 2,
+    "other_ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "plan": {
+    "stage": "C4",
+    "name": "multisine",
+    "duration_s": 15.3,
+    "max_abs_offset": 99.0
+  },
+  "preflight": {
+    "pass": true,
+    "checks": {
+      "controller_in_manage_mode": true,
+      "controller_voltage_ok": true,
+      "position_control_mode": true,
+      "drive_mode_no_torque_on_by_goal": true,
+      "no_hardware_error": true,
+      "torque_off_at_start": true,
+      "block_read_ok": true,
+      "others_torque_off": true,
+      "plan_amplitude_within_cap": true,
+      "plan_duration_within_cap": true,
+      "goal_equals_present": true,
+      "start_leaves_room_for_plan": true,
+      "temperature_ok": true
+    },
+    "failed": []
+  },
+  "preflight_values": {
+    "controller_mode": 2,
+    "controller_voltage_0p1v": 116,
+    "operating_mode": 3,
+    "drive_mode": 0,
+    "hardware_error": 0,
+    "torque_enable": 0,
+    "others_torque": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "plan_max_abs_offset": 99.0,
+    "required_start_window": [
+      1249.0,
+      1701.0
+    ]
+  },
+  "writes_attempted": true,
+  "start_position": 1501,
+  "stop_reason": "plan_completed",
+  "samples": 307,
+  "ok_samples": 307,
+  "torque_off": {
+    "attempts": 1,
+    "confirmed_off": true
+  },
+  "writes": [
+    {
+      "id": 1,
+      "addr": 100,
+      "value": 265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 112,
+      "value": 30,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 108,
+      "value": 0,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 1,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1501,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1499,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1491,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1488,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1486,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1483,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1481,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1478,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1472,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1468,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1463,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1460,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1457,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1455,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1452,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1450,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1454,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1459,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1481,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1486,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1490,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1498,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1499,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1501,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1503,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1507,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1508,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1509,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1507,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1506,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1501,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1497,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1491,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1489,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1490,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1498,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1504,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1513,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1527,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1538,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1550,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1561,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1572,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1585,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1592,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1597,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1600,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1596,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1590,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1582,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1572,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1562,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1547,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1535,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1525,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1515,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1507,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1496,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1497,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1502,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1506,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1510,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1515,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1518,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1521,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1522,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1520,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1518,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1513,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1505,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1498,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1490,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1483,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1468,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1463,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1461,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1460,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1462,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1468,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1474,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1483,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1492,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1502,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1516,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1526,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1535,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1542,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1547,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1550,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1547,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1541,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1531,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1522,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1511,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1489,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1478,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1466,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1459,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1453,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1449,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1447,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1448,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1450,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1453,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1457,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1461,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1467,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1472,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1471,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1467,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1463,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1457,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1450,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1442,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1435,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1426,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1421,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1417,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1415,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1416,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1419,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1426,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1435,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1449,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1461,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1474,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1487,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1501,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1513,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1527,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1535,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1542,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1546,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1547,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1546,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1542,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1537,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1530,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1523,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1516,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1509,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1503,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1497,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1494,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1494,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1497,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1501,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1508,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1512,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1520,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1525,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1529,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1532,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1534,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1533,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1530,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1525,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1517,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1511,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1503,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1485,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1472,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1469,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1468,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1475,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1484,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1493,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1504,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1516,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1528,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1544,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1556,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1565,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1574,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1580,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1584,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1583,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1579,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1573,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1564,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1556,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1548,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1541,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1534,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1527,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1523,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1521,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1520,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1521,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1523,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1527,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1531,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1534,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1537,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1536,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1532,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1528,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1520,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1514,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1508,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1503,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1499,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1498,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 0,
+      "ok": true,
+      "err": null
+    }
+  ],
+  "writes_count": 230,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "csv": "c4r_C4_multisine_S2_r1_axis1_20261212_015929_REAL_HARDWARE_UNREVIEWED.csv",
+  "approve_phrase": "C4R-MULTISINE-S2-R1-ID1",
+  "session": "S2",
+  "repeat": 1,
+  "start_probe": 1501,
+  "command_role": "C4",
+  "command_description": "sum of 0.15/0.4/0.85 Hz sines, Schroeder phases, peak 100, 0.5 s tapers",
+  "time": "2026-12-12T01:59:45"
+}

@@ -1,0 +1,153 @@
+{
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "purpose": "joint_mapping_multi_id",
+  "instructions_sent": "READ only",
+  "port": "COM3",
+  "baud": 57600,
+  "ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "seconds": 150.0,
+  "threshold_ticks": 20,
+  "stop_reason": "duration_reached",
+  "torque_enable_start": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0
+  },
+  "torque_enable_end": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0
+  },
+  "mid_run_torque_checks": 5598,
+  "csv": "gate1a_multiscan_20261212_020948_REAL_HARDWARE_UNREVIEWED.csv",
+  "per_id": {
+    "2": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1808,
+      "min": 1808,
+      "max": 1808,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "3": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 2163,
+      "min": 2162,
+      "max": 2163,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "4": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1903,
+      "min": 1903,
+      "max": 1904,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "5": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1874,
+      "min": 1874,
+      "max": 1874,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "6": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 2040,
+      "min": 2039,
+      "max": 2040,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "7": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1921,
+      "min": 1921,
+      "max": 1921,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "8": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 2031,
+      "min": 2030,
+      "max": 2031,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "9": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 2189,
+      "min": 2189,
+      "max": 2190,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "10": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1877,
+      "min": 1877,
+      "max": 1878,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "11": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1965,
+      "min": 1965,
+      "max": 1965,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "12": {
+      "n_ok": 5598,
+      "n_fail": 0,
+      "first_position": 1894,
+      "min": 1894,
+      "max": 1894,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "_motion_order": []
+  }
+}

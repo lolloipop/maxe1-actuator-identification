@@ -1,0 +1,5 @@
+{"label": "EXPLORATORY_POST_HOC OFFLINE_SYNTHETIC", "methods": ["largest_ptp", "max_slew"], "seeds": [0, 29], "elapsed_s": 396.2}
+
+real	6m42.201s
+user	0m0.000s
+sys	0m0.094s

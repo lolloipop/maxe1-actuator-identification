@@ -1,0 +1,441 @@
+{
+  "config": {
+    "axis_id": 1,
+    "band_lo": 1150,
+    "band_hi": 1800,
+    "goal_pwm": 265,
+    "profile_velocity": 30,
+    "profile_accel": 0,
+    "interval_s": 0.05,
+    "abort_margin_ticks": 20,
+    "tracking_error_ticks": 150,
+    "tracking_error_s": 0.5,
+    "max_consecutive_comm_failures": 3,
+    "temp_abort_c": 55,
+    "temp_preflight_max_c": 45,
+    "servo_volt_abort_0p1v": 108,
+    "controller_volt_min_0p1v": 110,
+    "goal_present_max_diff": 2,
+    "other_ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "plan": {
+    "stage": "C4",
+    "name": "random_steps",
+    "duration_s": 16.0,
+    "max_abs_offset": 103.0
+  },
+  "preflight": {
+    "pass": true,
+    "checks": {
+      "controller_in_manage_mode": true,
+      "controller_voltage_ok": true,
+      "position_control_mode": true,
+      "drive_mode_no_torque_on_by_goal": true,
+      "no_hardware_error": true,
+      "torque_off_at_start": true,
+      "block_read_ok": true,
+      "others_torque_off": true,
+      "plan_amplitude_within_cap": true,
+      "plan_duration_within_cap": true,
+      "goal_equals_present": true,
+      "start_leaves_room_for_plan": true,
+      "temperature_ok": true
+    },
+    "failed": []
+  },
+  "preflight_values": {
+    "controller_mode": 2,
+    "controller_voltage_0p1v": 116,
+    "operating_mode": 3,
+    "drive_mode": 0,
+    "hardware_error": 0,
+    "torque_enable": 0,
+    "others_torque": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "plan_max_abs_offset": 103.0,
+    "required_start_window": [
+      1253.0,
+      1697.0
+    ]
+  },
+  "writes_attempted": true,
+  "start_position": 1508,
+  "stop_reason": "plan_completed",
+  "samples": 321,
+  "ok_samples": 321,
+  "torque_off": {
+    "attempts": 1,
+    "confirmed_off": true
+  },
+  "writes": [
+    {
+      "id": 1,
+      "addr": 100,
+      "value": 265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 112,
+      "value": 30,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 108,
+      "value": 0,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 1,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1508,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1504,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1502,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1499,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1496,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1494,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1491,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1487,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1484,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1482,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1479,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1473,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1467,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1464,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1462,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1458,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1455,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1453,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1450,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1456,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1461,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1475,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1481,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1486,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1490,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1560,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1480,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1585,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1430,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1515,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1405,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1540,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1600,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1455,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1525,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 0,
+      "ok": true,
+      "err": null
+    }
+  ],
+  "writes_count": 48,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "csv": "c4r_C4_random_steps_S2_r1_axis1_20261212_020019_REAL_HARDWARE_UNREVIEWED.csv",
+  "approve_phrase": "C4R-RANDOM_STEPS-S2-R1-ID1",
+  "session": "S2",
+  "repeat": 1,
+  "start_probe": 1508,
+  "command_role": "C4",
+  "command_description": "13 random levels (fixed list), holds 0.45-1.2 s",
+  "time": "2026-12-12T02:00:35"
+}

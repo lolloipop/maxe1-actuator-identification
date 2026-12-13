@@ -1,0 +1,29 @@
+{
+  "type": "summary",
+  "session_id": "demo_20261202",
+  "provenance": "OFFLINE_SYNTHETIC_TEST_FIXTURE",
+  "protocol": "MAXE1-LOG/0",
+  "protocol_status": "DESIGN_ONLY_UNVERIFIED_HARDWARE",
+  "axis_id": 1,
+  "created_utc": "2026-12-02T05:16:27+00:00",
+  "mode": "replay_raw",
+  "input": "tests\\fixtures\\SYNTHETIC_TEST_FIXTURE_maxe1log0_raw.jsonl",
+  "rows": 68,
+  "status_counts": {
+    "orphan_value": 6,
+    "ok": 56,
+    "malformed_line": 2,
+    "checksum_mismatch": 1,
+    "truncated_frame": 3
+  },
+  "frames_ok": 56,
+  "error_rows": 12,
+  "error_row_fraction": 0.17647058823529413,
+  "csv_sha256": "397cb4a102ef2d7b475f7131f95e4a94c6de6db9817244f942746da3301fcdce",
+  "raw_sha256": "02f9b301eb2df799e38352d280fe712c89f51b38729d1929b00f0c3f887f0002",
+  "stop_reason": "end_of_input",
+  "bytes_received": 2054,
+  "lines_received": 419,
+  "blank_lines": 0,
+  "host_capture_s": 1.716
+}

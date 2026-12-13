@@ -1,0 +1,2436 @@
+{
+  "F1": [
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S0_nominal",
+      "n": 2,
+      "lap_cover": 1,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.7107352521841352,
+      "snis_sd_lograte_median": 0.9407954591971261,
+      "b_only": 1,
+      "a_only": 0,
+      "both": 1,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S1_rate_inactive",
+      "n": 2,
+      "lap_cover": 1,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.7107352521841352,
+      "snis_sd_lograte_median": 0.9407954591971261,
+      "b_only": 1,
+      "a_only": 0,
+      "both": 1,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S2_rate_low",
+      "n": 2,
+      "lap_cover": 1,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.7107352521841352,
+      "snis_sd_lograte_median": 0.9407954591971261,
+      "b_only": 1,
+      "a_only": 0,
+      "both": 1,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S3_slow_tau",
+      "n": 2,
+      "lap_cover": 1,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.7016085389378597,
+      "snis_sd_lograte_median": 0.987546565404831,
+      "b_only": 1,
+      "a_only": 0,
+      "both": 1,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S4_long_delay",
+      "n": 2,
+      "lap_cover": 0,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.0,
+        0.841886116991607
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.0565994080001075,
+      "snis_sd_lograte_median": 0.9301448546971458,
+      "b_only": 2,
+      "a_only": 0,
+      "both": 0,
+      "neither": 0,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "S5_large_deadzone",
+      "n": 2,
+      "lap_cover": 2,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 1.3781993556208365,
+      "snis_sd_lograte_median": 1.0359504999861386,
+      "b_only": 0,
+      "a_only": 0,
+      "both": 2,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "not interpretable (SNIS ESS rule)",
+      "snis_interpretable": false,
+      "verdict_as_computed": "no evidence of a coverage difference"
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "N1_high_noise",
+      "n": 2,
+      "lap_cover": 1,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.7158879142785533,
+      "snis_sd_lograte_median": 1.026894155328328,
+      "b_only": 1,
+      "a_only": 0,
+      "both": 1,
+      "neither": 0,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F1",
+      "hypothesis": "H1",
+      "condition": "X1_quantized_lownoise",
+      "n": 2,
+      "lap_cover": 0,
+      "snis_cover": 2,
+      "lap_cover_cp95": [
+        0.0,
+        0.841886116991607
+      ],
+      "snis_cover_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "lap_sd_lograte_median": 0.021252186143782152,
+      "snis_sd_lograte_median": 0.9293426921996933,
+      "b_only": 2,
+      "a_only": 0,
+      "both": 0,
+      "neither": 0,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a coverage difference",
+      "snis_interpretable": true
+    }
+  ],
+  "F2": [
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S0_nominal",
+      "n": 2,
+      "map_signed_bias_lograte": -0.7342373872123149,
+      "snis_signed_bias_lograte": 0.2560461079718359,
+      "map_bias_ratio": 0.47987127544010105,
+      "snis_bias_ratio": 1.2918122894112216,
+      "mean_diff_abs_err": -0.2210131278036589,
+      "ci95_lo": -0.5955790342121121,
+      "ci95_hi": 0.15355277860479433,
+      "snis_closer": 1,
+      "ties": 0,
+      "map_closer": 1,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S1_rate_inactive",
+      "n": 2,
+      "map_signed_bias_lograte": -2.5848373564633036,
+      "snis_signed_bias_lograte": -1.5945538612791528,
+      "map_bias_ratio": 0.07540834328344444,
+      "snis_bias_ratio": 0.20299907405033477,
+      "mean_diff_abs_err": -0.9902834951841508,
+      "ci95_lo": -1.3849879561561895,
+      "ci95_hi": -0.5955790342121121,
+      "snis_closer": 2,
+      "ties": 0,
+      "map_closer": 0,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S2_rate_low",
+      "n": 2,
+      "map_signed_bias_lograte": -0.12810158364199964,
+      "snis_signed_bias_lograte": 0.8621819115421512,
+      "map_bias_ratio": 0.8797640049735184,
+      "snis_bias_ratio": 2.368322530587239,
+      "mean_diff_abs_err": 0.7340803279001515,
+      "ci95_lo": 0.10233627005487822,
+      "ci95_hi": 1.3658243857454249,
+      "snis_closer": 0,
+      "ties": 0,
+      "map_closer": 2,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S3_slow_tau",
+      "n": 2,
+      "map_signed_bias_lograte": -0.49320089502922926,
+      "snis_signed_bias_lograte": -0.29608547347732506,
+      "map_bias_ratio": 0.6106685764606122,
+      "snis_bias_ratio": 0.7437238566391883,
+      "mean_diff_abs_err": -0.20162004480546836,
+      "ci95_lo": -0.39873546635737256,
+      "ci95_hi": -0.004504623253564155,
+      "snis_closer": 2,
+      "ties": 0,
+      "map_closer": 0,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S4_long_delay",
+      "n": 2,
+      "map_signed_bias_lograte": -0.7230243629940061,
+      "snis_signed_bias_lograte": 0.7924710756525664,
+      "map_bias_ratio": 0.48528236431314503,
+      "snis_bias_ratio": 2.208847918268402,
+      "mean_diff_abs_err": 0.06944671265856028,
+      "ci95_lo": 0.0450802538121815,
+      "ci95_hi": 0.09381317150493906,
+      "snis_closer": 0,
+      "ties": 0,
+      "map_closer": 2,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "S5_large_deadzone",
+      "n": 2,
+      "map_signed_bias_lograte": 0.5988887830834111,
+      "snis_signed_bias_lograte": 0.3426604725757816,
+      "map_bias_ratio": 1.8200951557178107,
+      "snis_bias_ratio": 1.4086903917009257,
+      "mean_diff_abs_err": -0.2017819740935627,
+      "ci95_lo": -0.5444424466693443,
+      "ci95_hi": 0.1408784984822189,
+      "snis_closer": 1,
+      "ties": 0,
+      "map_closer": 1,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "not interpretable (SNIS ESS rule)",
+      "snis_interpretable": false,
+      "verdict_as_computed": "no evidence of a difference"
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "N1_high_noise",
+      "n": 2,
+      "map_signed_bias_lograte": -0.20478367706445244,
+      "snis_signed_bias_lograte": 0.4226574170245696,
+      "map_bias_ratio": 0.8148235623726712,
+      "snis_bias_ratio": 1.5260114208744142,
+      "mean_diff_abs_err": -0.38101504312329393,
+      "ci95_lo": -0.9615967432565027,
+      "ci95_hi": 0.19956665700991483,
+      "snis_closer": 1,
+      "ties": 0,
+      "map_closer": 1,
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F2",
+      "hypothesis": "H2",
+      "condition": "X1_quantized_lownoise",
+      "n": 2,
+      "map_signed_bias_lograte": -0.6967373872123148,
+      "snis_signed_bias_lograte": 0.8612353437025262,
+      "map_bias_ratio": 0.4982081152168699,
+      "snis_bias_ratio": 2.366081813308688,
+      "mean_diff_abs_err": 0.16449795649021137,
+      "ci95_lo": 0.1510514819697919,
+      "ci95_hi": 0.17794443101063084,
+      "snis_closer": 0,
+      "ties": 0,
+      "map_closer": 2,
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "snis_interpretable": true
+    }
+  ],
+  "F3": [
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "N1_high_noise",
+      "n_seeds": 2,
+      "first_pick_changed": 2,
+      "changed_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "discordant_with_rmse_difference": 2,
+      "cw_pick_better": 2,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S0_nominal",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 1,
+      "cw_pick_better": 1,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.025000000000000022,
+        1.0
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S1_rate_inactive",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 0,
+      "cw_pick_better": 0,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        NaN,
+        NaN
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S2_rate_low",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 1,
+      "cw_pick_better": 0,
+      "ll_pick_better": 1,
+      "frac_cw_better_cp95": [
+        0.0,
+        0.975
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S3_slow_tau",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 1,
+      "cw_pick_better": 1,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.025000000000000022,
+        1.0
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S4_long_delay",
+      "n_seeds": 2,
+      "first_pick_changed": 2,
+      "changed_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "discordant_with_rmse_difference": 2,
+      "cw_pick_better": 2,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "S5_large_deadzone",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 1,
+      "cw_pick_better": 0,
+      "ll_pick_better": 1,
+      "frac_cw_better_cp95": [
+        0.0,
+        0.975
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "X1_quantized_lownoise",
+      "n_seeds": 2,
+      "first_pick_changed": 2,
+      "changed_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "discordant_with_rmse_difference": 2,
+      "cw_pick_better": 2,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "X2_backlash",
+      "n_seeds": 2,
+      "first_pick_changed": 1,
+      "changed_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "discordant_with_rmse_difference": 1,
+      "cw_pick_better": 1,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        0.025000000000000022,
+        1.0
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "X3_second_order",
+      "n_seeds": 2,
+      "first_pick_changed": 0,
+      "changed_cp95": [
+        0.0,
+        0.841886116991607
+      ],
+      "discordant_with_rmse_difference": 0,
+      "cw_pick_better": 0,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        NaN,
+        NaN
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "not interpretable (SNIS ESS rule)",
+      "snis_interpretable": false,
+      "verdict_as_computed": "no evidence of a directional change"
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "X4_asymmetric_load",
+      "n_seeds": 2,
+      "first_pick_changed": 2,
+      "changed_cp95": [
+        0.15811388300839305,
+        1.0
+      ],
+      "discordant_with_rmse_difference": 2,
+      "cw_pick_better": 1,
+      "ll_pick_better": 1,
+      "frac_cw_better_cp95": [
+        0.01257911709367899,
+        0.987420882906321
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    },
+    {
+      "family": "F3",
+      "hypothesis": "H3",
+      "condition": "X5_accel_limit",
+      "n_seeds": 2,
+      "first_pick_changed": 0,
+      "changed_cp95": [
+        0.0,
+        0.841886116991607
+      ],
+      "discordant_with_rmse_difference": 0,
+      "cw_pick_better": 0,
+      "ll_pick_better": 0,
+      "frac_cw_better_cp95": [
+        NaN,
+        NaN
+      ],
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a directional change",
+      "snis_interpretable": true
+    }
+  ],
+  "F4": [
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.4762351250687542,
+      "median_diff": -0.4762351250687542,
+      "ci95_lo": -0.9439671195652054,
+      "ci95_hi": -0.008503130572303008,
+      "rel_diff_pct": -70.73100048121906,
+      "target_mean": 0.19706953883912753,
+      "comparator_mean": 0.6733046639078818,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -0.7199616240447171,
+      "p_perm_raw": 0.5,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "N1_high_noise",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.4942655686510722
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.4762351250687542,
+        "ticks": -5.418497423004492,
+        "noise_sd_units": -7.740710604292133
+      },
+      "snis_interpretable": true,
+      "tick_tier": ">= 1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.016195898136134604,
+      "median_diff": -0.016195898136134604,
+      "ci95_lo": -0.03239179627226921,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": -20.434302607223604,
+      "target_mean": 0.0630624863922872,
+      "comparator_mean": 0.0792583845284218,
+      "wins_target_lower": 1,
+      "ties": 1,
+      "losses": 0,
+      "prob_superiority": 0.75,
+      "cohen_dz": -0.7071067811865476,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S0_nominal",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5000000000000001
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.016195898136134604,
+        "ticks": -0.18427332990446482,
+        "noise_sd_units": -0.2632476141492355
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": 0.0,
+      "target_mean": 0.06537698078495405,
+      "comparator_mean": 0.06537698078495405,
+      "wins_target_lower": 0,
+      "ties": 2,
+      "losses": 0,
+      "prob_superiority": 0.5,
+      "cohen_dz": NaN,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S1_rate_inactive",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 1.0
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0,
+        "ticks": 0.0,
+        "noise_sd_units": 0.0
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": 0.1563221290982352,
+      "median_diff": 0.1563221290982352,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.3126442581964704,
+      "rel_diff_pct": 244.86119381878424,
+      "target_mean": 0.22016324931017264,
+      "comparator_mean": 0.06384112021193745,
+      "wins_target_lower": 0,
+      "ties": 1,
+      "losses": 1,
+      "prob_superiority": 0.25,
+      "cohen_dz": 0.7071067811865476,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S2_rate_low",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5000000000000001
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": 0.1563221290982352,
+        "ticks": 1.7785984466288094,
+        "noise_sd_units": 2.5408549237554423
+      },
+      "snis_interpretable": true,
+      "tick_tier": ">= 1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.0030098771985975006,
+      "median_diff": -0.0030098771985975006,
+      "ci95_lo": -0.006019754397195001,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": -4.633403706999632,
+      "target_mean": 0.06195051453352185,
+      "comparator_mean": 0.06496039173211936,
+      "wins_target_lower": 1,
+      "ties": 1,
+      "losses": 0,
+      "prob_superiority": 0.75,
+      "cohen_dz": -0.7071067811865476,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S3_slow_tau",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5000000000000001
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "inconclusive about practical size",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "inconclusive about practical size",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": -0.0030098771985975006,
+        "ticks": -0.03424571390404267,
+        "noise_sd_units": -0.048922448434346684
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.03183403504608484,
+      "median_diff": -0.03183403504608484,
+      "ci95_lo": -0.032690215287485495,
+      "ci95_hi": -0.030977854804684193,
+      "rel_diff_pct": -33.66947810832498,
+      "target_mean": 0.0627146091106943,
+      "comparator_mean": 0.09454864415677915,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -26.291265512962447,
+      "p_perm_raw": 0.5,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S4_long_delay",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.017117839560480373
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.03183403504608484,
+        "ticks": -0.36220057652434307,
+        "noise_sd_units": -0.5174293950347759
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": 0.026208201374925244,
+      "median_diff": 0.026208201374925244,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.05241640274985049,
+      "rel_diff_pct": 41.24058963138836,
+      "target_mean": 0.0897577325750759,
+      "comparator_mean": 0.06354953120015065,
+      "wins_target_lower": 0,
+      "ties": 1,
+      "losses": 1,
+      "prob_superiority": 0.25,
+      "cohen_dz": 0.7071067811865476,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "S5_large_deadzone",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5000000000000001
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": 0.026208201374925244,
+        "ticks": 0.29819109119914944,
+        "noise_sd_units": 0.4259872731416421
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.040126272788662945,
+      "median_diff": -0.040126272788662945,
+      "ci95_lo": -0.04151190799965179,
+      "ci95_hi": -0.038740637577674104,
+      "rel_diff_pct": -55.05217522057059,
+      "target_mean": 0.032761442597503146,
+      "comparator_mean": 0.07288771538616609,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -20.476933154979736,
+      "p_perm_raw": 0.5,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "X1_quantized_lownoise",
+      "endpoint": "rmse_b1",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.021974938933361336
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.040126272788662945,
+        "ticks": -0.45654781483989837,
+        "noise_sd_units": -0.6522111640569977
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.002563573158754745,
+      "median_diff": -0.002563573158754745,
+      "ci95_lo": -0.00512714631750949,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": -1.542818431673226,
+      "target_mean": 0.16359811548366598,
+      "comparator_mean": 0.16616168864242076,
+      "wins_target_lower": 1,
+      "ties": 1,
+      "losses": 0,
+      "prob_superiority": 0.75,
+      "cohen_dz": -0.7071067811865476,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "X2_backlash",
+      "endpoint": "rmse_b1",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5000000000000001
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "inconclusive about practical size",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": -0.002563573158754745,
+        "ticks": -0.02916776571738732,
+        "noise_sd_units": -0.04166823673912475
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": 0.0,
+      "target_mean": 0.918938988946528,
+      "comparator_mean": 0.918938988946528,
+      "wins_target_lower": 0,
+      "ties": 2,
+      "losses": 0,
+      "prob_superiority": 0.5,
+      "cohen_dz": NaN,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "X3_second_order",
+      "endpoint": "rmse_b1",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 1.0
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "not interpretable (SNIS ESS rule)",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0,
+        "ticks": 0.0,
+        "noise_sd_units": 0.0
+      },
+      "snis_interpretable": false,
+      "verdict_as_computed": "no evidence of a difference",
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": -0.43237483467038795,
+      "median_diff": -0.43237483467038795,
+      "ci95_lo": -0.8980618971400497,
+      "ci95_hi": 0.03331222779927373,
+      "rel_diff_pct": -49.120118359370856,
+      "target_mean": 0.44786497156758276,
+      "comparator_mean": 0.8802398062379707,
+      "wins_target_lower": 1,
+      "ties": 0,
+      "losses": 1,
+      "prob_superiority": 0.5,
+      "cohen_dz": -0.6565249547377355,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "X4_asymmetric_load",
+      "endpoint": "rmse_b1",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.5236036117897954
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.43237483467038795,
+        "ticks": -4.919464785583081,
+        "noise_sd_units": -7.027806836547259
+      },
+      "snis_interpretable": true,
+      "tick_tier": ">= 1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "eig_LL",
+      "n": 2,
+      "mean_diff": 0.0,
+      "median_diff": 0.0,
+      "ci95_lo": 0.0,
+      "ci95_hi": 0.0,
+      "rel_diff_pct": 0.0,
+      "target_mean": 0.622167768297197,
+      "comparator_mean": 0.622167768297197,
+      "wins_target_lower": 0,
+      "ties": 2,
+      "losses": 0,
+      "prob_superiority": 0.5,
+      "cohen_dz": NaN,
+      "p_perm_raw": 1.0,
+      "family": "F4",
+      "hypothesis": "H4 (M2-class) / H5 (mismatch)",
+      "condition": "X5_accel_limit",
+      "endpoint": "rmse_b1",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 1.0
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0,
+        "ticks": 0.0,
+        "noise_sd_units": 0.0
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    }
+  ],
+  "F5": [
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -0.004439779408879643,
+      "median_diff": -0.004439779408879643,
+      "ci95_lo": -0.011340120381087532,
+      "ci95_hi": 0.002460561563328245,
+      "rel_diff_pct": -2.4192811132369774,
+      "target_mean": 0.17907669515819769,
+      "comparator_mean": 0.18351647456707734,
+      "wins_target_lower": 1,
+      "ties": 0,
+      "losses": 1,
+      "prob_superiority": 0.5,
+      "cohen_dz": -0.45496275323720564,
+      "p_perm_raw": 1.0,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "N1_high_noise",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.6360242618821763
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "inconclusive about practical size",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "inconclusive about practical size",
+        "0.050": "inconclusive about practical size",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": -0.004439779408879643,
+        "ticks": -0.05051482349658616,
+        "noise_sd_units": -0.07216403356655167
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0003851629244627196,
+      "median_diff": 0.0003851629244627196,
+      "ci95_lo": 0.00019825871277504015,
+      "ci95_hi": 0.000572067136150399,
+      "rel_diff_pct": 0.6263901728268098,
+      "target_mean": 0.06187446163496676,
+      "comparator_mean": 0.06148929871050404,
+      "wins_target_lower": 0,
+      "ties": 0,
+      "losses": 2,
+      "prob_superiority": 0.0,
+      "cohen_dz": 1.4571705650182745,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S0_nominal",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.28761611337138876
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0003851629244627196,
+        "ticks": 0.004382298162775832,
+        "noise_sd_units": 0.006260425946822617
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0006434352179002338,
+      "median_diff": 0.0006434352179002338,
+      "ci95_lo": 0.00023769345732686104,
+      "ci95_hi": 0.0010491769784736066,
+      "rel_diff_pct": 1.0130154297223541,
+      "target_mean": 0.06416025826141357,
+      "comparator_mean": 0.06351682304351333,
+      "wins_target_lower": 0,
+      "ties": 0,
+      "losses": 2,
+      "prob_superiority": 0.0,
+      "cohen_dz": 1.1213472460624934,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S1_rate_inactive",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.3581665568497668
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0006434352179002338,
+        "ticks": 0.0073208629236648825,
+        "noise_sd_units": 0.010458375605235548
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -0.02585220569745872,
+      "median_diff": -0.02585220569745872,
+      "ci95_lo": -0.050819087107760855,
+      "ci95_hi": -0.0008853242871565831,
+      "rel_diff_pct": -24.019144862967806,
+      "target_mean": 0.08177945997985307,
+      "comparator_mean": 0.10763166567731179,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -0.7321807500459202,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S2_rate_low",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.4889105064538728
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.02585220569745872,
+        "ticks": -0.29414065149108587,
+        "noise_sd_units": -0.4202009307015513
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -2.586677946084942e-05,
+      "median_diff": -2.586677946084942e-05,
+      "ci95_lo": -0.0002758441410360274,
+      "ci95_hi": 0.00022411058211432855,
+      "rel_diff_pct": -0.04132281448635867,
+      "target_mean": 0.06257098143229023,
+      "comparator_mean": 0.06259684821175107,
+      "wins_target_lower": 1,
+      "ties": 0,
+      "losses": 1,
+      "prob_superiority": 0.5,
+      "cohen_dz": -0.07316892637385022,
+      "p_perm_raw": 1.0,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S3_slow_tau",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.934358439648508
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": -2.586677946084942e-05,
+        "ticks": -0.0002943064685323312,
+        "noise_sd_units": -0.0004204378121890446
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0005708712878764663,
+      "median_diff": 0.0005708712878764663,
+      "ci95_lo": 0.00033711959408942727,
+      "ci95_hi": 0.0008046229816635053,
+      "rel_diff_pct": 0.924766609321975,
+      "target_mean": 0.062302261902749616,
+      "comparator_mean": 0.06173139061487315,
+      "wins_target_lower": 0,
+      "ties": 0,
+      "losses": 2,
+      "prob_superiority": 0.0,
+      "cohen_dz": 1.7269049575739561,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S4_long_delay",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.24741524571088552
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0005708712878764663,
+        "ticks": 0.006495246653172239,
+        "noise_sd_units": 0.009278923790246056
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0037763617814277894,
+      "median_diff": 0.0037763617814277894,
+      "ci95_lo": 0.00048797881169571067,
+      "ci95_hi": 0.007064744751159868,
+      "rel_diff_pct": 6.113377622417726,
+      "target_mean": 0.0655484624869345,
+      "comparator_mean": 0.061772100705506705,
+      "wins_target_lower": 0,
+      "ties": 0,
+      "losses": 2,
+      "prob_superiority": 0.0,
+      "cohen_dz": 0.8120377244499788,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "S5_large_deadzone",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.4560968820837966
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "inconclusive about practical size"
+      },
+      "units": {
+        "deg": 0.0037763617814277894,
+        "ticks": 0.04296660515757841,
+        "noise_sd_units": 0.0613808645108263
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0002075855604105857,
+      "median_diff": 0.0002075855604105857,
+      "ci95_lo": 0.0001965331418437577,
+      "ci95_hi": 0.00021863797897741372,
+      "rel_diff_pct": 0.6415375240777913,
+      "target_mean": 0.03256509429834286,
+      "comparator_mean": 0.03235750873793228,
+      "wins_target_lower": 0,
+      "ties": 0,
+      "losses": 2,
+      "prob_superiority": 0.0,
+      "cohen_dz": 13.280817818761047,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "X1_quantized_lownoise",
+      "endpoint": "aulc",
+      "subset": "M2_class",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.03386338995209606
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0002075855604105857,
+        "ticks": 0.0023618623762271087,
+        "noise_sd_units": 0.0033740891088958696
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": 0.0004847703447045104,
+      "median_diff": 0.0004847703447045104,
+      "ci95_lo": -0.0010891774022923073,
+      "ci95_hi": 0.002058718091701328,
+      "rel_diff_pct": 0.3030601700442786,
+      "target_mean": 0.16044321840922024,
+      "comparator_mean": 0.15995844806451573,
+      "wins_target_lower": 1,
+      "ties": 0,
+      "losses": 1,
+      "prob_superiority": 0.5,
+      "cohen_dz": 0.21778639012175066,
+      "p_perm_raw": 1.0,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "X2_backlash",
+      "endpoint": "aulc",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 1.0,
+        "wilcoxon_pratt": 1.0,
+        "wilcoxon_wilcox": 1.0,
+        "sign_test": 1.0,
+        "paired_t": 0.8097928063544166
+      },
+      "p_raw": 1.0,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": 0.0004847703447045104,
+        "ticks": 0.005515609255304652,
+        "noise_sd_units": 0.00787944179329236
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -0.08780528944234439,
+      "median_diff": -0.08780528944234439,
+      "ci95_lo": -0.10013616780257995,
+      "ci95_hi": -0.07547441108210884,
+      "rel_diff_pct": -13.601551633145078,
+      "target_mean": 0.557748187179949,
+      "comparator_mean": 0.6455534766222935,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -5.035141356105571,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "X3_second_order",
+      "endpoint": "aulc",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.08882240791952162
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "not interpretable (SNIS ESS rule)",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "practically relevant"
+      },
+      "units": {
+        "deg": -0.08780528944234439,
+        "ticks": -0.9990290709884517,
+        "noise_sd_units": -1.4271843871263599
+      },
+      "snis_interpretable": false,
+      "verdict_as_computed": "no evidence of a difference",
+      "tick_tier": "0.1-1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -0.004540430504925835,
+      "median_diff": -0.004540430504925835,
+      "ci95_lo": -0.00719959688685029,
+      "ci95_hi": -0.0018812641230013805,
+      "rel_diff_pct": -0.9397799028333352,
+      "target_mean": 0.47859721600538213,
+      "comparator_mean": 0.483137646510308,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -1.2073592767128056,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "X4_asymmetric_load",
+      "endpoint": "aulc",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.33728852541467574
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically equivalent",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically equivalent",
+        "0.050": "practically equivalent",
+        "0.100": "practically equivalent"
+      },
+      "units": {
+        "deg": -0.004540430504925835,
+        "ticks": -0.0516600093004895,
+        "noise_sd_units": -0.07380001328641358
+      },
+      "snis_interpretable": true,
+      "tick_tier": "< 0.1 tick"
+    },
+    {
+      "target": "eig_CW",
+      "comparator": "max_step",
+      "n": 2,
+      "mean_diff": -0.038448047303107025,
+      "median_diff": -0.038448047303107025,
+      "ci95_lo": -0.06351221309933991,
+      "ci95_hi": -0.01338388150687414,
+      "rel_diff_pct": -7.698925652124039,
+      "target_mean": 0.46094692077922117,
+      "comparator_mean": 0.4993949680823282,
+      "wins_target_lower": 2,
+      "ties": 0,
+      "losses": 0,
+      "prob_superiority": 1.0,
+      "cohen_dz": -1.0846909963983036,
+      "p_perm_raw": 0.5,
+      "family": "F5",
+      "hypothesis": "H6",
+      "condition": "X5_accel_limit",
+      "endpoint": "aulc",
+      "subset": "mismatch",
+      "sensitivity_p_raw": {
+        "wilcoxon_zsplit": 0.5,
+        "wilcoxon_pratt": 0.5,
+        "wilcoxon_wilcox": 0.5,
+        "sign_test": 0.5,
+        "paired_t": 0.36778009108269144
+      },
+      "p_raw": 0.5,
+      "p_holm": 1.0,
+      "verdict": "no evidence of a difference",
+      "practical": "practically relevant",
+      "practically_superior": false,
+      "practical_sensitivity": {
+        "0.025": "practically relevant",
+        "0.050": "practically relevant",
+        "0.100": "inconclusive about practical size"
+      },
+      "units": {
+        "deg": -0.038448047303107025,
+        "ticks": -0.4374533382042399,
+        "noise_sd_units": -0.6249333402917714
+      },
+      "snis_interpretable": true,
+      "tick_tier": "0.1-1 tick"
+    }
+  ],
+  "family_status": {
+    "F1": "evaluable",
+    "F2": "evaluable",
+    "F3": "evaluable",
+    "F4": "evaluable",
+    "F5": "evaluable"
+  },
+  "H6_overall": {
+    "rule": "FULL: >=6/12 practically superior and 0 significantly worse; PARTIAL: 1-5 practically superior and 0 significantly worse; MIXED: >=1 practically superior and >=1 significantly worse; FAILURE: 0 practically superior",
+    "n_evaluable": 11,
+    "n_practically_superior": 0,
+    "n_significantly_worse": 0,
+    "n_practically_equivalent": 7,
+    "category": "FAILURE",
+    "supported": false,
+    "family_status": "evaluable"
+  },
+  "sensitivity_global_holm": [
+    {
+      "family": "F1",
+      "condition": "S4_long_delay",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "X1_quantized_lownoise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S1_rate_inactive",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S2_rate_low",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S3_slow_tau",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S4_long_delay",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "X1_quantized_lownoise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "N1_high_noise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S4_long_delay",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "X1_quantized_lownoise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "N1_high_noise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S4_long_delay",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "X1_quantized_lownoise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S0_nominal",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S1_rate_inactive",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S2_rate_low",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S4_long_delay",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S5_large_deadzone",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "X1_quantized_lownoise",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "X3_second_order",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "X4_asymmetric_load",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "X5_accel_limit",
+      "p_raw": 0.5,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "N1_high_noise",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "S0_nominal",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "S1_rate_inactive",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "S2_rate_low",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "S3_slow_tau",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F1",
+      "condition": "S5_large_deadzone",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "N1_high_noise",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S0_nominal",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F2",
+      "condition": "S5_large_deadzone",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S0_nominal",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S1_rate_inactive",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S2_rate_low",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S3_slow_tau",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "S5_large_deadzone",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "X2_backlash",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "X3_second_order",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "X4_asymmetric_load",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F3",
+      "condition": "X5_accel_limit",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S0_nominal",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S1_rate_inactive",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S2_rate_low",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S3_slow_tau",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "S5_large_deadzone",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "X2_backlash",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "X3_second_order",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "X4_asymmetric_load",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F4",
+      "condition": "X5_accel_limit",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "N1_high_noise",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "S3_slow_tau",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    },
+    {
+      "family": "F5",
+      "condition": "X2_backlash",
+      "p_raw": 1.0,
+      "p_holm_global": 1.0,
+      "significant_global": false
+    }
+  ],
+  "H4_overall": {
+    "rule": "supported iff >=1 condition supported AND none contradicted",
+    "n_conditions": 8,
+    "n_supported": 0,
+    "n_contradicted": 0,
+    "n_null": 8,
+    "supported": false
+  },
+  "H5_overall": {
+    "rule": "supported iff >=1 condition supported AND none contradicted",
+    "n_conditions": 3,
+    "n_supported": 0,
+    "n_contradicted": 0,
+    "n_null": 3,
+    "supported": false
+  },
+  "mechanism_chain": [
+    {
+      "condition": "S0_nominal",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": true,
+      "mechanism_established": false
+    },
+    {
+      "condition": "S1_rate_inactive",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": false,
+      "mechanism_established": false
+    },
+    {
+      "condition": "S2_rate_low",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": false,
+      "mechanism_established": false
+    },
+    {
+      "condition": "S3_slow_tau",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": true,
+      "mechanism_established": false
+    },
+    {
+      "condition": "S4_long_delay",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": true,
+      "mechanism_established": false
+    },
+    {
+      "condition": "S5_large_deadzone",
+      "mechanism_established": null,
+      "note": "not interpretable (ESS)"
+    },
+    {
+      "condition": "N1_high_noise",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": true,
+      "mechanism_established": false
+    },
+    {
+      "condition": "X1_quantized_lownoise",
+      "posterior_error": false,
+      "first_pick": false,
+      "rmse_direction_consistent": true,
+      "mechanism_established": false
+    }
+  ],
+  "reference_equivalence_flagged_conditions": [],
+  "H5_descriptive_contrast": {
+    "mean_F4_diff_M2_class": -0.0481088597206342,
+    "mean_F4_diff_mismatch": -0.10873460195728568,
+    "status": "DESCRIPTIVE (conditions are not exchangeable)"
+  },
+  "snis_validity": [
+    {
+      "condition": "N1_high_noise",
+      "steps": 64,
+      "ess_min": 16.700670599083292,
+      "ess_median": 274.2884504614907,
+      "low_frac": 0.09375,
+      "retried_frac": 0.171875,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S0_nominal",
+      "steps": 64,
+      "ess_min": 219.26997139372895,
+      "ess_median": 255.1473432381453,
+      "low_frac": 0.0,
+      "retried_frac": 0.125,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S1_rate_inactive",
+      "steps": 64,
+      "ess_min": 201.36650106272293,
+      "ess_median": 280.1272847315408,
+      "low_frac": 0.0,
+      "retried_frac": 0.40625,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S2_rate_low",
+      "steps": 64,
+      "ess_min": 2.61028984836062,
+      "ess_median": 231.38372014492683,
+      "low_frac": 0.046875,
+      "retried_frac": 0.125,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S3_slow_tau",
+      "steps": 64,
+      "ess_min": 201.86788288171897,
+      "ess_median": 298.68593644055085,
+      "low_frac": 0.0,
+      "retried_frac": 0.25,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S4_long_delay",
+      "steps": 64,
+      "ess_min": 201.91456635377,
+      "ess_median": 239.65229507619637,
+      "low_frac": 0.0,
+      "retried_frac": 0.140625,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "S5_large_deadzone",
+      "steps": 64,
+      "ess_min": 139.93475426581912,
+      "ess_median": 244.16008846343075,
+      "low_frac": 0.0625,
+      "retried_frac": 0.125,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "X1_quantized_lownoise",
+      "steps": 64,
+      "ess_min": 203.8602893825661,
+      "ess_median": 528.9138141449918,
+      "low_frac": 0.0,
+      "retried_frac": 0.625,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "X2_backlash",
+      "steps": 64,
+      "ess_min": 200.5539531003845,
+      "ess_median": 226.00776943097856,
+      "low_frac": 0.0,
+      "retried_frac": 0.15625,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "X3_second_order",
+      "steps": 64,
+      "ess_min": 73.89749261299038,
+      "ess_median": 143.24370795489665,
+      "low_frac": 0.71875,
+      "retried_frac": 1.0,
+      "snis_interpretable": false
+    },
+    {
+      "condition": "X4_asymmetric_load",
+      "steps": 64,
+      "ess_min": 204.8362932219061,
+      "ess_median": 243.48686654896855,
+      "low_frac": 0.0,
+      "retried_frac": 0.09375,
+      "snis_interpretable": true
+    },
+    {
+      "condition": "X5_accel_limit",
+      "steps": 64,
+      "ess_min": 202.4780031625565,
+      "ess_median": 226.92667867766372,
+      "low_frac": 0.0,
+      "retried_frac": 0.125,
+      "snis_interpretable": true
+    }
+  ],
+  "snis_validity_b0": [
+    {
+      "condition": "N1_high_noise",
+      "n": 2,
+      "ess_b0_min": 356.88482028041284,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S0_nominal",
+      "n": 2,
+      "ess_b0_min": 280.1272847315408,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S1_rate_inactive",
+      "n": 2,
+      "ess_b0_min": 280.1272847315408,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S2_rate_low",
+      "n": 2,
+      "ess_b0_min": 280.1272847315408,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S3_slow_tau",
+      "n": 2,
+      "ess_b0_min": 310.7092355870609,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S4_long_delay",
+      "n": 2,
+      "ess_b0_min": 563.0766252798022,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "S5_large_deadzone",
+      "n": 2,
+      "ess_b0_min": 139.93475426581912,
+      "low_frac_b0": 0.5,
+      "b0_interpretable": false
+    },
+    {
+      "condition": "X1_quantized_lownoise",
+      "n": 2,
+      "ess_b0_min": 528.9138141449918,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "X2_backlash",
+      "n": 2,
+      "ess_b0_min": 340.3149094621496,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "X3_second_order",
+      "n": 2,
+      "ess_b0_min": 140.81376885279246,
+      "low_frac_b0": 1.0,
+      "b0_interpretable": false
+    },
+    {
+      "condition": "X4_asymmetric_load",
+      "n": 2,
+      "ess_b0_min": 238.97287075732532,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    },
+    {
+      "condition": "X5_accel_limit",
+      "n": 2,
+      "ess_b0_min": 265.7076821098015,
+      "low_frac_b0": 0.0,
+      "b0_interpretable": true
+    }
+  ],
+  "label": "OFFLINE_SYNTHETIC v5 dev_smoke",
+  "direction": "difference = target minus comparator; negative = target lower error"
+}

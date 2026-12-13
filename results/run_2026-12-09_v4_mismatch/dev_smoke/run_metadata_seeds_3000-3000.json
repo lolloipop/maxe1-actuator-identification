@@ -1,0 +1,77 @@
+{
+  "label": "OFFLINE_SYNTHETIC; not MAX-E1 measurements",
+  "tag": "v4mm",
+  "seeds": [
+    3000,
+    3000
+  ],
+  "cells": [
+    [
+      "S0_nominal",
+      "full"
+    ],
+    [
+      "S1_rate_inactive",
+      "full"
+    ],
+    [
+      "S2_rate_low",
+      "full"
+    ],
+    [
+      "S3_slow_tau",
+      "full"
+    ],
+    [
+      "S4_long_delay",
+      "full"
+    ],
+    [
+      "S5_large_deadzone",
+      "full"
+    ],
+    [
+      "N1_high_noise",
+      "full"
+    ],
+    [
+      "X1_quantized_lownoise",
+      "full"
+    ],
+    [
+      "X2_backlash",
+      "full"
+    ],
+    [
+      "X3_second_order",
+      "full"
+    ],
+    [
+      "X4_asymmetric_load",
+      "full"
+    ],
+    [
+      "X5_accel_limit",
+      "full"
+    ],
+    [
+      "S0_nominal",
+      "capped"
+    ]
+  ],
+  "methods": [
+    "fixed",
+    "random",
+    "uniform",
+    "uncertainty",
+    "eig",
+    "max_step",
+    "max_amplitude"
+  ],
+  "budget": 8,
+  "elapsed_s_this_invocation": 152.0,
+  "workers": 7,
+  "fairness_assertions_passed": true,
+  "n_nonfinite_rmse": 0,
+  "freeze_record": null
+}

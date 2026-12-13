@@ -1,0 +1,346 @@
+{
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "purpose": "joint_mapping_multi_id",
+  "instructions_sent": "READ only",
+  "port": "COM3",
+  "baud": 57600,
+  "ids": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "seconds": 180.0,
+  "threshold_ticks": 20,
+  "stop_reason": "duration_reached",
+  "torque_enable_start": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0
+  },
+  "torque_enable_end": {
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 0,
+    "6": 0,
+    "7": 0,
+    "8": 0,
+    "9": 0,
+    "10": 0,
+    "11": 0,
+    "12": 0
+  },
+  "mid_run_torque_checks": 6696,
+  "csv": "gate1a_multiscan_20261212_023036_REAL_HARDWARE_UNREVIEWED.csv",
+  "per_id": {
+    "2": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1808,
+      "min": 1808,
+      "max": 1808,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "3": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 2162,
+      "min": 2162,
+      "max": 3519,
+      "range_ticks": 1357,
+      "episodes": [
+        {
+          "start_s": 6.29,
+          "end_s": 10.47,
+          "min": 2185,
+          "max": 2487
+        },
+        {
+          "start_s": 11.51,
+          "end_s": 18.73,
+          "min": 2500,
+          "max": 3256
+        },
+        {
+          "start_s": 19.7,
+          "end_s": 30.15,
+          "min": 2234,
+          "max": 3226
+        },
+        {
+          "start_s": 30.29,
+          "end_s": 49.34,
+          "min": 2164,
+          "max": 3281
+        },
+        {
+          "start_s": 49.45,
+          "end_s": 59.79,
+          "min": 2190,
+          "max": 3407
+        },
+        {
+          "start_s": 60.17,
+          "end_s": 101.02,
+          "min": 2170,
+          "max": 3410
+        },
+        {
+          "start_s": 103.41,
+          "end_s": 108.46,
+          "min": 2300,
+          "max": 3347
+        },
+        {
+          "start_s": 108.57,
+          "end_s": 113.74,
+          "min": 2167,
+          "max": 3326
+        },
+        {
+          "start_s": 113.93,
+          "end_s": 119.02,
+          "min": 2191,
+          "max": 3210
+        },
+        {
+          "start_s": 119.9,
+          "end_s": 125.03,
+          "min": 2167,
+          "max": 3194
+        },
+        {
+          "start_s": 125.53,
+          "end_s": 131.14,
+          "min": 2191,
+          "max": 3364
+        },
+        {
+          "start_s": 131.31,
+          "end_s": 140.81,
+          "min": 2172,
+          "max": 3342
+        },
+        {
+          "start_s": 141.09,
+          "end_s": 147.32,
+          "min": 2196,
+          "max": 3299
+        },
+        {
+          "start_s": 147.48,
+          "end_s": 156.35,
+          "min": 2164,
+          "max": 3278
+        },
+        {
+          "start_s": 156.46,
+          "end_s": 175.55,
+          "min": 2186,
+          "max": 3519
+        },
+        {
+          "start_s": 176.06,
+          "end_s": 179.98,
+          "min": 2609,
+          "max": 3497
+        }
+      ]
+    },
+    "4": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1903,
+      "min": 1828,
+      "max": 2022,
+      "range_ticks": 194,
+      "episodes": [
+        {
+          "start_s": 52.29,
+          "end_s": 53.42,
+          "min": 1828,
+          "max": 1871
+        },
+        {
+          "start_s": 140.03,
+          "end_s": 142.2,
+          "min": 1890,
+          "max": 1993
+        },
+        {
+          "start_s": 175.58,
+          "end_s": 176.34,
+          "min": 2021,
+          "max": 2022
+        }
+      ]
+    },
+    "5": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1875,
+      "min": 1864,
+      "max": 1876,
+      "range_ticks": 12,
+      "episodes": []
+    },
+    "6": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 2039,
+      "min": 2039,
+      "max": 2040,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "7": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1924,
+      "min": 1912,
+      "max": 1924,
+      "range_ticks": 12,
+      "episodes": []
+    },
+    "8": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 2031,
+      "min": 2030,
+      "max": 2031,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "9": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 2190,
+      "min": 2189,
+      "max": 2190,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "10": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1877,
+      "min": 1877,
+      "max": 1878,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "11": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1965,
+      "min": 1965,
+      "max": 1966,
+      "range_ticks": 1,
+      "episodes": []
+    },
+    "12": {
+      "n_ok": 6696,
+      "n_fail": 0,
+      "first_position": 1900,
+      "min": 1900,
+      "max": 1900,
+      "range_ticks": 0,
+      "episodes": []
+    },
+    "_motion_order": [
+      {
+        "start_s": 6.29,
+        "id": 3
+      },
+      {
+        "start_s": 11.51,
+        "id": 3
+      },
+      {
+        "start_s": 19.7,
+        "id": 3
+      },
+      {
+        "start_s": 30.29,
+        "id": 3
+      },
+      {
+        "start_s": 49.45,
+        "id": 3
+      },
+      {
+        "start_s": 52.29,
+        "id": 4
+      },
+      {
+        "start_s": 60.17,
+        "id": 3
+      },
+      {
+        "start_s": 103.41,
+        "id": 3
+      },
+      {
+        "start_s": 108.57,
+        "id": 3
+      },
+      {
+        "start_s": 113.93,
+        "id": 3
+      },
+      {
+        "start_s": 119.9,
+        "id": 3
+      },
+      {
+        "start_s": 125.53,
+        "id": 3
+      },
+      {
+        "start_s": 131.31,
+        "id": 3
+      },
+      {
+        "start_s": 140.03,
+        "id": 4
+      },
+      {
+        "start_s": 141.09,
+        "id": 3
+      },
+      {
+        "start_s": 147.48,
+        "id": 3
+      },
+      {
+        "start_s": 156.46,
+        "id": 3
+      },
+      {
+        "start_s": 175.58,
+        "id": 4
+      },
+      {
+        "start_s": 176.06,
+        "id": 3
+      }
+    ]
+  }
+}

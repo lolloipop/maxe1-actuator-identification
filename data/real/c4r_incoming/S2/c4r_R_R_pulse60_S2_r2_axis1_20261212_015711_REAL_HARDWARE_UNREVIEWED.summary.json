@@ -1,0 +1,378 @@
+{
+  "config": {
+    "axis_id": 1,
+    "band_lo": 1150,
+    "band_hi": 1800,
+    "goal_pwm": 265,
+    "profile_velocity": 30,
+    "profile_accel": 0,
+    "interval_s": 0.05,
+    "abort_margin_ticks": 20,
+    "tracking_error_ticks": 150,
+    "tracking_error_s": 0.5,
+    "max_consecutive_comm_failures": 3,
+    "temp_abort_c": 55,
+    "temp_preflight_max_c": 45,
+    "servo_volt_abort_0p1v": 108,
+    "controller_volt_min_0p1v": 110,
+    "goal_present_max_diff": 2,
+    "other_ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "plan": {
+    "stage": "R",
+    "name": "R_pulse60",
+    "duration_s": 8.5,
+    "max_abs_offset": 70.0
+  },
+  "preflight": {
+    "pass": true,
+    "checks": {
+      "controller_in_manage_mode": true,
+      "controller_voltage_ok": true,
+      "position_control_mode": true,
+      "drive_mode_no_torque_on_by_goal": true,
+      "no_hardware_error": true,
+      "torque_off_at_start": true,
+      "block_read_ok": true,
+      "others_torque_off": true,
+      "plan_amplitude_within_cap": true,
+      "plan_duration_within_cap": true,
+      "goal_equals_present": true,
+      "start_leaves_room_for_plan": true,
+      "temperature_ok": true
+    },
+    "failed": []
+  },
+  "preflight_values": {
+    "controller_mode": 2,
+    "controller_voltage_0p1v": 116,
+    "operating_mode": 3,
+    "drive_mode": 0,
+    "hardware_error": 0,
+    "torque_enable": 0,
+    "others_torque": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "plan_max_abs_offset": 70.0,
+    "required_start_window": [
+      1220.0,
+      1730.0
+    ]
+  },
+  "writes_attempted": true,
+  "start_position": 1510,
+  "stop_reason": "plan_completed",
+  "samples": 171,
+  "ok_samples": 171,
+  "torque_off": {
+    "attempts": 1,
+    "confirmed_off": true
+  },
+  "writes": [
+    {
+      "id": 1,
+      "addr": 100,
+      "value": 265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 112,
+      "value": 30,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 108,
+      "value": 0,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 1,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1510,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1507,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1504,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1502,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1499,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1492,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1489,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1487,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1483,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1480,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1474,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1472,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1468,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1461,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1458,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1456,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1453,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1450,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1451,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1454,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1459,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1465,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1470,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1476,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1481,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1486,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1490,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1495,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1440,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1500,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 0,
+      "ok": true,
+      "err": null
+    }
+  ],
+  "writes_count": 39,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "csv": "c4r_R_R_pulse60_S2_r2_axis1_20261212_015711_REAL_HARDWARE_UNREVIEWED.csv",
+  "approve_phrase": "C4R-R_PULSE60-S2-R2-ID1",
+  "session": "S2",
+  "repeat": 2,
+  "start_probe": 1510,
+  "command_role": "R",
+  "command_description": "C3 command pulse_amp60_dir-1 after pre-positioning",
+  "time": "2026-12-12T01:57:20"
+}

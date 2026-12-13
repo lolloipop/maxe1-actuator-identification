@@ -1,0 +1,13 @@
+condition,b1_N30_holm12_first_pct,b1_N30_unadj_pct,b1_N60_holm12_first_pct,b1_N60_unadj_pct,b1_v4_obs_eig_minus_maxstep_pct,aulc_N30_holm12_first_pct,aulc_N30_unadj_pct,aulc_N60_holm12_first_pct,aulc_N60_unadj_pct,aulc_v4_obs_eig_minus_maxstep_pct
+N1_high_noise,14.5,11.0,10.3,7.8,12.7,2.5,1.9,1.8,1.3,1.1
+S0_nominal,44.6,33.7,31.6,23.9,43.3,5.7,4.3,4.1,3.1,5.3
+S1_rate_inactive,59.8,45.2,42.3,32.0,46.9,7.7,5.8,5.4,4.1,6.3
+S2_rate_low,56.5,42.7,39.9,30.2,-54.4,22.5,17.0,15.9,12.0,-36.7
+S3_slow_tau,1.1,0.8,0.8,0.6,-0.4,0.2,0.2,0.2,0.1,-0.2
+S4_long_delay,42.4,32.1,30.0,22.7,47.3,5.6,4.2,3.9,3.0,5.9
+S5_large_deadzone,23.1,17.4,16.3,12.3,8.9,2.9,2.2,2.1,1.6,0.9
+X1_quantized_lownoise,90.9,68.7,64.3,48.6,131.5,11.5,8.7,8.2,6.2,16.5
+X2_backlash,140.0,105.8,99.0,74.8,102.3,18.0,13.6,12.7,9.6,12.7
+X3_second_order,15.0,11.3,10.6,8.0,19.7,2.3,1.7,1.6,1.2,-17.2
+X4_asymmetric_load,39.0,29.4,27.5,20.8,9.8,4.4,3.3,3.1,2.3,1.2
+X5_accel_limit,32.8,24.8,23.2,17.5,35.2,3.2,2.4,2.3,1.7,-6.4

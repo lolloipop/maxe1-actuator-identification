@@ -1,0 +1,191 @@
+{
+ "label": "OFFLINE_SYNTHETIC (hand-chosen hypothetical plants; NOT robot data, NOT evidence of a mechanism)",
+ "reps": 1000,
+ "started": "2026-12-13T00:26:21",
+ "results": {
+  "V|H_GF": {
+   "expected": {
+    "H_V1_rate_follows_setting [primary]": true,
+    "H_V2_static_offsets_unchanged [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.0,
+    "session_F_sd": 0.0,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 0.3,
+    "interval_s": 0.05,
+    "jitter_sd": 0.009,
+    "stall_p": 0.0,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.03,
+    "start_spread": 0.5
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_V1_rate_follows_setting [primary]": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961732414543059,
+      1.0
+     ],
+     "expected": true,
+     "correct_rate": 1.0
+    },
+    "H_V2_static_offsets_unchanged [secondary]": {
+     "supported_rate": 0.963,
+     "wilson95": [
+      0.9494176023951937,
+      0.9730388191914936
+     ],
+     "expected": true,
+     "correct_rate": 0.963
+    }
+   },
+   "seconds": 83.1
+  },
+  "V|H_GF+nuisance": {
+   "expected": {
+    "H_V1_rate_follows_setting [primary]": true,
+    "H_V2_static_offsets_unchanged [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_V1_rate_follows_setting [primary]": {
+     "supported_rate": 0.994,
+     "wilson95": [
+      0.9869718316826028,
+      0.9972473308742513
+     ],
+     "expected": true,
+     "correct_rate": 0.994
+    },
+    "H_V2_static_offsets_unchanged [secondary]": {
+     "supported_rate": 0.761,
+     "wilson95": [
+      0.7336003715828546,
+      0.786402060456293
+     ],
+     "expected": true,
+     "correct_rate": 0.761
+    }
+   },
+   "seconds": 107.4
+  },
+  "V|rate_15pct_slower": {
+   "expected": {
+    "H_V1_rate_follows_setting [primary]": false,
+    "H_V2_static_offsets_unchanged [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.0,
+    "session_F_sd": 0.0,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 0.85,
+    "soft_sat": false,
+    "noise_ticks": 0.3,
+    "interval_s": 0.05,
+    "jitter_sd": 0.009,
+    "stall_p": 0.0,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.03,
+    "start_spread": 0.5
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_V1_rate_follows_setting [primary]": {
+     "supported_rate": 0.0,
+     "wilson95": [
+      2.168404344971009e-19,
+      0.0038267585456940676
+     ],
+     "expected": false,
+     "correct_rate": 1.0
+    },
+    "H_V2_static_offsets_unchanged [secondary]": {
+     "supported_rate": 0.962,
+     "wilson95": [
+      0.9482730795448419,
+      0.9721909955589366
+     ],
+     "expected": true,
+     "correct_rate": 0.962
+    }
+   },
+   "seconds": 48.5
+  }
+ },
+ "updated": "2026-12-13T00:30:20"
+}

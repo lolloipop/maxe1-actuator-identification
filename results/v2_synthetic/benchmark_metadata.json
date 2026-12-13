@@ -1,0 +1,116 @@
+{
+  "label": "SYNTHETIC NUMERICAL SERVO; NOT MAX-E1 MEASUREMENTS",
+  "seeds": 20,
+  "budget": 8,
+  "candidate_count": 12,
+  "independent_test_families": [
+    "chirp",
+    "multi_step"
+  ],
+  "adaptation_common_pre_shift_history": true,
+  "adaptation_budget0_common_across_methods": true,
+  "selection_never_accesses_candidate_q": true,
+  "no_repeated_candidates": true,
+  "method_effect_final_rmse_proposed_minus_baselines": {
+    "fixed": {
+      "method_a": "proposed",
+      "method_b": "fixed",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": 0.0022629043994092436,
+      "bootstrap_ci95_deg": [
+        0.002097726391464985,
+        0.0024116509289973677
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "random": {
+      "method_a": "proposed",
+      "method_b": "random",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -0.010083258512585213,
+      "bootstrap_ci95_deg": [
+        -0.01626076318388196,
+        -0.004471916478156279
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "uniform": {
+      "method_a": "proposed",
+      "method_b": "uniform",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -0.002854260744930115,
+      "bootstrap_ci95_deg": [
+        -0.0029663902169972936,
+        -0.0027491289355375467
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "disagreement": {
+      "method_a": "proposed",
+      "method_b": "disagreement",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -7.216449660063518e-17,
+      "bootstrap_ci95_deg": [
+        -1.887379141862766e-16,
+        0.0
+      ],
+      "direction": "negative means method_a has lower error"
+    }
+  },
+  "adaptation_effect_proposed_minus_baselines": {
+    "fixed": {
+      "method_a": "proposed",
+      "method_b": "fixed",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -0.03438991100364648,
+      "bootstrap_ci95_deg": [
+        -0.03477535706531414,
+        -0.03402374264650509
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "random": {
+      "method_a": "proposed",
+      "method_b": "random",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -0.04163721216033135,
+      "bootstrap_ci95_deg": [
+        -0.05434610621497494,
+        -0.030252020289125197
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "uniform": {
+      "method_a": "proposed",
+      "method_b": "uniform",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": -0.020726154281317567,
+      "bootstrap_ci95_deg": [
+        -0.020990124884338778,
+        -0.020439539627853096
+      ],
+      "direction": "negative means method_a has lower error"
+    },
+    "disagreement": {
+      "method_a": "proposed",
+      "method_b": "disagreement",
+      "n_paired_seeds": 20,
+      "mean_rmse_difference_deg": 0.0017089238030962629,
+      "bootstrap_ci95_deg": [
+        0.001036666117054241,
+        0.0023957696832945558
+      ],
+      "direction": "negative means method_a has lower error"
+    }
+  },
+  "ablation_status": "not run; no ablation claims",
+  "limitations": [
+    "toy dynamics, not MAX-E1",
+    "M1 model misspecified by delay and deadzone",
+    "bootstrap ensemble is heuristic",
+    "candidate pool small",
+    "independent synthetic seeds do not replicate independent physical sessions",
+    "t confidence intervals describe variation over simulator seeds only"
+  ],
+  "claim": "Outcome may support or contradict proposed acquisition. No post-hoc manipulation."
+}

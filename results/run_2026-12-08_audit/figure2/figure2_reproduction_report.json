@@ -1,0 +1,14 @@
+{
+ "label": "Figure 2 reproduction, OFFLINE_SYNTHETIC",
+ "source_csv": "results\\run_2026-12-06\\v3_synthetic\\curves_PER_SEED_SYNTHETIC.csv",
+ "n_seeds": 30,
+ "ci_method": "mean +/- t(0.975, n-1) * sd / sqrt(n) over seeds",
+ "rows_compared_with_saved_summary": 162,
+ "max_abs_diff_vs_saved_summary": 2.220446049250313e-16,
+ "statistics_json_table_cells_checked": 90,
+ "statistics_json_table_max_abs_diff_4dp": 0.0,
+ "ci_lower_bounds_nonpositive_on_log_axis": 0,
+ "replica_png_shape_equal": true,
+ "replica_png_max_pixel_diff": 0.0,
+ "supplementary_figure": "FigureS1_with_posthoc_amplitude_baselines_SYNTHETIC (EXPLORATORY_POST_HOC)"
+}

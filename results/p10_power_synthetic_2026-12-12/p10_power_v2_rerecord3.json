@@ -1,0 +1,405 @@
+{
+ "label": "OFFLINE_SYNTHETIC (hand-chosen hypothetical plants; NOT robot data, NOT evidence of a mechanism)",
+ "reps": 1000,
+ "started": "2026-12-12T23:52:20",
+ "results": {
+  "A1|H_GF+nuisance": {
+   "expected": {
+    "H_A1b_raise_stalls_lower_unaffected [primary]": true,
+    "H_A1c_threshold_in_40_50 [primary]": true,
+    "H_A1a_offset_unchanged_far_above_threshold [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_A1b_raise_stalls_lower_unaffected [primary]": {
+     "supported_rate": 0.967,
+     "wilson95": [
+      0.9540187354146313,
+      0.9764070721036903
+     ],
+     "expected": true,
+     "correct_rate": 0.967
+    },
+    "H_A1c_threshold_in_40_50 [primary]": {
+     "supported_rate": 0.999,
+     "wilson95": [
+      0.9943574413400738,
+      0.9998234536313233
+     ],
+     "expected": true,
+     "correct_rate": 0.999
+    },
+    "H_A1a_offset_unchanged_far_above_threshold [secondary]": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961732414543059,
+      1.0
+     ],
+     "expected": true,
+     "correct_rate": 1.0
+    }
+   },
+   "seconds": 446.2
+  },
+  "A2|gravity_20deg+nuisance": {
+   "expected": {
+    "H_A2b_c_larger_in_high_range [primary]": true,
+    "H_A2a_h_same_in_both_ranges [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.006000000000000005,
+   "decisions": {
+    "H_A2b_c_larger_in_high_range [primary]": {
+     "supported_rate": 0.5764587525150905,
+     "wilson95": [
+      0.5455046043901454,
+      0.6068242036054762
+     ],
+     "expected": true,
+     "correct_rate": 0.5764587525150905
+    },
+    "H_A2a_h_same_in_both_ranges [secondary]": {
+     "supported_rate": 0.8199195171026157,
+     "wilson95": [
+      0.7948144633731662,
+      0.8425613385032509
+     ],
+     "expected": true,
+     "correct_rate": 0.8199195171026157
+    }
+   },
+   "seconds": 256.4
+  },
+  "M|gravity_+2.4+nuisance+drift": {
+   "expected": {
+    "H_M1_c_increases_with_mass [primary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.05,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_M1_c_increases_with_mass [primary]": {
+     "supported_rate": 0.998,
+     "wilson95": [
+      0.9927371920716791,
+      0.9994513564168096
+     ],
+     "expected": true,
+     "correct_rate": 0.998
+    }
+   },
+   "seconds": 184.2
+  },
+  "V|H_GF+nuisance": {
+   "expected": {
+    "H_V1_rate_follows_setting [primary]": true,
+    "H_V2_static_offsets_unchanged [secondary]": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0,
+   "decisions": {
+    "H_V1_rate_follows_setting [primary]": {
+     "supported_rate": 0.653,
+     "wilson95": [
+      0.6229619704163657,
+      0.681867041468652
+     ],
+     "expected": true,
+     "correct_rate": 0.653
+    },
+    "H_V2_static_offsets_unchanged [secondary]": {
+     "supported_rate": 0.761,
+     "wilson95": [
+      0.7336003715828546,
+      0.786402060456293
+     ],
+     "expected": true,
+     "correct_rate": 0.761
+    }
+   },
+   "seconds": 107.6
+  },
+  "B|H_GF+nuisance": {
+   "expected": {
+    "P1": true,
+    "P2": true
+   },
+   "plant": {
+    "G0": 4.5,
+    "theta1500_deg": 20.0,
+    "G_per_gram": 0.06,
+    "offset_c": 0.0,
+    "spring_k": 0.0,
+    "spring_q0": 1500.0,
+    "F": 3.9,
+    "F_asym": 0.0,
+    "F_per_100_ticks": 0.0,
+    "mu_load": 0.0,
+    "F_move_sd": 0.8,
+    "F_run_sd": 0.2,
+    "session_G_sd": 0.4,
+    "session_F_sd": 0.3,
+    "drift_G_per_run": 0.0,
+    "tau_s": 0.03,
+    "latency_s": 0.0,
+    "rate_scale": 1.0,
+    "soft_sat": false,
+    "noise_ticks": 1.0,
+    "interval_s": 0.05,
+    "jitter_sd": 0.0095,
+    "stall_p": 0.002,
+    "comm_s": [
+     0.003,
+     0.008
+    ],
+    "probe_shift_p": 0.1,
+    "start_spread": 1.0
+   },
+   "n": 1000,
+   "max_rerecords": 3,
+   "incomplete_rate": 0.0010000000000000009,
+   "decisions": {
+    "P1": {
+     "supported_rate": 0.8848848848848849,
+     "wilson95": [
+      0.8636022268414557,
+      0.9032188825070208
+     ],
+     "expected": true,
+     "correct_rate": 0.8848848848848849
+    },
+    "P2": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": true,
+     "correct_rate": 1.0
+    },
+    "S1": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "S2": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "S3": {
+     "supported_rate": 0.9819819819819819,
+     "wilson95": [
+      0.9716986250008072,
+      0.9885728032210169
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "S4": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "N1": {
+     "supported_rate": 0.3563563563563564,
+     "wilson95": [
+      0.32726020752667384,
+      0.3865529805318271
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "N2": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "N3": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "N4": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "P1_robust": {
+     "supported_rate": 0.9719719719719719,
+     "wilson95": [
+      0.9597899048017231,
+      0.9805381915774878
+     ],
+     "expected": null,
+     "correct_rate": null
+    },
+    "P2_robust": {
+     "supported_rate": 1.0,
+     "wilson95": [
+      0.9961694255385278,
+      0.9999999999999998
+     ],
+     "expected": null,
+     "correct_rate": null
+    }
+   },
+   "P1_mean_average": -0.10126199105208468,
+   "P2_mean_average": -2.851716678800012,
+   "seconds": 1038.2
+  }
+ },
+ "updated": "2026-12-13T00:26:13"
+}

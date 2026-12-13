@@ -1,0 +1,3 @@
+# Store every file byte-for-byte. The raw CSVs, frozen code and pre-registrations are
+# verified by SHA-256, so Git must not convert line endings.
+* -text

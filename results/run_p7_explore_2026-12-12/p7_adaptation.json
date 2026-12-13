@@ -1,0 +1,427 @@
+{
+  "label": "REAL_HARDWARE data; EXPLORATORY_POSTHOC analysis (not pre-registered)",
+  "note": "Run after the one confirmatory C4/R analysis. Not evidence of autonomous self-calibration.",
+  "fixed_params_source": "results\\run_real_v2\\real_v2_report.json",
+  "fixed_theta": {
+    "M2": [
+      0.02,
+      1,
+      1.3125,
+      471.0004629590036
+    ],
+    "M2a": [
+      0.020000000001522057,
+      1,
+      0.0005785314243066108,
+      5.615461160039273,
+      467.7106175880579,
+      0.0
+    ],
+    "M2b": [
+      0.020000000317340175,
+      1,
+      2.0306084536758804,
+      2.0306084536758804,
+      467.638232126887,
+      3.535685938635888
+    ]
+  },
+  "n_used": {
+    "S1": 17,
+    "S2": 17
+  },
+  "B_online_bias_M2b": {
+    "S1": {
+      "runs": [
+        {
+          "file": "c4r_R_R_step110_S1_r1_axis1_20261212_011329_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 0.0,
+          "rmse_fixed_deg": 0.32658258452444044,
+          "rmse_adapted_deg": 0.32658258452444044
+        },
+        {
+          "file": "c4r_C4_multisine_S1_r1_axis1_20261212_011508_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "multisine",
+          "bias_offset_used": 1.2539538897280031,
+          "rmse_fixed_deg": 0.28697166342514135,
+          "rmse_adapted_deg": 0.27124463171908275
+        },
+        {
+          "file": "c4r_C4_small_steps_S1_r1_axis1_20261212_011739_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "small_steps",
+          "bias_offset_used": 1.1709456716699425,
+          "rmse_fixed_deg": 0.20126725309645296,
+          "rmse_adapted_deg": 0.2041210912780096
+        },
+        {
+          "file": "c4r_R_R_step110_S1_r2_axis1_20261212_011832_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 1.0048766450583828,
+          "rmse_fixed_deg": 0.2528648765720065,
+          "rmse_adapted_deg": 0.2379627740290309
+        },
+        {
+          "file": "c4r_R_R_sine110_S1_r1_axis1_20261212_011915_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 1.017234400698663,
+          "rmse_fixed_deg": 0.4085657503451616,
+          "rmse_adapted_deg": 0.3894211865135751
+        },
+        {
+          "file": "c4r_R_R_step110_S1_r3_axis1_20261212_011958_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 1.064311920717241,
+          "rmse_fixed_deg": 0.25420420282833467,
+          "rmse_adapted_deg": 0.23666448848625316
+        },
+        {
+          "file": "c4r_R_R_sine110_S1_r2_axis1_20261212_012041_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 1.0601640147124876,
+          "rmse_fixed_deg": 0.40825600589735034,
+          "rmse_adapted_deg": 0.38915110701595457
+        },
+        {
+          "file": "c4r_C4_fast_sine_S1_r1_axis1_20261212_012209_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "fast_sine",
+          "bias_offset_used": 1.0891772984233834,
+          "rmse_fixed_deg": 0.3652215927066824,
+          "rmse_adapted_deg": 0.368943810795011
+        },
+        {
+          "file": "c4r_C4_random_steps_S1_r1_axis1_20261212_012302_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "random_steps",
+          "bias_offset_used": 1.0415044629550918,
+          "rmse_fixed_deg": 0.3150381127786655,
+          "rmse_adapted_deg": 0.3022232886036851
+        },
+        {
+          "file": "c4r_R_R_pulse60_S1_r1_axis1_20261212_012352_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 1.0454306624915854,
+          "rmse_fixed_deg": 0.17061213430385427,
+          "rmse_adapted_deg": 0.19986512052062486
+        },
+        {
+          "file": "c4r_C4_ramps_S1_r1_axis1_20261212_012435_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "ramps",
+          "bias_offset_used": 0.992251968970048,
+          "rmse_fixed_deg": 0.23849669966146209,
+          "rmse_adapted_deg": 0.20293711184705682
+        },
+        {
+          "file": "c4r_C4_chirp_S1_r1_axis1_20261212_012527_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "chirp",
+          "bias_offset_used": 1.0334160828243093,
+          "rmse_fixed_deg": 0.3464782014970782,
+          "rmse_adapted_deg": 0.3396734610370589
+        },
+        {
+          "file": "c4r_R_R_pulse60_S1_r2_axis1_20261212_012617_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 1.0189300177037148,
+          "rmse_fixed_deg": 0.16864232251697478,
+          "rmse_adapted_deg": 0.18568834588808167
+        },
+        {
+          "file": "c4r_C4_stair_mixed_S1_r1_axis1_20261212_012659_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "stair_mixed",
+          "bias_offset_used": 0.9927727750276664,
+          "rmse_fixed_deg": 0.21795346999284582,
+          "rmse_adapted_deg": 0.22163303424702394
+        },
+        {
+          "file": "c4r_C4_slow_sine_S1_r1_axis1_20261212_012757_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "slow_sine",
+          "bias_offset_used": 0.9649635241762844,
+          "rmse_fixed_deg": 0.22536114191890183,
+          "rmse_adapted_deg": 0.19591796229054684
+        },
+        {
+          "file": "c4r_R_R_pulse60_S1_r3_axis1_20261212_012847_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 0.9859656151695375,
+          "rmse_fixed_deg": 0.1742699933853788,
+          "rmse_adapted_deg": 0.20821907744493545
+        },
+        {
+          "file": "c4r_R_R_sine110_S1_r3_axis1_20261212_012929_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 0.9491763686725998,
+          "rmse_fixed_deg": 0.39687673085022923,
+          "rmse_adapted_deg": 0.37404192512771456
+        }
+      ],
+      "per_run_best_offsets": [
+        1.2539538897280031,
+        1.0879374536118815,
+        0.6727385918352636,
+        1.0543076676195038,
+        1.252622000791552,
+        1.0394244846887204,
+        1.2632570006887576,
+        0.707794614677052,
+        1.0768402587835335,
+        0.5136437272762107,
+        1.4450572213669233,
+        0.8595833013771742,
+        0.6788858629150859,
+        0.6034432631083175,
+        1.2799948890750819,
+        0.3973376712185356,
+        1.4224486011198152
+      ],
+      "mean_diff_deg_excl_first": -0.006460733433304701,
+      "n_adapted_better": 10,
+      "n": 16
+    },
+    "S2": {
+      "runs": [
+        {
+          "file": "c4r_R_R_step110_S2_r1_axis1_20261212_014755_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 0.0,
+          "rmse_fixed_deg": 0.31494648365700056,
+          "rmse_adapted_deg": 0.31494648365700056
+        },
+        {
+          "file": "c4r_C4_stair_mixed_S2_r1_axis1_20261212_014838_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "stair_mixed",
+          "bias_offset_used": 1.3888741550327988,
+          "rmse_fixed_deg": 0.22509470953985425,
+          "rmse_adapted_deg": 0.2395201203612024
+        },
+        {
+          "file": "c4r_R_R_sine110_S2_r1_axis1_20261212_014929_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 0.990628490965749,
+          "rmse_fixed_deg": 0.38047580457831026,
+          "rmse_adapted_deg": 0.35716973562706344
+        },
+        {
+          "file": "c4r_C4_slow_sine_S2_r1_axis1_20261212_015011_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "slow_sine",
+          "bias_offset_used": 1.1211777136585999,
+          "rmse_fixed_deg": 0.22011397160795984,
+          "rmse_adapted_deg": 0.18751063053781833
+        },
+        {
+          "file": "c4r_C4_chirp_S2_r1_axis1_20261212_015101_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "chirp",
+          "bias_offset_used": 1.1634491882131286,
+          "rmse_fixed_deg": 0.32559221472212957,
+          "rmse_adapted_deg": 0.31863491264237026
+        },
+        {
+          "file": "c4r_C4_fast_sine_S2_r1_axis1_20261212_015150_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "fast_sine",
+          "bias_offset_used": 1.1147043097670017,
+          "rmse_fixed_deg": 0.36719602999844075,
+          "rmse_adapted_deg": 0.3654646337866123
+        },
+        {
+          "file": "c4r_R_R_sine110_S2_r2_axis1_20261212_015240_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 1.0722150325772202,
+          "rmse_fixed_deg": 0.3760151192250547,
+          "rmse_adapted_deg": 0.35512586924061046
+        },
+        {
+          "file": "c4r_R_R_sine110_S2_r3_axis1_20261212_015323_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_sine110",
+          "bias_offset_used": 1.1083770646898896,
+          "rmse_fixed_deg": 0.38751887505298965,
+          "rmse_adapted_deg": 0.3626985683701385
+        },
+        {
+          "file": "c4r_R_R_pulse60_S2_r1_axis1_20261212_015406_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 1.1432504555282195,
+          "rmse_fixed_deg": 0.19311421128932924,
+          "rmse_adapted_deg": 0.23047871096221023
+        },
+        {
+          "file": "c4r_R_R_step110_S2_r2_axis1_20261212_015449_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 1.0690054798034991,
+          "rmse_fixed_deg": 0.31708176988350106,
+          "rmse_adapted_deg": 0.2973267267123609
+        },
+        {
+          "file": "c4r_R_R_step110_S2_r3_axis1_20261212_015532_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_step110",
+          "bias_offset_used": 1.0887845300291663,
+          "rmse_fixed_deg": 0.32269870301586806,
+          "rmse_adapted_deg": 0.2949885178675387
+        },
+        {
+          "file": "c4r_C4_ramps_S2_r1_axis1_20261212_015614_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "ramps",
+          "bias_offset_used": 1.1214018278351943,
+          "rmse_fixed_deg": 0.24695353934419453,
+          "rmse_adapted_deg": 0.2061146718950298
+        },
+        {
+          "file": "c4r_R_R_pulse60_S2_r2_axis1_20261212_015711_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 1.155647969067809,
+          "rmse_fixed_deg": 0.17510039099742014,
+          "rmse_adapted_deg": 0.21377707362640397
+        },
+        {
+          "file": "c4r_C4_small_steps_S2_r1_axis1_20261212_015754_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "small_steps",
+          "bias_offset_used": 1.101982197944581,
+          "rmse_fixed_deg": 0.20579236254272634,
+          "rmse_adapted_deg": 0.20317572919041368
+        },
+        {
+          "file": "c4r_R_R_pulse60_S2_r3_axis1_20261212_015846_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "R_pulse60",
+          "bias_offset_used": 1.077838352927006,
+          "rmse_fixed_deg": 0.18674323720796135,
+          "rmse_adapted_deg": 0.2241524020813794
+        },
+        {
+          "file": "c4r_C4_multisine_S2_r1_axis1_20261212_015929_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "multisine",
+          "bias_offset_used": 1.0339106818511394,
+          "rmse_fixed_deg": 0.2794893935722377,
+          "rmse_adapted_deg": 0.25911427358355665
+        },
+        {
+          "file": "c4r_C4_random_steps_S2_r1_axis1_20261212_020019_REAL_HARDWARE_UNREVIEWED.csv",
+          "command": "random_steps",
+          "bias_offset_used": 1.044765303307068,
+          "rmse_fixed_deg": 0.303822316330214,
+          "rmse_adapted_deg": 0.3017491168478089
+        }
+      ],
+      "per_run_best_offsets": [
+        1.3888741550327988,
+        0.5923828268986991,
+        1.3822761590443016,
+        1.2902636118767146,
+        0.9197247959824947,
+        0.8597686466283124,
+        1.3253492573659051,
+        1.387364191396529,
+        0.4750456740057367,
+        1.2667959820601695,
+        1.4475748058954743,
+        1.5323555226265697,
+        0.4579929444658462,
+        0.7639683676985273,
+        0.418923286789009,
+        1.2075846251460032,
+        0.769814627457093
+      ],
+      "mean_diff_deg_excl_first": -0.005987559723479594,
+      "n_adapted_better": 12,
+      "n": 16
+    }
+  },
+  "A_cross_session_refit": {
+    "train_S1_test_S2": {
+      "fit_seconds": 1049.4,
+      "refit_theta": {
+        "M2": [
+          0.05208146622863731,
+          0,
+          2.9375,
+          337.4457927022846
+        ],
+        "M2a": [
+          0.041208141353461646,
+          0,
+          1.1529701512474281e-11,
+          8.923104850267118,
+          332.1174074567994,
+          0.0
+        ],
+        "M2b": [
+          0.04502095856486026,
+          0,
+          3.95063950843209,
+          3.95063950843209,
+          334.69846518345844,
+          4.7691143408075645
+        ]
+      },
+      "models": {
+        "M2": {
+          "fixed_mean_rmse_deg": 0.4756139959885569,
+          "refit_mean_rmse_deg": 0.47441068663985664,
+          "mean_diff_deg": -0.0012033093487003616,
+          "n_refit_better": 11,
+          "n": 17
+        },
+        "M2a": {
+          "fixed_mean_rmse_deg": 0.30329853345763796,
+          "refit_mean_rmse_deg": 0.24198644282808743,
+          "mean_diff_deg": -0.061312090629550564,
+          "n_refit_better": 13,
+          "n": 17
+        },
+        "M2b": {
+          "fixed_mean_rmse_deg": 0.28398524309207007,
+          "refit_mean_rmse_deg": 0.2348769683724133,
+          "mean_diff_deg": -0.04910827471965685,
+          "n_refit_better": 13,
+          "n": 17
+        }
+      }
+    },
+    "train_S2_test_S1": {
+      "fit_seconds": 291.4,
+      "refit_theta": {
+        "M2": [
+          0.05190031654671068,
+          0,
+          3.125,
+          337.4457927022846
+        ],
+        "M2a": [
+          0.04236925203308197,
+          0,
+          0.0005192806533756449,
+          9.165405412631294,
+          333.0107592187624,
+          0.0
+        ],
+        "M2b": [
+          0.04608659702470597,
+          0,
+          4.084364632540375,
+          4.084364632540375,
+          335.3881262426607,
+          4.875710287242383
+        ]
+      },
+      "models": {
+        "M2": {
+          "fixed_mean_rmse_deg": 0.47174943170135075,
+          "refit_mean_rmse_deg": 0.46712261891504314,
+          "mean_diff_deg": -0.004626812786307588,
+          "n_refit_better": 12,
+          "n": 17
+        },
+        "M2a": {
+          "fixed_mean_rmse_deg": 0.3014679825886755,
+          "refit_mean_rmse_deg": 0.24570400233860318,
+          "mean_diff_deg": -0.055763980250072336,
+          "n_refit_better": 9,
+          "n": 17
+        },
+        "M2b": {
+          "fixed_mean_rmse_deg": 0.2798625139000565,
+          "refit_mean_rmse_deg": 0.2384928622378773,
+          "mean_diff_deg": -0.041369651662179256,
+          "n_refit_better": 10,
+          "n": 17
+        }
+      }
+    }
+  }
+}

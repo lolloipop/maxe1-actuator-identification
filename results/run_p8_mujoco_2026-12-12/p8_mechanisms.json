@@ -1,0 +1,176 @@
+{
+  "label": "MUJOCO_ENGINE_ABSTRACT_NOT_MAXE1",
+  "mujoco_version": "4.1.0",
+  "note": "Abstract hinge; magnitudes chosen, not identified. Shows mechanism families only; not the real cause.",
+  "params": {
+    "kp_Nm_per_rad": 12.790251452264396,
+    "frictionloss_Nm": 0.07848000000000002,
+    "damping": 0.2611793912468532,
+    "gravity_torque_Nm": 0.09810000000000002,
+    "load_ticks": 5.0,
+    "friction_ticks": 4.0,
+    "profile_ticks_s": 468.99199999999996,
+    "force_limit_ticks": 53.0,
+    "solreffriction": "0.001 1"
+  },
+  "real_reference_C4": {
+    "mean_down_ticks": 8.53,
+    "mean_up_ticks": 0.93,
+    "level_1500": {
+      "e_down": 7.86,
+      "e_up": 1.38
+    }
+  },
+  "variants": {
+    "none": {
+      "n_down": 17,
+      "n_up": 21,
+      "mean_down_ticks": 0.0,
+      "mean_up_ticks": 0.0,
+      "diff_ticks": 0.0,
+      "level_decomposition": {
+        "1450": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 0.0,
+          "e_up": 0.0,
+          "mean_ticks": 0.0,
+          "half_diff_ticks": 0.0
+        },
+        "1500": {
+          "n_down": 7,
+          "n_up": 8,
+          "e_down": 0.0,
+          "e_up": 0.0,
+          "mean_ticks": 0.0,
+          "half_diff_ticks": 0.0
+        },
+        "1550": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 0.0,
+          "e_up": 0.0,
+          "mean_ticks": 0.0,
+          "half_diff_ticks": 0.0
+        }
+      }
+    },
+    "load": {
+      "n_down": 17,
+      "n_up": 21,
+      "mean_down_ticks": 5.0,
+      "mean_up_ticks": 5.0,
+      "diff_ticks": 0.0,
+      "level_decomposition": {
+        "1450": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 5.0,
+          "e_up": 5.0,
+          "mean_ticks": 5.0,
+          "half_diff_ticks": 0.0
+        },
+        "1500": {
+          "n_down": 7,
+          "n_up": 8,
+          "e_down": 5.0,
+          "e_up": 5.0,
+          "mean_ticks": 5.0,
+          "half_diff_ticks": 0.0
+        },
+        "1550": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 5.0,
+          "e_up": 5.0,
+          "mean_ticks": 5.0,
+          "half_diff_ticks": 0.0
+        }
+      }
+    },
+    "friction": {
+      "n_down": 17,
+      "n_up": 21,
+      "mean_down_ticks": 2.9411764705882355,
+      "mean_up_ticks": -2.619047619047619,
+      "diff_ticks": 5.560224089635854,
+      "level_decomposition": {
+        "1450": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 3.0,
+          "e_up": -3.0,
+          "mean_ticks": 0.0,
+          "half_diff_ticks": 3.0
+        },
+        "1500": {
+          "n_down": 7,
+          "n_up": 8,
+          "e_down": 2.7142857142857144,
+          "e_up": -2.25,
+          "mean_ticks": 0.2321428571428572,
+          "half_diff_ticks": 2.482142857142857
+        },
+        "1550": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 3.0,
+          "e_up": -2.0,
+          "mean_ticks": 0.5,
+          "half_diff_ticks": 2.5
+        }
+      }
+    },
+    "load+friction": {
+      "n_down": 17,
+      "n_up": 21,
+      "mean_down_ticks": 7.823529411764706,
+      "mean_up_ticks": 2.380952380952381,
+      "diff_ticks": 5.442577030812325,
+      "level_decomposition": {
+        "1450": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 8.0,
+          "e_up": 2.0,
+          "mean_ticks": 5.0,
+          "half_diff_ticks": 3.0
+        },
+        "1500": {
+          "n_down": 7,
+          "n_up": 8,
+          "e_down": 7.714285714285714,
+          "e_up": 2.75,
+          "mean_ticks": 5.232142857142858,
+          "half_diff_ticks": 2.482142857142857
+        },
+        "1550": {
+          "n_down": 1,
+          "n_up": 1,
+          "e_down": 7.0,
+          "e_up": 3.0,
+          "mean_ticks": 5.0,
+          "half_diff_ticks": 2.0
+        }
+      }
+    }
+  },
+  "friction_variant_sensitivity_to_solreffriction": {
+    "default": {
+      "mean_down_ticks": 0.0,
+      "mean_up_ticks": 0.0
+    },
+    "0.02 1": {
+      "mean_down_ticks": 0.0,
+      "mean_up_ticks": 0.0
+    },
+    "0.005 1": {
+      "mean_down_ticks": 0.6470588235294118,
+      "mean_up_ticks": -0.38095238095238093
+    },
+    "0.001 1": {
+      "mean_down_ticks": 2.9411764705882355,
+      "mean_up_ticks": -2.619047619047619
+    }
+  }
+}

@@ -1,0 +1,13 @@
+DEV seeds 5000-5001, budget-0 SNIS: two independent RNG streams; label OFFLINE_SYNTHETIC DEV_ONLY
+S0_nominal               5000 ESS   345.3   308.4 | mean lograte 7.171 7.209 | sd 0.899 0.913 | retried False,False
+S0_nominal               5001 ESS   275.6   277.5 | mean lograte 6.064 6.165 | sd 0.939 0.970 | retried False,False
+S1_rate_inactive         5000 ESS   313.1   321.2 | mean lograte 7.193 7.199 | sd 0.909 0.914 | retried False,False
+S1_rate_inactive         5001 ESS   314.1   320.1 | mean lograte 6.096 6.029 | sd 0.999 0.980 | retried False,False
+S2_rate_low              5000 ESS   334.0   285.2 | mean lograte 7.167 7.121 | sd 0.907 0.815 | retried False,False
+S2_rate_low              5001 ESS   312.8   286.1 | mean lograte 6.075 6.081 | sd 0.980 0.982 | retried False,False
+S4_long_delay            5000 ESS   620.1   620.3 | mean lograte 7.111 7.148 | sd 0.900 0.877 | retried True,True
+S4_long_delay            5001 ESS   573.2   564.8 | mean lograte 7.077 7.008 | sd 0.961 0.897 | retried True,True
+X1_quantized_lownoise    5000 ESS   531.3   581.4 | mean lograte 7.220 7.099 | sd 0.878 0.885 | retried True,True
+X1_quantized_lownoise    5001 ESS   558.9   547.6 | mean lograte 7.113 7.141 | sd 0.902 0.932 | retried True,True
+X3_second_order          5000 ESS   135.8   139.7 | mean lograte 5.279 5.280 | sd 0.012 0.014 | retried True,True
+X3_second_order          5001 ESS   170.3   164.6 | mean lograte 5.538 5.538 | sd 0.022 0.021 | retried True,True

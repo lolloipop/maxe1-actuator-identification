@@ -1,0 +1,18 @@
+       comparison n_better/tied/worse  mean_diff_deg  median_diff_deg  cohens_dz  rank_biserial  rel_change_pct               boot95 p_raw_zsplit holm_rank_x_mult   p_holm                     verdict
+      eig - fixed              30/0/0       -0.07522         -0.08111     -2.823         -1.000          -51.62 [-0.08408, -0.06517]     1.86e-09              1x4 7.45e-09                  eig better
+     eig - random              26/0/4       -0.05891         -0.02609     -0.723         -0.918          -45.52 [-0.08955, -0.03383]     5.72e-07              3x2 1.14e-06                  eig better
+    eig - uniform              30/0/0       -0.06868         -0.07617     -2.621         -1.000          -49.34  [-0.07735, -0.0589]     1.86e-09              2x3 7.45e-09                  eig better
+eig - uncertainty             11/14/5       -0.00299          0.00000     -0.529         -0.721           -4.07  [-0.0051, -0.00117]       0.0581              4x1   0.0581 no evidence of a difference
+
+SENSITIVITY (raw, unadjusted) p for eig - uncertainty:
+{
+ "wilcoxon_zsplit": 0.058138573793516876,
+ "wilcoxon_wilcox": 0.011285575373529621,
+ "wilcoxon_pratt": 0.04758324845698235,
+ "wilcoxon_wilcox_exact": 0.009185791015625,
+ "sign_test_binomial": 0.210113525390625,
+ "paired_t": 0.007110577086795862,
+ "signflip_permutation_mean": 0.00189208984375,
+ "signflip_permutation_method": "exact (2^16)"
+}
+identical eig/uncertainty selection sequences: {'A_scarce': 10, 'B_v2D0': 7, 'C_adapt': 10}

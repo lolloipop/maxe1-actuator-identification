@@ -1,0 +1,156 @@
+{
+  "config": {
+    "axis_id": 1,
+    "band_lo": 1150,
+    "band_hi": 1800,
+    "goal_pwm": 265,
+    "profile_velocity": 30,
+    "profile_accel": 0,
+    "interval_s": 0.05,
+    "abort_margin_ticks": 20,
+    "tracking_error_ticks": 150,
+    "tracking_error_s": 0.5,
+    "max_consecutive_comm_failures": 3,
+    "temp_abort_c": 55,
+    "temp_preflight_max_c": 45,
+    "servo_volt_abort_0p1v": 108,
+    "controller_volt_min_0p1v": 110,
+    "goal_present_max_diff": 2,
+    "other_ids": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  },
+  "plan": {
+    "stage": "G2-3",
+    "name": "step_amp60_dir-1",
+    "duration_s": 4.2,
+    "max_abs_offset": 60.0
+  },
+  "preflight": {
+    "pass": true,
+    "checks": {
+      "controller_in_manage_mode": true,
+      "controller_voltage_ok": true,
+      "position_control_mode": true,
+      "drive_mode_no_torque_on_by_goal": true,
+      "no_hardware_error": true,
+      "torque_off_at_start": true,
+      "block_read_ok": true,
+      "others_torque_off": true,
+      "plan_amplitude_within_cap": true,
+      "plan_duration_within_cap": true,
+      "goal_equals_present": true,
+      "start_leaves_room_for_plan": true,
+      "temperature_ok": true
+    },
+    "failed": []
+  },
+  "preflight_values": {
+    "controller_mode": 2,
+    "controller_voltage_0p1v": 124,
+    "operating_mode": 3,
+    "drive_mode": 0,
+    "hardware_error": 0,
+    "torque_enable": 0,
+    "others_torque": {
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0,
+      "6": 0,
+      "7": 0,
+      "8": 0,
+      "9": 0,
+      "10": 0,
+      "11": 0,
+      "12": 0
+    },
+    "plan_max_abs_offset": 60.0,
+    "required_start_window": [
+      1210.0,
+      1740.0
+    ]
+  },
+  "writes_attempted": true,
+  "start_position": 1265,
+  "stop_reason": "plan_completed",
+  "samples": 84,
+  "ok_samples": 84,
+  "torque_off": {
+    "attempts": 1,
+    "confirmed_off": true
+  },
+  "writes": [
+    {
+      "id": 1,
+      "addr": 100,
+      "value": 265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 112,
+      "value": 30,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 108,
+      "value": 0,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 1,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1205,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 116,
+      "value": 1265,
+      "ok": true,
+      "err": null
+    },
+    {
+      "id": 1,
+      "addr": 64,
+      "value": 0,
+      "ok": true,
+      "err": null
+    }
+  ],
+  "writes_count": 8,
+  "provenance": "REAL_HARDWARE_UNREVIEWED",
+  "csv": "gate2_G2-3_step_amp60_dir-1_axis1_20261211_135127_REAL_HARDWARE_UNREVIEWED.csv",
+  "approve_phrase": "G2-3-STEP-60-ID1",
+  "time": "2026-12-11T13:51:31"
+}

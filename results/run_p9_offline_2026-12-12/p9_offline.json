@@ -1,0 +1,691 @@
+{
+  "label": "EXPLORATORY_POSTHOC_OFFLINE (no new data; hypothesis-generating; not pre-registered)",
+  "run_at": "2026-12-12T13:09:52",
+  "A_decomposition_H_GF": {
+    "ID1_D0+C1+C2 (11 Dec)": {
+      "n_backward": 15,
+      "n_forward": 21,
+      "n_recordings": 25,
+      "s_backward_ticks": 7.533333333333333,
+      "s_forward_ticks": -0.2857142857142857,
+      "G_over_Kp_ticks": 3.9095238095238094,
+      "F_over_Kp_ticks": 3.623809523809524,
+      "G_over_Kp_CI95": [
+        3.6363474025974023,
+        4.252995770676692
+      ],
+      "F_over_Kp_CI95": [
+        3.3477842809364544,
+        3.9781638755980855
+      ],
+      "G_pwm_units": 19.547619047619047,
+      "F_pwm_units": 18.11904761904762
+    },
+    "ID1_C3 (11 Dec)": {
+      "n_backward": 6,
+      "n_forward": 9,
+      "n_recordings": 12,
+      "s_backward_ticks": 7.5,
+      "s_forward_ticks": -0.1111111111111111,
+      "G_over_Kp_ticks": 3.8055555555555554,
+      "F_over_Kp_ticks": 3.6944444444444446,
+      "G_over_Kp_CI95": [
+        3.4,
+        4.2715873015873
+      ],
+      "F_over_Kp_CI95": [
+        3.287878787878788,
+        4.1
+      ],
+      "G_pwm_units": 19.02777777777778,
+      "F_pwm_units": 18.47222222222222
+    },
+    "ID1_C4R_S1 (12 Dec)": {
+      "n_backward": 23,
+      "n_forward": 27,
+      "n_recordings": 17,
+      "s_backward_ticks": 8.434782608695652,
+      "s_forward_ticks": -0.9259259259259259,
+      "G_over_Kp_ticks": 4.680354267310789,
+      "F_over_Kp_ticks": 3.7544283413848634,
+      "G_over_Kp_CI95": [
+        4.4496826371826375,
+        5.113367224880383
+      ],
+      "F_over_Kp_CI95": [
+        3.3828461779448618,
+        4.043639331594707
+      ],
+      "G_pwm_units": 23.401771336553946,
+      "F_pwm_units": 18.772141706924316
+    },
+    "ID1_C4R_S2 (12 Dec)": {
+      "n_backward": 23,
+      "n_forward": 27,
+      "n_recordings": 17,
+      "s_backward_ticks": 8.956521739130435,
+      "s_forward_ticks": -0.7777777777777778,
+      "G_over_Kp_ticks": 4.867149758454107,
+      "F_over_Kp_ticks": 4.0893719806763285,
+      "G_over_Kp_CI95": [
+        4.574251930501931,
+        5.36875541125541
+      ],
+      "F_over_Kp_CI95": [
+        3.689016290726817,
+        4.469916879795396
+      ],
+      "G_pwm_units": 24.335748792270536,
+      "F_pwm_units": 20.446859903381643
+    },
+    "ID1_all": {
+      "n_backward": 67,
+      "n_forward": 84,
+      "n_recordings": 71,
+      "s_backward_ticks": 8.328358208955224,
+      "s_forward_ticks": -0.6309523809523809,
+      "G_over_Kp_ticks": 4.479655294953803,
+      "F_over_Kp_ticks": 3.8487029140014215,
+      "G_over_Kp_CI95": [
+        4.285720963301531,
+        4.691036811665786
+      ],
+      "F_over_Kp_CI95": [
+        3.6540056854752203,
+        4.03184960336733
+      ],
+      "G_pwm_units": 22.398276474769013,
+      "F_pwm_units": 19.243514570007108
+    },
+    "ID3_left_shoulder (12 Dec, exploratory, 4 recordings)": {
+      "n_backward": 5,
+      "n_forward": 5,
+      "n_recordings": 4,
+      "s_backward_ticks": 9.2,
+      "s_forward_ticks": -1.0,
+      "G_over_Kp_ticks": 5.1,
+      "F_over_Kp_ticks": 4.1,
+      "G_over_Kp_CI95": [
+        5.0,
+        5.5
+      ],
+      "F_over_Kp_CI95": [
+        4.0,
+        4.5
+      ],
+      "G_pwm_units": 25.5,
+      "F_pwm_units": 20.5
+    }
+  },
+  "A_sign_note": "G > 0 means a load that OPPOSES backward motion (pushes the arm forward).  In the supine posture gravity on an arm that points toward the feet or ceiling would pull it BACKWARD (toward the table) unless the arm is past vertical toward the head; the arm geometry at 1500 ticks therefore decides whether gravity can be the load.  Not determined from the data.",
+  "A_predictions_for_planned_tests": {
+    "model": "H_GF: proportional controller at standstill + constant load G (opposing BACKWARD motion) + Coulomb friction F; parameters from ID1_all.  Load and friction are in ticks of controller error; their relation to torque was not measured.",
+    "goal_pwm_sweep": {
+      "H_GF": "backward moves need |PWM| > (G+F)*5 = 42 units to reach the target band; with Goal PWM below that a backward step stalls before the target, while forward moves (load-assisted, need (F-G)*5 = -3) are unaffected down to very low Goal PWM. For Goal PWM >= 47 the settling errors are unchanged (the 265 limit is not binding at rest).",
+      "friction_only": "symmetric threshold about F*5 = 21-ish in both directions; errors symmetric in sign.",
+      "pwm_limit_cause": "errors would shrink when Goal PWM is RAISED and grow when lowered even above the hold requirement; H_GF predicts no change above the threshold."
+    },
+    "position_p_gain_halved_640_to_320": {
+      "H_GF": "both shortfalls double: backward 16.7, forward -1.3 ticks.",
+      "not_controller_related": "no change."
+    },
+    "added_mass_on_forearm": "H_GF: G grows by the added load; s_b and -s_f grow by the same amount, F unchanged. Sign tells whether the load opposes backward motion as inferred.",
+    "posture_with_load_reversed": "H_GF: shortfalls swap: backward -0.6, forward 8.3 ticks. Friction-only or servo-internal causes: no swap.",
+    "gravity_angle_dependence": "H_GF with gravity: G = G0 * sin(angle of the arm from vertical); G changes sign where the arm passes vertical, F stays constant.  Needs the arm angle at 1500 ticks (a photo; no motion).",
+    "caveat_torque_off": "With torque OFF the arm stays still (11/19 static log), although H_GF with G > F would predict forward drift.  Back-driving friction of the gearbox is likely larger than driving friction, so F is not one number; H_GF is a local working model only."
+  },
+  "B_position_dependence_ID1": {
+    "down": {
+      "n": 67,
+      "level_range_ticks": [
+        1205.0,
+        1550.0
+      ],
+      "slope_ticks_per_100_ticks": 0.23471677141280203,
+      "slope_CI95_cluster": [
+        -0.5349199724986792,
+        0.5688800105361377
+      ],
+      "r": 0.16192253110538707
+    },
+    "up": {
+      "n": 84,
+      "level_range_ticks": [
+        1264.0,
+        1600.0
+      ],
+      "slope_ticks_per_100_ticks": 0.22965075796112086,
+      "slope_CI95_cluster": [
+        0.1358142043400046,
+        0.37424370297841614
+      ],
+      "r": 0.16625340279004974
+    }
+  },
+  "C_i_holds_counterfactual": {
+    "offsets_from_D0_C1_C2": {
+      "c_down": 7.533333333333333,
+      "c_up": 0.2857142857142857,
+      "c_static": 3.3055555555555554
+    },
+    "C3": {
+      "n_holds": 15,
+      "raw": {
+        "mean_abs_ticks": 3.066666666666667,
+        "rms_ticks": 4.788875998951459,
+        "max_abs_ticks": 9.0
+      },
+      "static_bias": {
+        "mean_abs_ticks": 3.594444444444444,
+        "rms_ticks": 3.685913291183538,
+        "max_abs_ticks": 5.694444444444445
+      },
+      "direction_ff": {
+        "mean_abs_ticks": 0.5333333333333333,
+        "rms_ticks": 0.6668299119860135,
+        "max_abs_ticks": 1.5333333333333332
+      },
+      "approach_from_below_estimate": {
+        "mean_abs_ticks": 0.1111111111111111,
+        "n_up_holds": 9,
+        "note": "if every target were reached by an upward final move, the error distribution would be that of up-holds"
+      },
+      "down_holds_raw_mean_abs": 7.5,
+      "down_holds_direction_ff_mean_abs": 0.8333333333333334
+    },
+    "C4R": {
+      "n_holds": 100,
+      "raw": {
+        "mean_abs_ticks": 4.46,
+        "rms_ticks": 6.053098380168622,
+        "max_abs_ticks": 11.0
+      },
+      "static_bias": {
+        "mean_abs_ticks": 3.952222222222222,
+        "rms_ticks": 4.25219260797399,
+        "max_abs_ticks": 7.694444444444445
+      },
+      "direction_ff": {
+        "mean_abs_ticks": 1.0173333333333332,
+        "rms_ticks": 1.5033525648497639,
+        "max_abs_ticks": 6.714285714285714
+      },
+      "approach_from_below_estimate": {
+        "mean_abs_ticks": 0.8518518518518519,
+        "n_up_holds": 54,
+        "note": "if every target were reached by an upward final move, the error distribution would be that of up-holds"
+      },
+      "down_holds_raw_mean_abs": 8.695652173913043,
+      "down_holds_direction_ff_mean_abs": 1.2985507246376815
+    },
+    "assumption": "shifting the command by c shifts the held position by c (true for H_GF while the approach direction is unchanged); not tested on hardware."
+  },
+  "C_ii_model_plant_simulation": {
+    "targets": [
+      "stair_mixed",
+      "small_steps",
+      "chirp",
+      "multisine",
+      "ramps",
+      "random_steps",
+      "slow_sine",
+      "fast_sine"
+    ],
+    "evaluated_from_s": 4.3,
+    "plants": {
+      "M2b": {
+        "raw": {
+          "mean_rmse_deg": 1.583650979422109,
+          "mean_max_abs_deg": 4.97390401744559,
+          "mean_hold_abs_ticks": 3.2227653965770617,
+          "max_overshoot_ticks": 4.912436664761117,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 0.0,
+            "max_extra_reversals": 0
+          }
+        },
+        "static_bias": {
+          "mean_rmse_deg": 1.5470064649629776,
+          "mean_max_abs_deg": 4.794176617212399,
+          "mean_hold_abs_ticks": 1.787706503254087,
+          "max_overshoot_ticks": 1.6068811092054602,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 3.3055555555556566,
+            "max_extra_reversals": 0
+          }
+        },
+        "direction_ff": {
+          "mean_rmse_deg": 1.421306838634072,
+          "mean_max_abs_deg": 4.641771363407371,
+          "mean_hold_abs_ticks": 1.4852034386189503,
+          "max_overshoot_ticks": 1.9670389410214284,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 7.533333333333303,
+            "max_extra_reversals": 0
+          }
+        },
+        "preview": {
+          "mean_rmse_deg": 0.6136296743527486,
+          "mean_max_abs_deg": 2.471474617113489,
+          "mean_hold_abs_ticks": 3.2223893984090797,
+          "max_overshoot_ticks": 3.691666922451077,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 155.0,
+            "max_extra_reversals": 0
+          }
+        },
+        "preview+direction_ff": {
+          "mean_rmse_deg": 0.4167718612352076,
+          "mean_max_abs_deg": 2.1227393996436303,
+          "mean_hold_abs_ticks": 1.485203462934007,
+          "max_overshoot_ticks": 1.9670389410214284,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 162.5333333333333,
+            "max_extra_reversals": 0
+          }
+        },
+        "M2b_inverse": {
+          "mean_rmse_deg": 0.623053878051038,
+          "mean_max_abs_deg": 2.932883116538668,
+          "mean_hold_abs_ticks": 0.0033793843045387463,
+          "max_overshoot_ticks": 0.14114640357888675,
+          "safety": {
+            "all_inside_band": true,
+            "max_abs_dev_ticks": 25.0,
+            "max_extra_reversals": 20
+          }
+        }
+      },
+      "M2a": {
+        "raw": {
+          "mean_rmse_deg": 1.5995526476620585,
+          "mean_max_abs_deg": 4.97706839926585,
+          "mean_hold_abs_ticks": 2.4648891348023323,
+          "max_overshoot_ticks": 4.961603364501116
+        },
+        "static_bias": {
+          "mean_rmse_deg": 1.5794916301351718,
+          "mean_max_abs_deg": 4.867290525919577,
+          "mean_hold_abs_ticks": 2.5934385175183854,
+          "max_overshoot_ticks": 1.656047808945459
+        },
+        "direction_ff": {
+          "mean_rmse_deg": 1.4473091271875884,
+          "mean_max_abs_deg": 4.690855095469067,
+          "mean_hold_abs_ticks": 0.8664099011171282,
+          "max_overshoot_ticks": 1.917872173293972
+        },
+        "preview": {
+          "mean_rmse_deg": 0.605089828986269,
+          "mean_max_abs_deg": 2.4415193155261488,
+          "mean_hold_abs_ticks": 2.4645131376636495,
+          "max_overshoot_ticks": 3.740833681895083
+        },
+        "preview+direction_ff": {
+          "mean_rmse_deg": 0.41046558524779575,
+          "mean_max_abs_deg": 2.1034772878240338,
+          "mean_hold_abs_ticks": 0.8664099214987695,
+          "max_overshoot_ticks": 1.917872173293972
+        },
+        "M2b_inverse": {
+          "mean_rmse_deg": 0.6604143731773228,
+          "mean_max_abs_deg": 2.9661040470852438,
+          "mean_hold_abs_ticks": 0.963137714618393,
+          "max_overshoot_ticks": 0.09911695670484733
+        }
+      },
+      "M2": {
+        "raw": {
+          "mean_rmse_deg": 1.5177712704145128,
+          "mean_max_abs_deg": 4.746857949834631,
+          "mean_hold_abs_ticks": 1.2183274493939784,
+          "max_overshoot_ticks": 0.6586423057656248
+        },
+        "static_bias": {
+          "mean_rmse_deg": 1.5535889425473237,
+          "mean_max_abs_deg": 4.923476025880005,
+          "mean_hold_abs_ticks": 3.590549656850186,
+          "max_overshoot_ticks": 1.9930555555556566
+        },
+        "direction_ff": {
+          "mean_rmse_deg": 1.4505144098860514,
+          "mean_max_abs_deg": 4.8259981222661334,
+          "mean_hold_abs_ticks": 3.241812143846656,
+          "max_overshoot_ticks": 6.220833333333303
+        },
+        "preview": {
+          "mean_rmse_deg": 0.43755973789536295,
+          "mean_max_abs_deg": 2.133310014285325,
+          "mean_hold_abs_ticks": 1.2187034342395968,
+          "max_overshoot_ticks": 0.0
+        },
+        "preview+direction_ff": {
+          "mean_rmse_deg": 0.6263079898687406,
+          "mean_max_abs_deg": 2.339132458109811,
+          "mean_hold_abs_ticks": 3.2418121692567583,
+          "max_overshoot_ticks": 6.220833333333303
+        },
+        "M2b_inverse": {
+          "mean_rmse_deg": 0.7331934456440816,
+          "mean_max_abs_deg": 2.8158734955775055,
+          "mean_hold_abs_ticks": 3.332307247691574,
+          "max_overshoot_ticks": 4.449419895975552
+        }
+      }
+    },
+    "note": "MODEL PREDICTIONS ONLY.  The M2b plant is optimistic for M2b-based compensation (same model); M2a and M2 plants show sensitivity to model error.  Tracking is measured against the TARGET."
+  },
+  "C_iii_time_shift_counterfactual_C4": {
+    "multisine": {
+      "raw_rmse_deg": 1.1580488153597184,
+      "shifted_rmse_deg": 0.4770608177045253,
+      "best_shift_s": 0.1
+    },
+    "small_steps": {
+      "raw_rmse_deg": 0.8099765412586981,
+      "shifted_rmse_deg": 0.5164551460775086,
+      "best_shift_s": 0.11499999999999999
+    },
+    "fast_sine": {
+      "raw_rmse_deg": 1.5612650649280218,
+      "shifted_rmse_deg": 0.4402680143345115,
+      "best_shift_s": 0.09
+    },
+    "random_steps": {
+      "raw_rmse_deg": 3.508593414243556,
+      "shifted_rmse_deg": 1.5939203309978862,
+      "best_shift_s": 0.2
+    },
+    "ramps": {
+      "raw_rmse_deg": 0.9133358939392138,
+      "shifted_rmse_deg": 0.5582167871986843,
+      "best_shift_s": 0.1
+    },
+    "chirp": {
+      "raw_rmse_deg": 1.7958625991585122,
+      "shifted_rmse_deg": 0.4665025153743521,
+      "best_shift_s": 0.1
+    },
+    "stair_mixed": {
+      "raw_rmse_deg": 1.2035979273136106,
+      "shifted_rmse_deg": 0.5744356885184503,
+      "best_shift_s": 0.13
+    },
+    "slow_sine": {
+      "raw_rmse_deg": 0.9178602237693687,
+      "shifted_rmse_deg": 0.46542461341739405,
+      "best_shift_s": 0.11
+    },
+    "_mean": {
+      "raw_rmse_deg": 1.4835675599963376,
+      "shifted_rmse_deg": 0.636535489202914,
+      "best_shift_s": 0.11812500000000001
+    },
+    "_note": "counterfactual: if the response were a pure time-shifted copy, a preview of that shift would reach the shifted RMSE; rate limit and dead band make the real gain smaller."
+  },
+  "D_sine_frequency_response": [
+    {
+      "recording": "sine_amp60_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 40.731339939065045,
+      "gain": 1.0030674932987331,
+      "phase_deg": -15.241862922484392,
+      "lag_s": 0.1212420914288531,
+      "peak_velocity_demand_tick_s": 89.36978168620877,
+      "r2_command_fit": 0.5460897575179113,
+      "r2_response_fit": 0.5908200809448445
+    },
+    {
+      "recording": "sine_amp110_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 74.5374495945848,
+      "gain": 1.0049686960150725,
+      "phase_deg": -15.065605153700751,
+      "lag_s": 0.11984004099534687,
+      "peak_velocity_demand_tick_s": 163.54472029843419,
+      "r2_command_fit": 0.5439653931275406,
+      "r2_response_fit": 0.5921486831495042
+    },
+    {
+      "recording": "sine_amp160_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.3548387096774194,
+      "amp_ticks": 110.26880312183958,
+      "gain": 1.0084922275073072,
+      "phase_deg": -18.111194689511407,
+      "lag_s": 0.1417795543875893,
+      "peak_velocity_demand_tick_s": 245.84621160547198,
+      "r2_command_fit": 0.5663090168983715,
+      "r2_response_fit": 0.6159944438548619
+    },
+    {
+      "recording": "sine_amp160_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 109.08070472947287,
+      "gain": 1.000283073830536,
+      "phase_deg": -18.400018338700747,
+      "lag_s": 0.146363782239665,
+      "peak_velocity_demand_tick_s": 239.33705059629227,
+      "r2_command_fit": 0.5447598759869341,
+      "r2_response_fit": 0.5935707228062967
+    },
+    {
+      "recording": "sine_amp60_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 40.997749049667846,
+      "gain": 0.9871213269209208,
+      "phase_deg": -15.263030997832022,
+      "lag_s": 0.12141047384639107,
+      "peak_velocity_demand_tick_s": 89.95431742918723,
+      "r2_command_fit": 0.552611764974802,
+      "r2_response_fit": 0.5972923408982891
+    },
+    {
+      "recording": "sine_amp110_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 75.12006247997303,
+      "gain": 1.001530638141562,
+      "phase_deg": -15.459839573838057,
+      "lag_s": 0.12297599661007545,
+      "peak_velocity_demand_tick_s": 164.82304766140857,
+      "r2_command_fit": 0.5468242405314244,
+      "r2_response_fit": 0.5929136228631305
+    },
+    {
+      "recording": "sine_amp160_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 108.89413072858392,
+      "gain": 1.006704671668979,
+      "phase_deg": -16.46676737708356,
+      "lag_s": 0.1309856495904374,
+      "peak_velocity_demand_tick_s": 238.92768331908724,
+      "r2_command_fit": 0.5491703812606927,
+      "r2_response_fit": 0.5911010595149135
+    },
+    {
+      "recording": "sine_amp60_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.34920634920634924,
+      "amp_ticks": 40.64105877625604,
+      "gain": 0.9875349328159987,
+      "phase_deg": -15.865685193547554,
+      "lag_s": 0.1262043140395828,
+      "peak_velocity_demand_tick_s": 89.1716932407344,
+      "r2_command_fit": 0.5457876075075159,
+      "r2_response_fit": 0.5910977111213418
+    },
+    {
+      "recording": "sine_amp110_dir-1",
+      "set": "C1-C3",
+      "freq_hz": 0.3548387096774194,
+      "amp_ticks": 76.5402140712382,
+      "gain": 0.9968688834595041,
+      "phase_deg": -15.758259106321793,
+      "lag_s": 0.12336010916565039,
+      "peak_velocity_demand_tick_s": 170.6477365506008,
+      "r2_command_fit": 0.5714913028160954,
+      "r2_response_fit": 0.6088383840226568
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S1",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.12577444094156,
+      "gain": 0.9730120820171292,
+      "phase_deg": -17.107671697495796,
+      "lag_s": 0.09504262054164331,
+      "peak_velocity_demand_tick_s": 345.9703239545486,
+      "r2_command_fit": 0.999992879392185,
+      "r2_response_fit": 0.9990709328521954
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S1",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.1696196910296,
+      "gain": 0.9720039924079489,
+      "phase_deg": -17.0923550006014,
+      "lag_s": 0.09495752778111889,
+      "peak_velocity_demand_tick_s": 346.10806787012,
+      "r2_command_fit": 0.9999918857432846,
+      "r2_response_fit": 0.9991370460967579
+    },
+    {
+      "recording": "fast_sine",
+      "set": "C4R-S1",
+      "freq_hz": 1.2,
+      "amp_ticks": 40.119895459370255,
+      "gain": 0.903870373737518,
+      "phase_deg": -40.812993118502696,
+      "lag_s": 0.09447452110764513,
+      "peak_velocity_demand_tick_s": 302.49688521107544,
+      "r2_command_fit": 0.9999204633802589,
+      "r2_response_fit": 0.9961828702566005
+    },
+    {
+      "recording": "slow_sine",
+      "set": "C4R-S1",
+      "freq_hz": 0.19999999999999998,
+      "amp_ticks": 99.987434194609,
+      "gain": 0.9814418414844499,
+      "phase_deg": -7.760956440954067,
+      "lag_s": 0.1077910616799176,
+      "peak_velocity_demand_tick_s": 125.6479154868306,
+      "r2_command_fit": 0.9999860475748173,
+      "r2_response_fit": 0.9994540601108259
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S1",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.12323915727356,
+      "gain": 0.97204958624955,
+      "phase_deg": -17.450801787783014,
+      "lag_s": 0.09694889882101675,
+      "peak_velocity_demand_tick_s": 345.96235912600247,
+      "r2_command_fit": 0.9999918033258054,
+      "r2_response_fit": 0.9992273436609974
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S2",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.0527461835889,
+      "gain": 0.9714784988330241,
+      "phase_deg": -17.796581765205385,
+      "lag_s": 0.09886989869558548,
+      "peak_velocity_demand_tick_s": 345.740898917745,
+      "r2_command_fit": 0.9999906616651684,
+      "r2_response_fit": 0.9991383343670858
+    },
+    {
+      "recording": "slow_sine",
+      "set": "C4R-S2",
+      "freq_hz": 0.20111731843575417,
+      "amp_ticks": 100.05476763333101,
+      "gain": 0.9815827653958795,
+      "phase_deg": -7.83697214346691,
+      "lag_s": 0.10824213068522971,
+      "peak_velocity_demand_tick_s": 126.43494554554451,
+      "r2_command_fit": 0.9997627096782041,
+      "r2_response_fit": 0.9991419217275401
+    },
+    {
+      "recording": "fast_sine",
+      "set": "C4R-S2",
+      "freq_hz": 1.1987179487179487,
+      "amp_ticks": 40.09914041783589,
+      "gain": 0.9000313239997735,
+      "phase_deg": -40.750826558177366,
+      "lag_s": 0.09443150539328089,
+      "peak_velocity_demand_tick_s": 302.01738264118654,
+      "r2_command_fit": 0.9998676619840233,
+      "r2_response_fit": 0.9964947417240646
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S2",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.19672149301844,
+      "gain": 0.974098730267845,
+      "phase_deg": -17.49772944681913,
+      "lag_s": 0.09720960803788405,
+      "peak_velocity_demand_tick_s": 346.1932106921472,
+      "r2_command_fit": 0.9999940010951731,
+      "r2_response_fit": 0.9989961763880066
+    },
+    {
+      "recording": "R_sine110",
+      "set": "C4R-S2",
+      "freq_hz": 0.5,
+      "amp_ticks": 110.16070927447772,
+      "gain": 0.9716037377991409,
+      "phase_deg": -17.573137672784203,
+      "lag_s": 0.0976285426265789,
+      "peak_velocity_demand_tick_s": 346.0800749709402,
+      "r2_command_fit": 0.999993094000884,
+      "r2_response_fit": 0.9992307437329837
+    }
+  ],
+  "E_dataset_tally": {
+    "ID1_T (D0+C1+C2)": {
+      "recordings": 25,
+      "valid_samples": 2280,
+      "duration_s": 112.75000000000001,
+      "median_dt_ms": 47.000000000000156
+    },
+    "ID1_C3": {
+      "recordings": 12,
+      "valid_samples": 1010,
+      "duration_s": 49.873,
+      "median_dt_ms": 47.000000000000156
+    },
+    "ID1_C4R (C4 + R, S1+S2)": {
+      "recordings": 34,
+      "valid_samples": 8136,
+      "duration_s": 405.0640000000001,
+      "median_dt_ms": 47.000000000000156
+    },
+    "ID1_C4R_excluded_attempts": 2,
+    "ID3 (exploratory)": {
+      "recordings_used": 4,
+      "excluded": 1
+    },
+    "ID1_total_analysed": {
+      "recordings": 71,
+      "valid_samples": 11426,
+      "duration_s": 567.6870000000001
+    }
+  }
+}

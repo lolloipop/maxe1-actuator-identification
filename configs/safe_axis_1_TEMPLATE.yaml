@@ -1,0 +1,15 @@
+# DO NOT USE TO ACTUATE ROBOT. All entries must be verified and approved first.
+axis_id: null
+physical_joint_label: null
+zero_offset_ticks: null
+safe_min_goal_ticks: null
+safe_max_goal_ticks: null
+max_command_rate_ticks_per_s: null
+supported_robot_fixture_confirmed: false
+firmware_and_task_backups_verified: false
+human_supervisor_present: false
+emergency_stop_tested: false
+researcher_approval_signature: null
+notes: >
+  Unset limits intentionally prohibit live control. This repository contains no
+  autonomous motor-writing loop. Do not power joints from GUI buttons without a fixture.
