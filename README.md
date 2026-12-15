@@ -2,7 +2,7 @@
 
 This repository holds the data and code behind the working manuscript
 
-> Y. Jeong, "Direction-Dependent Actuator Response in a Low-Cost Humanoid: A Pre-Registered System Identification Study on Real MAX-E1 Joints", working manuscript v1.3, December 2026. **Not submitted, not peer reviewed.** The PDF and LaTeX source are in [`paper/v1.3/`](paper/v1.3/).
+> Y. Jeong, "Direction-Dependent Actuator Response in a Low-Cost Humanoid: A Pre-Registered System Identification Study on Real MAX-E1 Joints", working manuscript v1.3.1, December 2026. **Not submitted, not peer reviewed.** The PDF and LaTeX source are in [`paper/v1.3.1/`](paper/v1.3.1/) (v1.3.1 rewords only the Acknowledgment of [`v1.3`](paper/v1.3/)).
 
 **Status (2026-12-13):** research closed for this manuscript. No new experiments are planned in this repository version. The previous README (v2 prototype, superseded) is archived in [`docs/README_v2_archived_2026-12-13.md`](docs/README_v2_archived_2026-12-13.md).
 
@@ -92,18 +92,9 @@ python scripts/make_final_figures_2026_12_13.py              # paper/portfolio f
 - The software checks are not a certified safety device.
 - ID, baud, EEPROM, firmware and task-download operations are not implemented.
 
-## Authorship and AI assistance
+## Author
 
-The analysis code, hardware scripts, figure scripts and document drafts were generated with Claude Code (Anthropic), an AI coding assistant. The researcher did the following:
-
-- set up and positioned the robot
-- identified joints by hand
-- approved each analysis plan before it was frozen
-- approved and supervised each hardware run
-- checked motion directions visually
-- reviewed the results
-
-See the manuscript's Acknowledgment and [`PUBLICATION_AND_LICENSE.md`](PUBLICATION_AND_LICENSE.md).
+Yubin Jeong conceived and led this study: formulated the research question, designed the experiments, pre-registrations and staged safety protocol, set up the robot and identified its joints, approved and supervised every hardware run, and interpreted the results. Code and documentation were developed with Claude Code (Anthropic) as a coding assistant, under the author's direction and review. See also the manuscript's Acknowledgment.
 
 ## Licence and publication
 
