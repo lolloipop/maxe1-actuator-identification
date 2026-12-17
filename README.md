@@ -94,7 +94,7 @@ python scripts/make_final_figures_2026_12_13.py              # paper/portfolio f
 
 ## Author
 
-Yubin Jeong conceived and led this study: formulated the research question, designed the experiments, pre-registrations and staged safety protocol, set up the robot and identified its joints, approved and supervised every hardware run, and interpreted the results. Code and documentation were developed with Claude Code (Anthropic) as a coding assistant, under the author's direction and review. See also the manuscript's Acknowledgment.
+Yubin Jeong conceived and led this study: formulated the research question, designed the experiments, pre-registrations and staged safety protocol, set up the robot and identified its joints, approved and supervised every hardware run, and interpreted the results.
 
 ## Licence and publication
 
